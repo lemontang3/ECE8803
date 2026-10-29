@@ -1,0 +1,92 @@
+{
+  "source": "Project_export.zip",
+  "archive_sha256": "3f82bdf631a66703d12c70109f4beaee5a967989ed0c00bd06aa36132e70d2d6",
+  "import_date": "2026-10-29",
+  "excluded": [
+    "Python bytecode caches",
+    "generated floorplan.gds",
+    "exercises and supplied solutions (not needed for project)"
+  ],
+  "files": [
+    {
+      "path": "vendor/pai_pdk/examples/01_quickstart.ipynb",
+      "sha256": "cd8880e817a4918bf639012365927f78af62bb7cc75b0e1a4a758f8a8929551d"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/02_two_ways_to_build.ipynb",
+      "sha256": "2bcdafb93dce25b534fbe783919ef62c0cf0027a6b50f14e450131e0e6d8a679"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/03_straight_waveguide.ipynb",
+      "sha256": "9a2b6e6068c9ae3d80ab5c27efba78c36d934d3387b76b125b3640ec3f00b8c9"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/04_connecting_ports.ipynb",
+      "sha256": "757cce523100fa634a1e2ffffd854fcf16565f3aca60af21ce3100c56c7262c3"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/05_taper.ipynb",
+      "sha256": "8994b2de71e09e1defcfa50d97255b975eaa7ff14fbefdfe5e0e750eb43bfc56"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/06_elevator_si_to_sin.ipynb",
+      "sha256": "00ceeb6530e8ea3afff03afc8a7a15d146262b830ad22076f1c33d38eaa6982e"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/07_phase_shifters.ipynb",
+      "sha256": "ee121f68a902987a42aabd7e6a8e394cc4e1077507fb4ee7326910e9280a0c86"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/08_photodetector.ipynb",
+      "sha256": "8651386259396fc866e3d8f8f9330e51f4ff419097596474712843e1e60c5543"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/09_wire_mzm_to_pads.ipynb",
+      "sha256": "4cc8d2d5fb0319a8d31dedf20b739176bed10b87a6ab793b591590cf0e91ab57"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/10_chip_floorplan.ipynb",
+      "sha256": "34c2773e1621627e668c909efaf15d89c34ace0c07cd000d7e738b778bf4e3d9"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/11_custom_cell_register.ipynb",
+      "sha256": "fc6dcecbad871bcca9c52b7485ca92503580e25761686eebd1725f9fec81ec93"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/12_name_collision_demo.ipynb",
+      "sha256": "14775dfab6eaeb26393a5b0e913a2c1ad04d65134a108002ad4fd994431534ff"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/13_sax_single_model.ipynb",
+      "sha256": "d441f3a705607f255e9bc44e11abf89b7ea2a13e4ccf40542d7cb94ff3eb45eb"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/14_sax_build_circuit.ipynb",
+      "sha256": "5d502c5ae1cea635b53772a02a06ef4ebe6a805bc7ea233a6e743f7f77aacbaa"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/15_sax_wdm_interleaver.ipynb",
+      "sha256": "3c3941318e4a423e413d503674a817bf00702df52f02202a718b14fc4fe89aee"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/16_sax_active_device_gotcha.ipynb",
+      "sha256": "455e7cb49c15b3b1916018b1a930eaca33862c856fa5d8062ad0360e2418ed0d"
+    },
+    {
+      "path": "vendor/pai_pdk/examples/pai_pdk.py",
+      "sha256": "cd88a23591a8a34dcc803dc32965972df331d92c79a9105b63da12952dc10c88"
+    },
+    {
+      "path": "vendor/pai_pdk/pai_pdk.py",
+      "sha256": "cd88a23591a8a34dcc803dc32965972df331d92c79a9105b63da12952dc10c88"
+    },
+    {
+      "path": "vendor/pai_pdk/README.md",
+      "sha256": "c399c57801a014e9c6ec0a5600b878cbfb1e29db224ddb444d0f15950d74336b"
+    },
+    {
+      "path": "vendor/pai_pdk/requirements.txt",
+      "sha256": "e8bf949b5e135222a3a570167546c59a28c6ad55a274aa1f9218429423a20573"
+    }
+  ]
+}

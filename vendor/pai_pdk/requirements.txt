@@ -1,0 +1,15 @@
+# Meant for a fresh conda env on Python 3.14 (`conda create -n gds python=3.14`)
+# -- see the Setup section of README.md.
+
+# Jupyter itself
+jupyterlab
+ipykernel
+
+# Core PDK / layout
+gdsfactory>=9.0        # tested with 9.51.0
+matplotlib
+numpy
+
+# Circuit simulation (Part 7 of the deck) -- gplugins[sax] installs SAX
+# itself plus the gdsfactory/SAX integration layer together
+gplugins[sax]>=2.0     # tested with 2.1.5

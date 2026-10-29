@@ -1,1 +1,32 @@
-# ECE8803
+# Calibration-Aware 4×4 Photonic Linear Processor
+
+ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay Gupta
+
+**PDR: Tuesday, November 3, 2026.** Eight-minute presentation plus two minutes for questions.
+
+## Start here
+
+- [Working plan and schedule](docs/pdr/working-plan.md)
+- [Instructor feedback → acceptance criteria](docs/pdr/feedback.md)
+- [Evidence and current status](docs/pdr/evidence.md)
+- [Course package and environment notes](docs/design/course-package.md)
+- [Open tasks](https://github.com/lemontang3/ECE8803/issues)
+- [Contribution and reproducibility rules](CONTRIBUTING.md)
+
+## Project boundary
+
+A four-mode coherent unitary processor using six programmable MZIs and boundary phase controls. Input encoding, reference-assisted coherent readout, and control electronics are external behavioral blocks. Arbitrary matrix multiplication is outside the committed core scope.
+
+## Repository map
+
+| Folder | Contents |
+|---|---|
+| `docs/` | Design decisions, assumptions, review plans, evidence register |
+| `vendor/pai_pdk/` | Unmodified course PDK and example notebooks; instructor outputs are reference only |
+| `models/` | Project analytical and circuit models |
+| `layout/` | Project cells and layout generation |
+| `experiments/` | Reproducible experiments |
+| `results/` | Selected generated data/figures with provenance |
+| `presentation/` | PDR outline and presentation assets |
+
+Keep `main` readable and reproducible. Use focused branches and pull requests for subsequent model/layout changes; retain only documented, useful outputs. Do not commit environments, caches, credentials, or unexplained simulator dumps.

@@ -1,0 +1,44 @@
+{
+  "status": "PRELIMINARY: analytical/behavioral, no PDK or device validation",
+  "target": "normalized four-point DFT",
+  "sanity_checks": "Passed: MZI analytic powers, lossless conservation, mesh unitarity, Fourier convention",
+  "ideal_matrix_error": 4.319316615357732e-13,
+  "uncalibrated_matrix_error": 0.5091857477053202,
+  "calibrated_matrix_error": 0.18391449334857565,
+  "held_out_error_before": 0.5179751811837229,
+  "held_out_error_after": 0.1811716783192735,
+  "design_residual_calls_not_calibration": 187,
+  "calibration_objective_evaluations": 200,
+  "calibration_acquisitions": 800,
+  "held_out_acquisitions_per_condition": 64,
+  "held_out_acquisitions_both_conditions": 128,
+  "calibration_protocol": "bounded Powell refinement only; phase-sweep stage not implemented",
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "device_seed": 42,
+  "design_seed": 8803,
+  "held_out_seed": 2026,
+  "split_ratio_sigma_absolute": 0.03,
+  "phase_offset_sigma_rad": 0.1,
+  "thermal_neighbor_fraction": 0.02,
+  "thermal_adjacency": "adjacent control indices; provisional, not physical heater placement",
+  "control_bounds_rad": [
+    0,
+    6.283185307179586
+  ],
+  "assumptions": [
+    "lossless components",
+    "no receiver noise",
+    "stable absolute phase reference",
+    "four parallel complex outputs",
+    "no gain/phase normalization",
+    "one fixed virtual chip; no Monte Carlo conclusion",
+    "no inference demo yet"
+  ],
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4"
+  }
+}
