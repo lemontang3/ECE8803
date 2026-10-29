@@ -1,6 +1,6 @@
 # Physical design and model contract
 
-Status: design decisions and acceptance gates, based on source inspection on October 29, 2026. The course package has not yet been reproduced in a layout/SAX environment. Numerical defaults below are starting assumptions unless explicitly identified as source facts.
+Status: design decisions and acceptance gates, based on source inspection on October 29, 2026. The course 23-cell build self-test and the first bare-MZI/SAX integration checks now pass; see [evidence](../../results/pdk_validation/README.md). Component optical/thermal characterization and full-chip routing remain pending. Numerical defaults below are starting assumptions unless explicitly identified as source facts.
 
 This contract connects the mathematical processor to a physically drawn circuit. A result is ready for review only when its ports, controls, units, reference planes, and model provenance are defined.
 

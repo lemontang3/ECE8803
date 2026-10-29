@@ -6,6 +6,8 @@ ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay G
 
 ## Start here
 
+**Current task: [PDR triage and execution gates](docs/pdr/triage-and-scope.md).**
+
 - **[Complete execution plan: PDR through final submission](docs/project-execution-plan.md)**
 - **[Your actions: exactly what to do and why](docs/your-actions.md)**
 - [Course requirements and grading sources](docs/requirements-and-sources.md)
@@ -15,6 +17,12 @@ ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay G
 - [Course package and environment notes](docs/design/course-package.md)
 - [Open tasks](https://github.com/lemontang3/ECE8803/issues)
 - [Contribution and reproducibility rules](CONTRIBUTING.md)
+
+## Current evidence
+
+- [Four-port MZI layout and circuit consistency](results/pdk_validation/README.md)
+- [Two-stage phase-only calibration](results/pdr_phase_only/README.md)
+- [System schematic, six-MZI hierarchy and preliminary floorplan](results/pdr_schematic/README.md)
 
 ## Technical contracts
 

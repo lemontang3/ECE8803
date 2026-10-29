@@ -46,6 +46,8 @@ Report mean basis-input transmission eta = ||T||F² / 4 and insertion loss −10
 
 The proposal's <5% normalized output error and at least twofold median recovery remain objectives, not guaranteed outcomes. Before testing them, freeze the metric, nominal operating condition, target-matrix set, device ensemble, and calibration budget. Report median errors before/after, the ratio of those medians, interquartile ranges, worst cases, and counts meeting the threshold. Zero baseline error makes a recovery ratio uninformative; report absolute errors instead.
 
+The [October 29 PDR triage](../pdr/triage-and-scope.md#4-freeze-the-accuracy-question-before-optimizing) fixes the first calibration benchmark: the Fourier target with phase-offset sigma 0.10 rad, balanced couplers, no thermal coupling/loss/noise, continuous bounded controls and stable coherent readout. The provisional <5% raw output-error objective is unmet at 5.934% in the first run. Ideal numerical model agreement is a separate 1e-10 consistency test. Broader loss/variation thresholds must be defined separately; uniform 1 dB attenuation alone produces about 10.9% raw field error against an unattenuated target.
+
 ## 5. Device and control assumptions
 
 For the behavioral model, u is commanded self-phase in radians, not heater voltage. Use phi_actual = phi_offset + (I + C)u with C's diagonal zero. State phase bounds and control resolution. Later connect u to power or voltage through a documented phase-control relation and include phase-dependent loss if supported.
@@ -66,7 +68,7 @@ Standard imperfect MZIs can have unreachable splitting states. Calibration failu
 
 ## 6. Planned experiment matrix
 
-**PDR target:** demonstrate the algorithm on device seeds 40–44, starting with a phase-only case and a declared combined case. Label five devices as preliminary evidence, not a yield estimate. Include the current pilot separately rather than silently replacing its result.
+**PDR priority after triage:** one fully logged phase-only case (seed 42, now available), followed by a separate declared thermal sensitivity if time permits. Preserve the earlier combined-error pilot separately. The five-device seeds 40–44 study is an optional extension and does not gate schematic, floorplan, representative-cell evidence or rehearsal; five devices would still not establish yield.
 
 **Principal final study:** use device seeds 40–59 (20 devices) per principal scenario: nominal, phase-only, splitter-only, thermal-only, and combined. Suggested nonzero settings for these principal cases are sigma_phi = 0.10 rad, sigma_k = 0.03, and c = 0.02. The nominal case uses zero variation. Freeze target matrices before comparing algorithms: identity, one specified permutation, normalized Fourier, and five saved Haar-random unitaries. Validate ideal programming for every target first.
 

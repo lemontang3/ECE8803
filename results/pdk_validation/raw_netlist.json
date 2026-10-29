@@ -1,0 +1,142 @@
+{
+  "instances": {
+    "arm_lower": {
+      "component": "pai_compute_straight",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    },
+    "combiner": {
+      "component": "pai_compute_coupler",
+      "settings": {
+        "gap": 0.236,
+        "length": 20,
+        "dy": 30,
+        "dx": 40
+      },
+      "info": {
+        "model_status": "coupling ratio requires extraction"
+      }
+    },
+    "input_lower": {
+      "component": "pai_compute_straight",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    },
+    "phi": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    },
+    "splitter": {
+      "component": "pai_compute_coupler",
+      "settings": {
+        "gap": 0.236,
+        "length": 20,
+        "dy": 30,
+        "dx": 40
+      },
+      "info": {
+        "model_status": "coupling ratio requires extraction"
+      }
+    },
+    "theta": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    }
+  },
+  "placements": {
+    "arm_lower": {
+      "x": 60,
+      "y": -14.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "combiner": {
+      "x": 300,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "input_lower": {
+      "x": -240,
+      "y": -14.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "phi": {
+      "x": -240,
+      "y": 15.368,
+      "rotation": 0,
+      "mirror": false
+    },
+    "splitter": {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "theta": {
+      "x": 60,
+      "y": 15.368,
+      "rotation": 0,
+      "mirror": false
+    }
+  },
+  "ports": {
+    "in_0": "phi,o1",
+    "in_1": "input_lower,o1",
+    "out_0": "combiner,o3",
+    "out_1": "combiner,o4",
+    "phi_l_e1": "phi,l_e1",
+    "phi_l_e2": "phi,l_e2",
+    "phi_l_e3": "phi,l_e3",
+    "phi_l_e4": "phi,l_e4",
+    "phi_r_e1": "phi,r_e1",
+    "phi_r_e2": "phi,r_e2",
+    "phi_r_e3": "phi,r_e3",
+    "phi_r_e4": "phi,r_e4",
+    "theta_l_e1": "theta,l_e1",
+    "theta_l_e2": "theta,l_e2",
+    "theta_l_e3": "theta,l_e3",
+    "theta_l_e4": "theta,l_e4",
+    "theta_r_e1": "theta,r_e1",
+    "theta_r_e2": "theta,r_e2",
+    "theta_r_e3": "theta,r_e3",
+    "theta_r_e4": "theta,r_e4"
+  },
+  "nets": [
+    {
+      "p1": "arm_lower,o1",
+      "p2": "splitter,o4"
+    },
+    {
+      "p1": "arm_lower,o2",
+      "p2": "combiner,o1"
+    },
+    {
+      "p1": "combiner,o2",
+      "p2": "theta,o2"
+    },
+    {
+      "p1": "input_lower,o2",
+      "p2": "splitter,o1"
+    },
+    {
+      "p1": "phi,o2",
+      "p2": "splitter,o2"
+    },
+    {
+      "p1": "splitter,o3",
+      "p2": "theta,o1"
+    }
+  ]
+}

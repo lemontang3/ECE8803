@@ -3,7 +3,7 @@
 **Calibration-Aware 4×4 Photonic Linear Processor for AI Inference**  
 Updated October 29, 2026 · Aparnaa Iyer, Sharanya Dattacharya, Tanmay Gupta
 
-This is the master plan from the present starting point through PDR, CDR, and final submission. It defines the intended result, work sequence, evidence, ownership, and unresolved inputs. A task is complete when its acceptance evidence exists, not when its description or code exists. This plan does not claim that the design or presentation is finished.
+For current execution, the [PDR triage decision](pdr/triage-and-scope.md) narrows this semester plan to the immediate review. This is the master plan from the present starting point through PDR, CDR, and final submission. It defines the intended result, work sequence, evidence, ownership, and unresolved inputs. A task is complete when its acceptance evidence exists, not when its description or code exists. This plan does not claim that the design or presentation is finished.
 
 **Read first:** [Your actions and why](your-actions.md). Technical contracts: [physical design/models](design/physical-model-contract.md), [calibration/inference](design/calibration-and-inference-protocol.md). Course obligations: [requirements and sources](requirements-and-sources.md). Actual progress: [evidence register](pdr/evidence.md).
 
@@ -30,11 +30,13 @@ This compute-core direction is allowed by the project-outline handout. The propo
 
 ## 2. Where we are now
 
-Available: the submitted proposal, instructor comments, project/PDR/PDK handouts, the supplied PDK source and 16 examples, an organized repository, and six task issues. A reference model has passed analytical MZI and lossless-mesh checks and reproduced the four-point Fourier transform.
+Available: the submitted proposal, instructor comments, project/PDR/PDK handouts, the supplied PDK source and 16 examples, an organized repository, and tracked project tasks. A reference model has passed analytical MZI and lossless-mesh checks and reproduced the four-point Fourier transform.
 
 The pilot calibration is **refinement-only** on one assumed lossless/noiseless virtual chip. Held-out raw field error is 51.80% before and 18.12% after; the optimizer stopped at its evaluation limit. Common-phase-aligned matrix error is 25.19% before and 15.61% after, a separate diagnostic. These results do not establish <5% accuracy, process yield, real heater behavior, PDK agreement, or inference accuracy.
 
-Not yet complete: verified layout environment, four-port physical MZI, active SAX models, full terminal-scan calibration, physically based thermal adjacency, loss/noise studies, inference demo, full schematic/floorplan, DRC, presentation, or team reproduction of the reference work. Course notebook outputs are supplied examples, not project evidence.
+Completed after triage: all 23 course cells build in a locked Python 3.12 environment; a four-port MZI geometry and active behavioral SAX fixtures agree with the analytical response in 50 cases. Full terminal scans plus bounded refinement run for one lossless/noiseless phase-only case: 21.74% → 5.93% raw held-out error using 2,468 logged acquisitions, stopped at budget. Full-system/hierarchical diagrams and a 4.40 × 1.60 mm placement concept are generated from measured cell envelopes and explicit reserves.
+
+Not yet complete: physical coupler/heater characterization, routed full-mesh circuit verification, electrical continuity/pad routing, physically based thermal adjacency, systematic loss/noise studies, inference demo, DRC, presentation, or team reproduction/development of the reference work. The placement concept does not establish a routable or final die. Course notebook outputs are supplied examples, not project evidence. See the [evidence register](pdr/evidence.md) for current result links.
 
 ## 3. Deliverables and completion levels
 
