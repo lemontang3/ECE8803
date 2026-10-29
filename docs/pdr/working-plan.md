@@ -1,6 +1,8 @@
 # PDR working plan — November 3, 2026
 
-The authoritative execution plan is now [the complete project plan](../project-execution-plan.md). Start with [your actions and why](../your-actions.md). This page is the short PDR entry point; do not use earlier budget assumptions from historical versions.
+**Start with the [PDR triage and execution gates](triage-and-scope.md): this takes priority over the broader semester checklist this week.**
+
+The authoritative semester execution plan is [the complete project plan](../project-execution-plan.md). Start with [your actions and why](../your-actions.md). This page is the short PDR entry point; do not use earlier budget assumptions from historical versions.
 
 ## PDR outcome
 
@@ -21,7 +23,7 @@ See [work packages and schedule](../project-execution-plan.md), [source requirem
 
 The proposed full protocol is baseline 4 + coordinate scans 1,536 + bounded refinement 800 = **2340 calibration acquisitions**, plus 128 before/after verification acquisitions = **2468 total**. All assume four parallel coherent outputs and no repetitions/reference overhead. The older 2,400 count omitted before-condition verification and a separate baseline. These are proposed design choices, not measured time.
 
-The current pilot is refinement-only: **200 counted observations / 800 calibration acquisitions**, plus 128 equivalent held-out verification acquisitions. A duplicated uncounted baseline was removed and an observation-count assertion added. The new full protocol has not yet been implemented.
+The full protocol is now implemented for one [phase-only benchmark](../../results/pdr_phase_only/README.md): **2,468 logged simulated acquisitions**, with held-out raw error 21.74% → 5.93%. It exhausted its refinement budget and did not meet the provisional 5% benchmark. The older refinement-only combined-error pilot remains separately labeled with 800 calibration + 128 equivalent verification acquisitions.
 
 ## Main-slide timing
 

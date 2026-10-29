@@ -2,7 +2,7 @@
 
 Received `Project_export.zip` on October 29, 2026. See `vendor/pai_pdk/IMPORT_MANIFEST.json` for archive and imported-file SHA-256 hashes. Imported sources and examples are byte-for-byte unchanged. Bytecode, generated sample GDS, and exercise/solution material were excluded from the shared project reference tree.
 
-The package includes `pai_pdk.py`, setup requirements, and 16 notebooks. Its README describes Python 3.14; requirements report testing with gdsfactory 9.51.0 and gplugins 2.1.5, but use lower bounds rather than exact pins. We have not yet reproduced that environment. Record exact resolved versions after a successful install/self-test.
+The package includes `pai_pdk.py`, setup requirements, and 16 notebooks. Its README describes Python 3.14; requirements report testing with gdsfactory 9.51.0 and gplugins 2.1.5, but use lower bounds rather than exact pins. We have now reproduced the 23-cell build self-test with Python 3.12.13, gdsfactory 9.51.0 and gplugins 2.1.5; see `requirements-pdk-lock.txt` and [validation evidence](../../results/pdk_validation/README.md). This is a verified Python 3.12 combination, not a claim to have tested Python 3.14.
 
 ## Read these first
 

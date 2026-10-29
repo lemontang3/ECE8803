@@ -1,0 +1,343 @@
+{
+  "status": "PLACEMENT/ROUTING CONCEPT ONLY; not routed, DRC checked, or final GDS",
+  "geometry": {
+    "source": "layout/mzi_cell.py: pai_compute_mzi and pai_compute_phase; pai.pad",
+    "measurement_date": "2026-10-29",
+    "source_sha256": "1c20773774d553ca8d4c1eed09c3bcc77350df337cbc9295dfce2c8859565770",
+    "environment": {
+      "python": "3.12.13",
+      "gdsfactory": "9.51.0",
+      "gplugins": "2.1.5",
+      "sax": "0.18.2"
+    },
+    "mzi_bbox_um": [
+      -255.9,
+      -14.882,
+      360.0,
+      20.868
+    ],
+    "mzi_size_um": [
+      615.9,
+      35.75
+    ],
+    "mzi_optical_ports_um": {
+      "in_0": [
+        -240.0,
+        15.368
+      ],
+      "in_1": [
+        -240.0,
+        -14.632
+      ],
+      "out_0": [
+        360.0,
+        15.368
+      ],
+      "out_1": [
+        360.0,
+        -14.632
+      ]
+    },
+    "phase_bbox_um": [
+      -15.9,
+      -5.5,
+      215.9,
+      5.5
+    ],
+    "phase_size_um": [
+      231.8,
+      11.0
+    ],
+    "pad_size_um": [
+      80.0,
+      80.0
+    ],
+    "mzi_optical_span_um": 600.0,
+    "mode_pitch_um": 30.0
+  },
+  "planning_assumptions_um": {
+    "west_core_bbox_reserve": 500.0,
+    "interlayer_bbox_clearance": 150.0,
+    "east_optical_fanout_reserve": 500,
+    "outer_edge_margin": 100,
+    "pad_pitch": 150,
+    "optical_landing_pitch": 127,
+    "top_landing_to_pad_reserve": 120,
+    "die_rounding_grid": 50
+  },
+  "die_estimate_um": [
+    4400.0,
+    1600.0
+  ],
+  "die_estimate_mm2": 7.04,
+  "die_width_derivation": "ceil50(500 + 4*615.9 + 3*150 + 150 + 231.8 + 500 + 100)",
+  "die_height_derivation": "ceil50(1290 + 120 + 80 + 100)",
+  "core_channel_y_um": [
+    1100.0,
+    1070.0,
+    1040.0,
+    1010.0
+  ],
+  "core_cells": [
+    {
+      "name": "M0",
+      "layer": 0,
+      "channels": [
+        0,
+        1
+      ],
+      "bbox_um": [
+        500.0,
+        1069.75,
+        1115.9,
+        1105.5
+      ]
+    },
+    {
+      "name": "M1",
+      "layer": 0,
+      "channels": [
+        2,
+        3
+      ],
+      "bbox_um": [
+        500.0,
+        1009.75,
+        1115.9,
+        1045.5
+      ]
+    },
+    {
+      "name": "M2",
+      "layer": 1,
+      "channels": [
+        1,
+        2
+      ],
+      "bbox_um": [
+        1265.9,
+        1039.75,
+        1881.8000000000002,
+        1075.5
+      ]
+    },
+    {
+      "name": "M3",
+      "layer": 2,
+      "channels": [
+        0,
+        1
+      ],
+      "bbox_um": [
+        2031.8,
+        1069.75,
+        2647.7,
+        1105.5
+      ]
+    },
+    {
+      "name": "M4",
+      "layer": 2,
+      "channels": [
+        2,
+        3
+      ],
+      "bbox_um": [
+        2031.8,
+        1009.75,
+        2647.7,
+        1045.5
+      ]
+    },
+    {
+      "name": "M5",
+      "layer": 3,
+      "channels": [
+        1,
+        2
+      ],
+      "bbox_um": [
+        2797.7,
+        1039.75,
+        3413.6,
+        1075.5
+      ]
+    }
+  ],
+  "phase_bbox_x_um": 3563.6,
+  "core_optical_landing_y_um": [
+    1290.0,
+    1163.0,
+    1036.0,
+    909.0
+  ],
+  "reference_mzi_bbox_um": [
+    500,
+    619.75,
+    1115.9,
+    655.5
+  ],
+  "pad_count": 36,
+  "pad_terminals": "18 heater terminal-A pads north; 18 independent terminal-B pads south",
+  "planned_control_pad_map": [
+    {
+      "id": "theta_0",
+      "command_index": 0,
+      "instance": "M0.theta",
+      "terminal_A_pad": "N01",
+      "terminal_B_pad": "S01",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "phi_0",
+      "command_index": 1,
+      "instance": "M0.phi",
+      "terminal_A_pad": "N02",
+      "terminal_B_pad": "S02",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "theta_1",
+      "command_index": 2,
+      "instance": "M1.theta",
+      "terminal_A_pad": "N03",
+      "terminal_B_pad": "S03",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "phi_1",
+      "command_index": 3,
+      "instance": "M1.phi",
+      "terminal_A_pad": "N04",
+      "terminal_B_pad": "S04",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "theta_2",
+      "command_index": 4,
+      "instance": "M2.theta",
+      "terminal_A_pad": "N05",
+      "terminal_B_pad": "S05",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "phi_2",
+      "command_index": 5,
+      "instance": "M2.phi",
+      "terminal_A_pad": "N06",
+      "terminal_B_pad": "S06",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "theta_3",
+      "command_index": 6,
+      "instance": "M3.theta",
+      "terminal_A_pad": "N07",
+      "terminal_B_pad": "S07",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "phi_3",
+      "command_index": 7,
+      "instance": "M3.phi",
+      "terminal_A_pad": "N08",
+      "terminal_B_pad": "S08",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "theta_4",
+      "command_index": 8,
+      "instance": "M4.theta",
+      "terminal_A_pad": "N09",
+      "terminal_B_pad": "S09",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "phi_4",
+      "command_index": 9,
+      "instance": "M4.phi",
+      "terminal_A_pad": "N10",
+      "terminal_B_pad": "S10",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "theta_5",
+      "command_index": 10,
+      "instance": "M5.theta",
+      "terminal_A_pad": "N11",
+      "terminal_B_pad": "S11",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "phi_5",
+      "command_index": 11,
+      "instance": "M5.phi",
+      "terminal_A_pad": "N12",
+      "terminal_B_pad": "S12",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "psi_0",
+      "command_index": 12,
+      "instance": "output_phase_0",
+      "terminal_A_pad": "N13",
+      "terminal_B_pad": "S13",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "psi_1",
+      "command_index": 13,
+      "instance": "output_phase_1",
+      "terminal_A_pad": "N14",
+      "terminal_B_pad": "S14",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "psi_2",
+      "command_index": 14,
+      "instance": "output_phase_2",
+      "terminal_A_pad": "N15",
+      "terminal_B_pad": "S15",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "psi_3",
+      "command_index": 15,
+      "instance": "output_phase_3",
+      "terminal_A_pad": "N16",
+      "terminal_B_pad": "S16",
+      "status": "planned; not electrically routed"
+    },
+    {
+      "id": "reference_theta",
+      "command_index": null,
+      "instance": "REF.theta",
+      "terminal_A_pad": "N17",
+      "terminal_B_pad": "S17",
+      "status": "separate reference control; not electrically routed"
+    },
+    {
+      "id": "reference_phi",
+      "command_index": null,
+      "instance": "REF.phi",
+      "terminal_A_pad": "N18",
+      "terminal_B_pad": "S18",
+      "status": "separate reference control; not electrically routed"
+    }
+  ],
+  "optical_interface_count": 14,
+  "interface_breakdown": {
+    "core": 8,
+    "reference_mzi": 4,
+    "loopback": 2
+  },
+  "not_verified": [
+    "Actual fiber-coupler envelope and placement",
+    "optical/electrical routing feasibility",
+    "route lengths, crossings, bend clearance, optical response",
+    "heater crosstalk or spacing sufficiency",
+    "pad probe/bond pitch suitability",
+    "DRC or manufacturability"
+  ],
+  "generator_source_sha256": "c6e1618515aef7994cb36dfc3c999b697818b16c8c66a1dc42437329bed95af0"
+}

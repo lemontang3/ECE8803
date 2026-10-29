@@ -8,7 +8,7 @@ Updated October 29, 2026. **Assumed** values are deliberate experiment settings,
 | Design wavelength | 1550 nm, assumed | Matches the course example's 1.55 µm convention | Validate selected components at this wavelength |
 | Development spectral window | 1545–1555 nm, proposed sensitivity window | Provides a finite dispersion test | Revise for component model validity; do not claim operating bandwidth without an error/loss threshold |
 | Layer stack, core width/height | Pending installed-PDK inspection | Geometry must match extraction | Record exact cross-section and layer map |
-| MZI topology | Two couplers, input φ, internal θ | Matches `models/mesh.py` | Register and validate real four-port cell |
+| MZI topology | Two couplers, input φ, internal θ | Four-port geometry and matched SAX fixture validated in 50 cases | Characterize physical couplers/heaters; validate routed full mesh |
 | Mesh controls | 12 MZI phases + 4 output phases | Existing mathematical architecture | Map each to heater terminals and pads |
 | Phase command | Self-phase in radians, 0…2π | Behavioral baseline | Establish physical power/voltage mapping and reachable range |
 | Phase quantization | Continuous in pilot; propose 8/10/12-bit sensitivity | Illustrative control-resolution study | State quantizer equation and full-scale; no claim of available DAC hardware |
@@ -25,14 +25,15 @@ Updated October 29, 2026. **Assumed** values are deliberate experiment settings,
 | Common reference phase | Perfectly stable in pilot | Necessary for raw coherent comparison | Propose separate drift sensitivity; define sequence/time correlations before running it |
 | Encoder range/resolution and receiver saturation | Pending external-block assumptions | Determines which vectors are observable | Freeze common scaling from training/reference design and report clipping; no per-condition renormalization |
 | Coherent outputs per acquisition | Four simultaneous complex channels | Assumed external receiver | Add overhead if serial/phase-stepped readout is chosen |
-| Calibration scan | 16 controls × 24 settings, one pass | Proposed algorithm | Fixed scan order/grid, include bounds, keep best measured incumbent |
+| Calibration scan | 16 controls × 24 settings, one pass | Implemented in phase-only seed-42 case | Preserve fixed grid/order, bounds, incumbent and acquisition log in later cases |
 | Refinement | Bounded Powell, ≤200 evaluations | Initial budget choice | Report termination and error/budget curve; no global-optimum claim |
 | Held-out inputs | 64 normalized complex vectors, seed 2026 | Proposed repeatable verification | Same vectors for paired device conditions; not used in calibration |
-| Device ensemble | PDR seeds 40–44; final principal seeds 40–59 | Practical proposed samples | Preserve failures; report distributions and target set |
+| Device ensemble | PDR seed 42 phase-only first; seeds 40–44 optional; final principal seeds 40–59 proposed | Scope narrowed by PDR triage | Preserve failures; one case is not an ensemble or yield result |
 | Inference split | Iris 90/30/30, seed 8803 | Small demonstration | Save indices; training-only preprocessing; frozen digital readout |
 | Core/reference electrical access | 36 pads if 18 heaters each have two separate terminals | Conservative design choice | Change only with explicit shared-return/test-structure decision |
 | Optical access | 14 interfaces if full core + MZI + loopback access | Conservative design choice | Show every connection in the floorplan |
-| Pad pitch/fiber pitch/bend clearance | Pending validated placement choices | Tutorial examples are not mandatory rules | Select from PDK/rule constraints and routing plan; derive die size |
+| Pad pitch / optical landing pitch | 150 µm / 127 µm proposed in placement concept | Explicit space allowances, not verified packaging or process rules | Validate actual coupling structures, routes, bend clearance and electrical access |
+| Preliminary die size | 4.40 × 1.60 mm = 7.04 mm² | Measured cell envelopes plus declared reserves; see placement JSON | Recompute after couplers and routing; not final GDS dimensions |
 | DRC rule deck | Not present in supplied ZIP | Confirmed archive inventory | Obtain current Canvas/instructor version |
 
 Maintain provenance for each compact-model parameter: source file/version or DOI, extraction run ID, units, validity range and uncertainty. The [physical contract](physical-model-contract.md) explains extraction/reference planes; the [experimental protocol](calibration-and-inference-protocol.md) defines metrics and acquisition accounting.

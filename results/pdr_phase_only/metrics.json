@@ -1,0 +1,88 @@
+{
+  "status": "PRELIMINARY behavioral phase-only sensitivity experiment; not PDK or hardware validation",
+  "authorship": "Assistant-generated learning/reference implementation; team submission requires course-policy compliance",
+  "generated_utc": "2026-10-29T22:30:12.089487+00:00",
+  "source_revision_at_run": "001f497aa76ca74f7dd62b4410e7becdc670f495",
+  "experiment_sha256": "1b1c6f505cc3a30702207bbc5dd869b7d6c9963357221eed74687397a0e88185",
+  "model_sha256": "0f737c82ab641f0c827a1589cc2d85ad2e6f24764016155bb164a4fc4ea6fd4d",
+  "ideal_controls_source": "results/initial_reference/arrays.npz",
+  "ideal_controls_source_sha256": "534821d945a8242392977fd104c3c0a3284b334b0e4528af130c806f1bd34d8c",
+  "run_command": ".venv/bin/python experiments/pdr_phase_only.py",
+  "ideal_programming_error": 4.319316615357732e-13,
+  "target": "normalized four-point Fourier transform",
+  "phase_offset_sigma_rad": 0.1,
+  "device_seed": 42,
+  "phase_offset_draws": "16 direct Gaussian draws; no preceding splitter draws",
+  "held_out_input_seed": 2026,
+  "held_out_vectors": 64,
+  "control_bounds_rad": [
+    0.0,
+    6.283185307179586
+  ],
+  "scan_grid": "24 equally spaced points including both bounds; controls visited 0 through 15",
+  "before": {
+    "raw_relative_field_matrix_error": 0.2248831940199215,
+    "common_phase_aligned_matrix_error_diagnostic": 0.2239249863094995,
+    "mean_basis_power_transmission": 1.0000000000000009,
+    "mean_insertion_loss_db": -3.857309866213147e-15,
+    "unitarity_residual_fro": 2.24468391615473e-15
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.1307335234006954,
+    "common_phase_aligned_matrix_error_diagnostic": 0.12993404550315216,
+    "mean_basis_power_transmission": 1.0000000000000009,
+    "mean_insertion_loss_db": -3.857309866213147e-15,
+    "unitarity_residual_fro": 2.1122429284330616e-15
+  },
+  "after_refinement": {
+    "raw_relative_field_matrix_error": 0.0597237239464111,
+    "common_phase_aligned_matrix_error_diagnostic": 0.05886533425247527,
+    "mean_basis_power_transmission": 1.0000000000000009,
+    "mean_insertion_loss_db": -3.857309866213147e-15,
+    "unitarity_residual_fro": 1.992938880400439e-15
+  },
+  "held_out_raw_error_before": 0.21737377880315806,
+  "held_out_raw_error_after": 0.05933777406073979,
+  "held_out_evaluation_mode": "fresh acquisition-service calls for both conditions; fixed noiseless simulated chip",
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "verification_after": 64
+  },
+  "stage_objective_evaluations": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "verification_acquisitions": 128,
+  "total_acquisitions": 2468,
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "optimizer_objective_evaluations": 200,
+  "fresh_output_vs_reconstructed_matrix_max_abs": {
+    "before": 1.2412670766236366e-16,
+    "after": 1.2412670766236366e-16
+  },
+  "sanity_checks": "Passed: MZI analytic powers, lossless conservation, mesh unitarity, Fourier convention",
+  "additional_checks": "all acquisition counts match service log; bounded controls; monotone best observed error; fresh-output matrix agreement; lossless unitarity",
+  "assumptions": [
+    "phase offsets only",
+    "balanced lossless couplers",
+    "no thermal coupling",
+    "no optical loss",
+    "no receiver noise or reference drift",
+    "four parallel coherent output channels",
+    "continuous commanded phase",
+    "one fixed virtual chip",
+    "no inference demo"
+  ],
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4"
+  }
+}

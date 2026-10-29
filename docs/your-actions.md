@@ -24,7 +24,7 @@ The [master plan](project-execution-plan.md) holds the complete workflow. This p
 
 ### 3. Reproduce the reference run — about 20–40 minutes after setup
 
-**Do:** follow `experiments/README.md`, run the script, inspect `metrics.json`, and compare the figures. Confirm the run reports 200 counted observations, 800 calibration acquisitions, a budget stop, and 51.80% → 18.12% held-out raw error. Small numerical differences may occur across environments; investigate substantial differences.
+**Do:** follow `experiments/README.md` and reproduce the current [two-stage phase-only experiment](../results/pdr_phase_only/README.md). Inspect `metrics.json` and the acquisition log: 4 baseline + 1,536 scan + 800 refinement acquisitions, plus 128 verification acquisitions, for 2,468 total; held-out raw error 21.74% → 5.93%, with a budget stop. Small numerical differences may occur across environments; investigate substantial differences. The earlier refinement-only combined-error pilot remains available as historical evidence.
 
 **Why:** a figure is defensible only if the team understands how it was produced. The present results are assistant-generated learning/reference work, not automatically team-authored submission material.
 
