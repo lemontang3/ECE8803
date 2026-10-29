@@ -6,12 +6,21 @@ ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay G
 
 ## Start here
 
-- [Working plan and schedule](docs/pdr/working-plan.md)
+- **[Complete execution plan: PDR through final submission](docs/project-execution-plan.md)**
+- **[Your actions: exactly what to do and why](docs/your-actions.md)**
+- [Course requirements and grading sources](docs/requirements-and-sources.md)
+- [PDR timing and priorities](docs/pdr/working-plan.md)
 - [Instructor feedback → acceptance criteria](docs/pdr/feedback.md)
 - [Evidence and current status](docs/pdr/evidence.md)
 - [Course package and environment notes](docs/design/course-package.md)
 - [Open tasks](https://github.com/lemontang3/ECE8803/issues)
 - [Contribution and reproducibility rules](CONTRIBUTING.md)
+
+## Technical contracts
+
+- [Physical circuit, controls, models, layout and verification](docs/design/physical-model-contract.md)
+- [Calibration, measurements, variation and inference](docs/design/calibration-and-inference-protocol.md)
+- [Parameter assumptions and open inputs](docs/design/parameter-ledger.md)
 
 ## Project boundary
 

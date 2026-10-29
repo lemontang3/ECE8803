@@ -55,15 +55,18 @@ def main():
     for j in range(15):
         thermal[j, j+1] = thermal[j+1, j] = 0.02
 
+    observation_calls = 0
+
     def observe(p):
+        nonlocal observation_calls
+        observation_calls += 1
         # Four basis probes with ideal simultaneous complex readout.
         return transfer(p, ratios, offsets, thermal)
 
-    uncalibrated = observe(programmed)
     history = []
     best_error = float("inf")
     best_controls = programmed.copy()
-    best_response = uncalibrated.copy()
+    best_response = None
 
     def objective(p):
         nonlocal best_error, best_controls, best_response
@@ -76,9 +79,11 @@ def main():
         return error**2
 
     objective(programmed)  # Count the baseline in the acquisition budget.
+    uncalibrated = best_response.copy()  # Reuse this counted baseline observation.
     result = minimize(objective, programmed, method="Powell", bounds=[(0, 2*np.pi)]*16,
                       options={"maxfev": 199, "xtol": 1e-5, "ftol": 1e-8})
     assert len(history) <= 200
+    assert observation_calls == len(history), "Uncounted calibration observation"
     # The best-response matrix was already acquired; no extra calibration scan.
     calibrated = best_response
     test_rng = np.random.default_rng(2026)
@@ -87,18 +92,28 @@ def main():
     outputs = target @ inputs
     before = relative_error(uncalibrated @ inputs, outputs)
     after = relative_error(calibrated @ inputs, outputs)
+
+    def phase_aligned_matrix_error(matrix):
+        # Diagnostic only: ideal target is used to fit one common phase.
+        # No amplitude normalization; this is not a receiver correction.
+        phase = np.angle(np.vdot(target, matrix))
+        return relative_error(matrix*np.exp(-1j*phase), target)
     metadata = {
         "status": "PRELIMINARY: analytical/behavioral, no PDK or device validation",
         "target": "normalized four-point DFT", "sanity_checks": checks,
         "ideal_matrix_error": ideal_error,
         "uncalibrated_matrix_error": relative_error(uncalibrated, target),
         "calibrated_matrix_error": relative_error(calibrated, target),
+        "uncalibrated_phase_aligned_matrix_error_diagnostic": phase_aligned_matrix_error(uncalibrated),
+        "calibrated_phase_aligned_matrix_error_diagnostic": phase_aligned_matrix_error(calibrated),
         "held_out_error_before": before, "held_out_error_after": after,
         "design_residual_calls_not_calibration": design_calls,
         "calibration_objective_evaluations": len(history),
+        "calibration_observation_calls": observation_calls,
         "calibration_acquisitions": 4*len(history),
-        "held_out_acquisitions_per_condition": 64,
-        "held_out_acquisitions_both_conditions": 128,
+        "held_out_equivalent_acquisitions_per_condition": 64,
+        "held_out_equivalent_acquisitions_both_conditions": 128,
+        "held_out_evaluation_mode": "computed from reconstructed noiseless matrices; no independent observations",
         "calibration_protocol": "bounded Powell refinement only; phase-sweep stage not implemented",
         "optimizer_success": bool(result.success), "optimizer_message": str(result.message),
         "device_seed": 42, "design_seed": 8803, "held_out_seed": 2026,
