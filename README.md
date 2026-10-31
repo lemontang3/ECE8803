@@ -8,6 +8,8 @@ ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay G
 
 **Current task: [PDR triage and execution gates](docs/pdr/triage-and-scope.md).**
 
+**First hands-on session: [Understand and reproduce one MZI](docs/pdr/mzi-first-session.md).**
+
 - **[Complete execution plan: PDR through final submission](docs/project-execution-plan.md)**
 - **[Your actions: exactly what to do and why](docs/your-actions.md)**
 - [Course requirements and grading sources](docs/requirements-and-sources.md)
