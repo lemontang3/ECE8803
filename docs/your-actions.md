@@ -14,7 +14,7 @@ The [master plan](project-execution-plan.md) holds the complete workflow. This p
 
 ### 2. Open the system/model with one teammate — about 30–45 minutes
 
-**Do:** trace a complex input through the two couplers and phases of one MZI, then through the four-mode mesh. Use `models/README.md`, `models/mesh.py`, and the [physical contract](design/physical-model-contract.md).
+**Do:** start with the [three single-MZI checks](pdr/mzi-first-session.md), then trace the four-mode mesh. Use `models/README.md`, `models/mesh.py`, and the [physical contract](design/physical-model-contract.md).
 
 **Explain aloud:** what θ and φ each control; why there are six MZIs and 16 commands; why the ideal lossless mesh is unitary and a lossy implementation generally is not; why powers alone cannot verify signed/complex outputs; which blocks are off-chip.
 
