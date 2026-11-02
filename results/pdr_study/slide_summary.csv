@@ -1,0 +1,6 @@
+scenario,unique_devices,statistic,before_field_error_percent,after_field_error_percent,before_correct_of30,after_correct_of30,below5pct_count
+nominal,1,single deterministic device,4.174954079814099e-11,4.174954079814099e-11,[29],[29],1
+phase_only,5,median of five fixed device seeds,16.798463097015894,5.15445614989931,"[29, 29, 29, 27, 29]","[29, 29, 29, 29, 29]",2
+splitter_only,5,median of five fixed device seeds,5.129990209749202,2.4026418301793004,"[29, 29, 29, 29, 29]","[29, 29, 29, 29, 29]",5
+thermal_only,1,single deterministic device,45.07910111989113,13.74136580578527,[29],[26],0
+combined,5,median of five fixed device seeds,45.11614036128147,11.754968549114112,"[29, 29, 29, 28, 28]","[28, 28, 28, 27, 27]",0

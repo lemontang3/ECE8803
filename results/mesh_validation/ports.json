@@ -1,0 +1,1362 @@
+[
+  {
+    "name": "mzi_0_phi_l_e1",
+    "type": "electrical",
+    "center_um": [
+      -15.9,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_l_e2",
+    "type": "electrical",
+    "center_um": [
+      -10.4,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_l_e3",
+    "type": "electrical",
+    "center_um": [
+      -4.9,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_l_e4",
+    "type": "electrical",
+    "center_um": [
+      -10.4,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_r_e1",
+    "type": "electrical",
+    "center_um": [
+      204.9,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_r_e2",
+    "type": "electrical",
+    "center_um": [
+      210.4,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_r_e3",
+    "type": "electrical",
+    "center_um": [
+      215.9,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_phi_r_e4",
+    "type": "electrical",
+    "center_um": [
+      210.4,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_l_e1",
+    "type": "electrical",
+    "center_um": [
+      284.1,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_l_e2",
+    "type": "electrical",
+    "center_um": [
+      289.6,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_l_e3",
+    "type": "electrical",
+    "center_um": [
+      295.1,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_l_e4",
+    "type": "electrical",
+    "center_um": [
+      289.6,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_r_e1",
+    "type": "electrical",
+    "center_um": [
+      504.90000000000003,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_r_e2",
+    "type": "electrical",
+    "center_um": [
+      510.40000000000003,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_r_e3",
+    "type": "electrical",
+    "center_um": [
+      515.9,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_0_theta_r_e4",
+    "type": "electrical",
+    "center_um": [
+      510.40000000000003,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_l_e1",
+    "type": "electrical",
+    "center_um": [
+      -15.9,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_l_e2",
+    "type": "electrical",
+    "center_um": [
+      -10.4,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_l_e3",
+    "type": "electrical",
+    "center_um": [
+      -4.9,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_l_e4",
+    "type": "electrical",
+    "center_um": [
+      -10.4,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_r_e1",
+    "type": "electrical",
+    "center_um": [
+      204.9,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_r_e2",
+    "type": "electrical",
+    "center_um": [
+      210.4,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_r_e3",
+    "type": "electrical",
+    "center_um": [
+      215.9,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_phi_r_e4",
+    "type": "electrical",
+    "center_um": [
+      210.4,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_l_e1",
+    "type": "electrical",
+    "center_um": [
+      284.1,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_l_e2",
+    "type": "electrical",
+    "center_um": [
+      289.6,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_l_e3",
+    "type": "electrical",
+    "center_um": [
+      295.1,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_l_e4",
+    "type": "electrical",
+    "center_um": [
+      289.6,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_r_e1",
+    "type": "electrical",
+    "center_um": [
+      504.90000000000003,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_r_e2",
+    "type": "electrical",
+    "center_um": [
+      510.40000000000003,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_r_e3",
+    "type": "electrical",
+    "center_um": [
+      515.9,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_1_theta_r_e4",
+    "type": "electrical",
+    "center_um": [
+      510.40000000000003,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "in_0",
+    "type": "optical",
+    "center_um": [
+      -300.0,
+      300.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "in_1",
+    "type": "optical",
+    "center_um": [
+      -300.0,
+      200.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "in_2",
+    "type": "optical",
+    "center_um": [
+      -300.0,
+      100.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "in_3",
+    "type": "optical",
+    "center_um": [
+      -300.0,
+      0.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "mzi_2_phi_l_e1",
+    "type": "electrical",
+    "center_um": [
+      884.1,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_l_e2",
+    "type": "electrical",
+    "center_um": [
+      889.6,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_l_e3",
+    "type": "electrical",
+    "center_um": [
+      895.1,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_l_e4",
+    "type": "electrical",
+    "center_um": [
+      889.6,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_r_e1",
+    "type": "electrical",
+    "center_um": [
+      1104.9,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_r_e2",
+    "type": "electrical",
+    "center_um": [
+      1110.4,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_r_e3",
+    "type": "electrical",
+    "center_um": [
+      1115.9,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_phi_r_e4",
+    "type": "electrical",
+    "center_um": [
+      1110.4,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_l_e1",
+    "type": "electrical",
+    "center_um": [
+      1184.1000000000001,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_l_e2",
+    "type": "electrical",
+    "center_um": [
+      1189.6000000000001,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_l_e3",
+    "type": "electrical",
+    "center_um": [
+      1195.1000000000001,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_l_e4",
+    "type": "electrical",
+    "center_um": [
+      1189.6000000000001,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_r_e1",
+    "type": "electrical",
+    "center_um": [
+      1404.9,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_r_e2",
+    "type": "electrical",
+    "center_um": [
+      1410.4,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_r_e3",
+    "type": "electrical",
+    "center_um": [
+      1415.9,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_2_theta_r_e4",
+    "type": "electrical",
+    "center_um": [
+      1410.4,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_l_e1",
+    "type": "electrical",
+    "center_um": [
+      1784.1000000000001,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_l_e2",
+    "type": "electrical",
+    "center_um": [
+      1789.6000000000001,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_l_e3",
+    "type": "electrical",
+    "center_um": [
+      1795.1000000000001,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_l_e4",
+    "type": "electrical",
+    "center_um": [
+      1789.6000000000001,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_r_e1",
+    "type": "electrical",
+    "center_um": [
+      2004.9,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_r_e2",
+    "type": "electrical",
+    "center_um": [
+      2010.4,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_r_e3",
+    "type": "electrical",
+    "center_um": [
+      2015.9,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_phi_r_e4",
+    "type": "electrical",
+    "center_um": [
+      2010.4,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_l_e1",
+    "type": "electrical",
+    "center_um": [
+      2084.1,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_l_e2",
+    "type": "electrical",
+    "center_um": [
+      2089.6,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_l_e3",
+    "type": "electrical",
+    "center_um": [
+      2095.1,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_l_e4",
+    "type": "electrical",
+    "center_um": [
+      2089.6,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_r_e1",
+    "type": "electrical",
+    "center_um": [
+      2304.9,
+      265.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_r_e2",
+    "type": "electrical",
+    "center_um": [
+      2310.4,
+      270.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_r_e3",
+    "type": "electrical",
+    "center_um": [
+      2315.9,
+      265.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_3_theta_r_e4",
+    "type": "electrical",
+    "center_um": [
+      2310.4,
+      259.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_l_e1",
+    "type": "electrical",
+    "center_um": [
+      1784.1000000000001,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_l_e2",
+    "type": "electrical",
+    "center_um": [
+      1789.6000000000001,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_l_e3",
+    "type": "electrical",
+    "center_um": [
+      1795.1000000000001,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_l_e4",
+    "type": "electrical",
+    "center_um": [
+      1789.6000000000001,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_r_e1",
+    "type": "electrical",
+    "center_um": [
+      2004.9,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_r_e2",
+    "type": "electrical",
+    "center_um": [
+      2010.4,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_r_e3",
+    "type": "electrical",
+    "center_um": [
+      2015.9,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_phi_r_e4",
+    "type": "electrical",
+    "center_um": [
+      2010.4,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_l_e1",
+    "type": "electrical",
+    "center_um": [
+      2084.1,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_l_e2",
+    "type": "electrical",
+    "center_um": [
+      2089.6,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_l_e3",
+    "type": "electrical",
+    "center_um": [
+      2095.1,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_l_e4",
+    "type": "electrical",
+    "center_um": [
+      2089.6,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_r_e1",
+    "type": "electrical",
+    "center_um": [
+      2304.9,
+      65.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_r_e2",
+    "type": "electrical",
+    "center_um": [
+      2310.4,
+      70.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_r_e3",
+    "type": "electrical",
+    "center_um": [
+      2315.9,
+      65.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_4_theta_r_e4",
+    "type": "electrical",
+    "center_um": [
+      2310.4,
+      59.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_l_e1",
+    "type": "electrical",
+    "center_um": [
+      2684.1,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_l_e2",
+    "type": "electrical",
+    "center_um": [
+      2689.6,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_l_e3",
+    "type": "electrical",
+    "center_um": [
+      2695.1,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_l_e4",
+    "type": "electrical",
+    "center_um": [
+      2689.6,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_r_e1",
+    "type": "electrical",
+    "center_um": [
+      2904.9,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_r_e2",
+    "type": "electrical",
+    "center_um": [
+      2910.4,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_r_e3",
+    "type": "electrical",
+    "center_um": [
+      2915.9,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_phi_r_e4",
+    "type": "electrical",
+    "center_um": [
+      2910.4,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_l_e1",
+    "type": "electrical",
+    "center_um": [
+      2984.1,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_l_e2",
+    "type": "electrical",
+    "center_um": [
+      2989.6,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_l_e3",
+    "type": "electrical",
+    "center_um": [
+      2995.1,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_l_e4",
+    "type": "electrical",
+    "center_um": [
+      2989.6,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_r_e1",
+    "type": "electrical",
+    "center_um": [
+      3204.9,
+      165.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_r_e2",
+    "type": "electrical",
+    "center_um": [
+      3210.4,
+      170.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_r_e3",
+    "type": "electrical",
+    "center_um": [
+      3215.9,
+      165.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "mzi_5_theta_r_e4",
+    "type": "electrical",
+    "center_um": [
+      3210.4,
+      159.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "out_0",
+    "type": "optical",
+    "center_um": [
+      3800.0,
+      300.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "output_phase_0_l_e1",
+    "type": "electrical",
+    "center_um": [
+      3584.1,
+      300.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_l_e2",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      305.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_l_e3",
+    "type": "electrical",
+    "center_um": [
+      3595.1,
+      300.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_l_e4",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      294.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_r_e1",
+    "type": "electrical",
+    "center_um": [
+      3804.9,
+      300.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_r_e2",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      305.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_r_e3",
+    "type": "electrical",
+    "center_um": [
+      3815.9,
+      300.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_0_r_e4",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      294.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "out_1",
+    "type": "optical",
+    "center_um": [
+      3800.0,
+      200.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "output_phase_1_l_e1",
+    "type": "electrical",
+    "center_um": [
+      3584.1,
+      200.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_l_e2",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      205.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_l_e3",
+    "type": "electrical",
+    "center_um": [
+      3595.1,
+      200.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_l_e4",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      194.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_r_e1",
+    "type": "electrical",
+    "center_um": [
+      3804.9,
+      200.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_r_e2",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      205.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_r_e3",
+    "type": "electrical",
+    "center_um": [
+      3815.9,
+      200.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_1_r_e4",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      194.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "out_2",
+    "type": "optical",
+    "center_um": [
+      3800.0,
+      100.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "output_phase_2_l_e1",
+    "type": "electrical",
+    "center_um": [
+      3584.1,
+      100.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_l_e2",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      105.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_l_e3",
+    "type": "electrical",
+    "center_um": [
+      3595.1,
+      100.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_l_e4",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      94.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_r_e1",
+    "type": "electrical",
+    "center_um": [
+      3804.9,
+      100.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_r_e2",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      105.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_r_e3",
+    "type": "electrical",
+    "center_um": [
+      3815.9,
+      100.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_2_r_e4",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      94.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "out_3",
+    "type": "optical",
+    "center_um": [
+      3800.0,
+      0.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 0.5
+  },
+  {
+    "name": "output_phase_3_l_e1",
+    "type": "electrical",
+    "center_um": [
+      3584.1,
+      0.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_l_e2",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      5.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_l_e3",
+    "type": "electrical",
+    "center_um": [
+      3595.1,
+      0.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_l_e4",
+    "type": "electrical",
+    "center_um": [
+      3589.6,
+      -5.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_r_e1",
+    "type": "electrical",
+    "center_um": [
+      3804.9,
+      0.0
+    ],
+    "orientation_deg": 180.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_r_e2",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      5.5
+    ],
+    "orientation_deg": 90.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_r_e3",
+    "type": "electrical",
+    "center_um": [
+      3815.9,
+      0.0
+    ],
+    "orientation_deg": 0.0,
+    "width_um": 11.0
+  },
+  {
+    "name": "output_phase_3_r_e4",
+    "type": "electrical",
+    "center_um": [
+      3810.4,
+      -5.5
+    ],
+    "orientation_deg": 270.0,
+    "width_um": 11.0
+  }
+]

@@ -1,6 +1,6 @@
 # Calibration and inference protocol
 
-Proposed implementation contract, October 29, 2026. Numerical budgets and ensemble sizes below are team design choices, not course requirements or measured process data. The existing pilot implements refinement only; it does not establish completion of this protocol.
+Implementation contract updated **November 1, 2026**. The [current study](../../results/pdr_study/README.md) implements both stages, held-out verification and frozen inference for 20 unique behavioral cases. Numerical budgets/distributions are team choices, not course requirements or measured process data. Real optical loss, receiver noise/drift, physical thermal coupling and licensed component extraction remain open.
 
 ## 1. What is calibrated and observed
 
@@ -30,11 +30,13 @@ Powell is a local, derivative-free refinement method; “full-mesh” means all 
 | Refinement: at most 200 × 4 | 800 |
 | Calibration subtotal | **2,340** |
 | Held-out verification: 64 inputs × two conditions | 128 |
-| Calibration plus verification | **2,468** |
+| Calibration plus verification, excluding inference | **2,468** |
+| Inference: 30 test examples × two conditions | 60 |
+| Maximum per unique case including inference | **2,528** |
 
-The table is a conservative ceiling under the parallel-readout convention. It excludes dedicated receiver/reference characterization and additional noisy confirmation measurements. R repetitions multiply the relevant probe counts by R; sequential output channels and reference phase stepping require their own explicit factors. Do not translate this count into elapsed time without settling and integration times. Inference acquisitions are a separate workload.
+The table is a conservative ceiling under the parallel-readout convention. It excludes dedicated receiver/reference characterization and additional noisy confirmation measurements. R repetitions multiply the relevant probe counts by R; sequential output channels and reference phase stepping require their own explicit factors. Do not translate this count into elapsed time without settling and integration times. The 60 inference acquisitions are shown separately so the earlier 2,468 figure is never described as including inference. Ideal reference calculations and offline classifier training are not hardware acquisitions.
 
-The measurement log must identify stage, controls, input, output, repetition, and noise/reference realization. Ideal-model programming computations are not hardware calibration acquisitions. Stored baseline observations may be reused without another acquisition, but remeasuring the same setting is counted again. For noisy measurements, independently confirm the selected best setting and count that confirmation; selecting the smallest noisy observation alone can give an optimistic result.
+The current 20 unique cases log **50,444 acquisitions**; 19 exhaust refinement budget, while the nominal case stops earlier. The [saved-log audit](../../results/pdr_study/audit.json) verifies counts, held-out errors and frozen inference predictions. The measurement log must identify stage, controls, input and output, plus repetition/noise/reference realization when those effects are introduced. Ideal-model programming computations are not hardware calibration acquisitions. Stored baseline observations may be reused without another acquisition, but remeasuring the same setting is counted again. The static simulator may cache a matrix at unchanged controls; it still applies/logs each fresh probe. This is not independent physical/noisy receiver evidence. For noisy measurements, independently confirm the selected best setting and count that confirmation; selecting the smallest noisy observation alone can give an optimistic result.
 
 ## 4. Metrics and acceptance
 
@@ -46,7 +48,7 @@ Report mean basis-input transmission eta = ||T||F² / 4 and insertion loss −10
 
 The proposal's <5% normalized output error and at least twofold median recovery remain objectives, not guaranteed outcomes. Before testing them, freeze the metric, nominal operating condition, target-matrix set, device ensemble, and calibration budget. Report median errors before/after, the ratio of those medians, interquartile ranges, worst cases, and counts meeting the threshold. Zero baseline error makes a recovery ratio uninformative; report absolute errors instead.
 
-The [October 29 PDR triage](../pdr/triage-and-scope.md#4-freeze-the-accuracy-question-before-optimizing) fixes the first calibration benchmark: the Fourier target with phase-offset sigma 0.10 rad, balanced couplers, no thermal coupling/loss/noise, continuous bounded controls and stable coherent readout. The provisional <5% raw output-error objective is unmet at 5.934% in the first run. Ideal numerical model agreement is a separate 1e-10 consistency test. Broader loss/variation thresholds must be defined separately; uniform 1 dB attenuation alone produces about 10.9% raw field error against an unattenuated target.
+The [October 29 PDR triage](../pdr/triage-and-scope.md#4-freeze-the-accuracy-question-before-optimizing) fixes the first calibration benchmark: the Fourier target with phase-offset sigma 0.10 rad, balanced couplers, no thermal coupling/loss/noise, continuous bounded controls and stable coherent readout. The first run reached 5.934%; the current n=5 phase-only median is 5.15%, above the provisional <5% raw output-error objective. Do not use ideal zero-error nominal programming as evidence of calibration success. Ideal numerical model agreement is a separate 1e-10 consistency test. Broader loss/variation thresholds must be defined separately; uniform 1 dB attenuation alone produces about 10.9% raw field error against an unattenuated target.
 
 ## 5. Device and control assumptions
 
@@ -66,33 +68,43 @@ These are assumed sensitivities, not foundry tolerances. Preserve one device's p
 
 Standard imperfect MZIs can have unreachable splitting states. Calibration failure can therefore reflect hardware limitations as well as optimizer limitations; modified architectures in the literature do not guarantee complete correction in this ordinary mesh. [Hamerly et al., 2022](https://arxiv.org/html/2109.05367v2)
 
-## 6. Planned experiment matrix
+## 6. Executed PDR matrix and later extensions
 
-**PDR priority after triage:** one fully logged phase-only case (seed 42, now available), followed by a separate declared thermal sensitivity if time permits. Preserve the earlier combined-error pilot separately. The five-device seeds 40–44 study is an optional extension and does not gate schematic, floorplan, representative-cell evidence or rehearsal; five devices would still not establish yield.
+The declared PDR study uses paired seeds **40–44**. Each seed draws 16 Gaussian phase offsets (σ=0.10 rad), then 12 Gaussian splitter offsets (σ=0.03 absolute power fraction, clipped split to [0,1]). Draws are reused across conditions; c=0.02 is symmetric nearest-index coupling. All runs use the same Fourier target and lossless/noiseless receiver/control assumptions.
 
-**Principal final study:** use device seeds 40–59 (20 devices) per principal scenario: nominal, phase-only, splitter-only, thermal-only, and combined. Suggested nonzero settings for these principal cases are sigma_phi = 0.10 rad, sigma_k = 0.03, and c = 0.02. The nominal case uses zero variation. Freeze target matrices before comparing algorithms: identity, one specified permutation, normalized Fourier, and five saved Haar-random unitaries. Validate ideal programming for every target first.
+| Scenario | Independent devices | Raw held-out error before → after | Interpretation |
+|---|---:|---:|---|
+| Nominal | 1 deterministic | 0.00% → 0.00% | Numerical reference, not calibration recovery |
+| Phase-only | 5 stochastic | 16.80% → 5.15% median | Median remains above the provisional 5% benchmark |
+| Splitter-only | 5 stochastic | 5.13% → 2.40% median | Assumed splitter-distribution result |
+| Thermal-only | 1 deterministic | 45.08% → 13.74% | One sensitivity device; five seed aliases do not create an ensemble |
+| Combined | 5 stochastic | 45.12% → 11.75% median | Paired phase/split draws plus assumed thermal interaction |
 
-Then perform one-factor sensitivity sweeps over the declared levels with the same seed list. Add explicitly specified loss-only, receiver-noise-only, and combined loss/noise cases after their model definitions are agreed. Do not silently claim the current lossless/noiseless case represents them. Avoid an unnecessary full Cartesian sweep until isolated effects are understood.
+There are **17 unique principal devices**. A seed-42 sensitivity holds phase/split errors fixed and changes c through 0/0.02/0.05/0.10; its c=0.02 case is the same combined run and reused explicitly. Three additional cases make **20 unique cases** total. All outcomes are retained, including budget stops and worse inference. Report the complete thermal trend, not a selected favorable calibration/inference point.
 
-Keep held-out probe generation separate (proposed seed 2026). Record failed programming, calibration-budget exhaustion, and unreachable cases rather than filtering them out. For noise studies, add independent fixed noise seeds and distinguish across-device variation from repeated-readout noise. Ensemble sizes here are practical proposed choices; expand them if conclusions depend strongly on sampling.
+The [summary](../../results/pdr_study/summary.json) saves aliases, per-case errors, optimizer termination, correct counts and source/version hashes; the [audit](../../results/pdr_study/audit.json) checks recorded observations and paired draws. Sixty-four held-out probe vectors use seed 2026 and are excluded from optimization. Small n and one target do not establish yield or general physical robustness.
+
+**CDR/final extensions:** first replace assumptions with available physical parameters and routed phase/loss. Then freeze definitions for uniform/differential loss, receiver noise/drift and physical heater adjacency before running those studies. More targets or stochastic devices may be useful, but are not PDR gates. A possible later stochastic set is seeds 40–59; deterministic nominal/thermal-only settings still have n=1 unless genuinely varying parameters are introduced. Identity/permutation/random-unitary programming must be verified before comparing algorithms on those targets. Avoid an unnecessary full Cartesian sweep; separate across-device variation from repeated-readout noise.
 
 ## 7. Small inference demonstration
 
 Use the Iris dataset: 150 samples, four real features, three classes. Record the exact loader/package version, since dataset versions can differ. [Official dataset documentation](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html)
 
-1. Save a stratified split with 90 training, 30 validation, and 30 test examples; proposed split seed 8803. Save indices so every condition uses identical samples.
+1. Save a stratified split with 90 training, 30 validation, and 30 test examples; split seed 8803. Save indices so every condition uses identical samples.
 2. Fit feature preprocessing on training data only. Declare the common amplitude scaling and external encoding of negative values through phase/sign. Do not silently normalize away each sample's magnitude; if per-sample normalization is chosen, justify it and use that same representation in every baseline.
 3. Use the already-validated Fourier matrix as a fixed photonic transform. Form digital features [Re(Ux), Im(Ux)] from the modeled coherent receiver.
 4. Train a small digital logistic/softmax readout on ideal training features. Select regularization using validation data, then freeze preprocessing, optical target, and readout weights.
 5. Calibrate the hardware using optical probe responses only, never test labels. Evaluate ideal, imperfect uncalibrated, and calibrated predictions on the frozen test set. Do not retrain the classifier after each hardware change.
 6. Report correct predictions out of 30, accuracy, confusion matrices, and corresponding optical errors. Use the same prespecified device seeds; retain cases with unchanged or worsened accuracy.
 
+**Current frozen result:** validation chooses C=100 from [.01,.1,1,10,100] with the smallest-C tie rule. Ideal test accuracy is **29/30**. The training-fitted common amplitude scale caps training-vector norm at one; test maxima are recorded without test-derived rescaling or clipping. All five combined devices lose one correct example after calibration, thermal-only falls **29→26**, and one phase-only device improves **27→29**; other principal before/after counts are unchanged. Complete predictions/confusion matrices and frozen coefficients are retained in the study. These adverse outcomes are part of the result, not failed runs to omit.
+
 Call this a **hybrid inference demo with a fixed photonic transform**. It is not a trained all-optical network or evidence of speed/energy advantage. The digital classifier can absorb an ideal fixed invertible transform during training; this experiment studies sensitivity and calibration recovery of that frozen model. A 30-example test set changes by 3.33 percentage points per example, so interpret small differences cautiously. If learning the optical transform becomes a later goal, train constrained MZI phases in software and freeze that target before hardware calibration.
 
 ## 8. Review checkpoints
 
-- **PDR:** explain this algorithm, budget, receiver contract, and sensitivity assumptions; present honest initial evidence and a complete inference experiment design. Show a small inference result only if it is validated.
-- **CDR:** demonstrate both calibration stages, paired device results, defined loss/noise cases, layout-related thermal adjacency, and the inference comparison.
+- **PDR:** explain the implemented algorithm/budget, receiver contract, paired results and frozen inference—including adverse outcomes. Distinguish geometric/behavioral checks from licensed physical extraction; finish export review and team rehearsal.
+- **CDR:** integrate physical parameters and routed phase/loss; add defined loss/noise and layout-related thermal models; rerun the paired calibration/inference comparison and close major full-layout risks.
 - **Final:** supply reproducible data and controls, acquisition logs, failure cases, exact parameter provenance, layout/netlist agreement, and actual performance against the frozen targets.
 
 Every team member should be able to explain why coherent detection is needed, what one acquisition means, how crosstalk changes the control problem, and why matrix-error recovery does not guarantee classification-accuracy recovery.

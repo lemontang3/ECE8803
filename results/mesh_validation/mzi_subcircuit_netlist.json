@@ -1,0 +1,60 @@
+{
+  "instances": {
+    "arm_lower": {
+      "component": "pai_compute_straight",
+      "settings": {
+        "length": 200
+      }
+    },
+    "combiner": {
+      "component": "pai_compute_coupler",
+      "settings": {
+        "gap": 0.236,
+        "length": 20,
+        "dy": 30,
+        "dx": 40
+      }
+    },
+    "input_lower": {
+      "component": "pai_compute_straight",
+      "settings": {
+        "length": 200
+      }
+    },
+    "phi": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      }
+    },
+    "splitter": {
+      "component": "pai_compute_coupler",
+      "settings": {
+        "gap": 0.236,
+        "length": 20,
+        "dy": 30,
+        "dx": 40
+      }
+    },
+    "theta": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      }
+    }
+  },
+  "connections": {
+    "arm_lower,o1": "splitter,o4",
+    "arm_lower,o2": "combiner,o1",
+    "combiner,o2": "theta,o2",
+    "input_lower,o2": "splitter,o1",
+    "phi,o2": "splitter,o2",
+    "splitter,o3": "theta,o1"
+  },
+  "ports": {
+    "in_0": "phi,o1",
+    "in_1": "input_lower,o1",
+    "out_0": "combiner,o3",
+    "out_1": "combiner,o4"
+  }
+}

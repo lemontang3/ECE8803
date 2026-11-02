@@ -1,14 +1,16 @@
 # Instructor feedback and acceptance criteria
 
-Status: incorporated in the design plan; implementation and experiments tracked separately.
+Updated **November 1, 2026**. All four comments have an explicit response; physical extraction and team presentation review remain open.
 
-| Instructor request | Planned response | Evidence required |
+| Instructor request | Implemented response | Evidence and remaining limitation |
 |---|---|---|
-| Specify calibration algorithm and measurement budget | 24-point terminal-response coordinate scans followed by bounded full-mesh refinement, initially Powell; 16 controls assumed | Observable scan decisions, control bounds, receiver assumptions, objective definition, measured evaluation/acquisition count |
-| Include thermal crosstalk and stated split/phase spreads | Fixed virtual-chip errors; explicit sigma definitions and a coupling matrix | Parameter table with provenance; same virtual device before/after; isolated and combined sensitivity cases |
-| Small inference demo before/after calibration | Four-feature task with a unitary optical stage and fixed digital readout | Fixed train/test split, frozen weights/preprocessing, ideal/uncalibrated/calibrated accuracy; no test-label use in calibration |
-| Replace TPU motivation | Shen, Clements, Hamerly photonic references | Cited motivation tied to the implemented core; no unsupported TPU speed/energy comparison |
+| Specify calibration algorithm and measurement budget | One pass of 24-point terminal-response scans over 16 controls, followed by bounded Powell refinement (≤200 evaluations), retaining the best measured setting | [Study and logs](../../results/pdr_study/README.md); 19/20 unique cases exhaust refinement budget, so convergence is not claimed |
+| Include thermal crosstalk and split/phase spreads | Paired seeds 40–44; Gaussian phase σ=0.10 rad and split σ=0.03 absolute power fraction; nearest-index thermal c=0.02 and fixed-device c sensitivity | Five stochastic devices each for phase/split/combined; one deterministic nominal and thermal-only device each. These are assumed sensitivities, not physical thermal adjacency or foundry spreads |
+| Small inference demo before/after calibration | Frozen Iris 90/30/30 split, training-only preprocessing, fixed Fourier transform and validation-selected digital readout; calibration sees no labels | Ideal 29/30; phase-only one device improves by 2; combined all five worsen by 1; thermal-only 29→26. Report adverse results rather than promise recovery |
+| Replace TPU motivation with photonic references | Motivation centers on coherent photonic linear transformations and calibration, with Shen, Clements and Hamerly references | Preserve source citations in the [presentation workspace](../../presentation/README.md); no measured speed/energy advantage is claimed |
 
-The full protocol budgets baseline 4 + scans 1,536 + refinement 800 = **2340 calibration acquisitions**, plus 128 held-out probes to verify both before and after = **2468 total**. Four parallel coherent outputs are assumed. Repeats, reference scans, separate characterization and inference workloads add acquisitions. This protocol is now implemented and logged in the [phase-only experiment](../../results/pdr_phase_only/README.md); the earlier combined-error pilot is refinement-only. Thermal/splitter ensembles and the inference comparison remain pending.
+Budget per unique case: baseline 4 + scans 1,536 + refinement up to 800 = **2,340 calibration acquisitions**; before/after held-out verification adds 128 = **2,468 excluding inference**. Two 30-example inference evaluations add 60 = **2,528 maximum**. The audited 20-case study logs **50,444** acquisitions. Four simultaneous coherent outputs per probe are assumed; repeated/serial/reference measurements would add cost.
 
-Read the [calibration/inference contract](../design/calibration-and-inference-protocol.md) for the exact algorithm, metric, fixed splits, and budget. The terminal scans optimize measured end-to-end response; they do not claim isolated internal phase identification. Read the [master plan](../project-execution-plan.md) for all work packages.
+The scans optimize observable end-to-end complex response, not isolated internal phase identification. Powell is full-mesh local refinement, not a guaranteed global optimum. Optical-error reduction does not guarantee inference recovery; this is a substantive result to explain in the PDR.
+
+See the [experimental contract](../design/calibration-and-inference-protocol.md) for metrics, frozen inference and acquisition accounting; the [evidence register](evidence.md) for achieved claims; and the [FastX runbook](../simulation/fastx-runbook.md) for the next physical-model checkpoint. No licensed simulation result has been claimed.

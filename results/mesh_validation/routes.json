@@ -1,0 +1,314 @@
+[
+  {
+    "instance": "input_link_0",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      -300,
+      300
+    ],
+    "end_um": [
+      0,
+      265
+    ]
+  },
+  {
+    "instance": "input_link_1",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      -300,
+      200
+    ],
+    "end_um": [
+      0,
+      235
+    ]
+  },
+  {
+    "instance": "input_link_2",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      -300,
+      100
+    ],
+    "end_um": [
+      0,
+      65
+    ]
+  },
+  {
+    "instance": "input_link_3",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      -300,
+      0
+    ],
+    "end_um": [
+      0,
+      35
+    ]
+  },
+  {
+    "instance": "bypass_L1_C0",
+    "length_um": 600,
+    "geometry": "straight bypass",
+    "start_um": [
+      900,
+      300
+    ],
+    "end_um": [
+      1500,
+      300
+    ]
+  },
+  {
+    "instance": "bypass_L1_C3",
+    "length_um": 600,
+    "geometry": "straight bypass",
+    "start_um": [
+      900,
+      0
+    ],
+    "end_um": [
+      1500,
+      0
+    ]
+  },
+  {
+    "instance": "link_L1_C0",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      600,
+      265
+    ],
+    "end_um": [
+      900,
+      300
+    ]
+  },
+  {
+    "instance": "link_L1_C1",
+    "length_um": 311.23,
+    "geometry": "S-bend",
+    "start_um": [
+      600,
+      235
+    ],
+    "end_um": [
+      900,
+      165
+    ]
+  },
+  {
+    "instance": "link_L1_C2",
+    "length_um": 311.23,
+    "geometry": "S-bend",
+    "start_um": [
+      600,
+      65
+    ],
+    "end_um": [
+      900,
+      135
+    ]
+  },
+  {
+    "instance": "link_L1_C3",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      600,
+      35
+    ],
+    "end_um": [
+      900,
+      0
+    ]
+  },
+  {
+    "instance": "link_L2_C0",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      1500,
+      300
+    ],
+    "end_um": [
+      1800,
+      265
+    ]
+  },
+  {
+    "instance": "link_L2_C1",
+    "length_um": 311.23,
+    "geometry": "S-bend",
+    "start_um": [
+      1500,
+      165
+    ],
+    "end_um": [
+      1800,
+      235
+    ]
+  },
+  {
+    "instance": "link_L2_C2",
+    "length_um": 311.23,
+    "geometry": "S-bend",
+    "start_um": [
+      1500,
+      135
+    ],
+    "end_um": [
+      1800,
+      65
+    ]
+  },
+  {
+    "instance": "link_L2_C3",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      1500,
+      0
+    ],
+    "end_um": [
+      1800,
+      35
+    ]
+  },
+  {
+    "instance": "bypass_L3_C0",
+    "length_um": 600,
+    "geometry": "straight bypass",
+    "start_um": [
+      2700,
+      300
+    ],
+    "end_um": [
+      3300,
+      300
+    ]
+  },
+  {
+    "instance": "bypass_L3_C3",
+    "length_um": 600,
+    "geometry": "straight bypass",
+    "start_um": [
+      2700,
+      0
+    ],
+    "end_um": [
+      3300,
+      0
+    ]
+  },
+  {
+    "instance": "link_L3_C0",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      2400,
+      265
+    ],
+    "end_um": [
+      2700,
+      300
+    ]
+  },
+  {
+    "instance": "link_L3_C1",
+    "length_um": 311.23,
+    "geometry": "S-bend",
+    "start_um": [
+      2400,
+      235
+    ],
+    "end_um": [
+      2700,
+      165
+    ]
+  },
+  {
+    "instance": "link_L3_C2",
+    "length_um": 311.23,
+    "geometry": "S-bend",
+    "start_um": [
+      2400,
+      65
+    ],
+    "end_um": [
+      2700,
+      135
+    ]
+  },
+  {
+    "instance": "link_L3_C3",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      2400,
+      35
+    ],
+    "end_um": [
+      2700,
+      0
+    ]
+  },
+  {
+    "instance": "output_link_0",
+    "length_um": 300,
+    "geometry": "straight",
+    "start_um": [
+      3300,
+      300
+    ],
+    "end_um": [
+      3600,
+      300
+    ]
+  },
+  {
+    "instance": "output_link_1",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      3300,
+      165
+    ],
+    "end_um": [
+      3600,
+      200
+    ]
+  },
+  {
+    "instance": "output_link_2",
+    "length_um": 302.882,
+    "geometry": "S-bend",
+    "start_um": [
+      3300,
+      135
+    ],
+    "end_um": [
+      3600,
+      100
+    ]
+  },
+  {
+    "instance": "output_link_3",
+    "length_um": 300,
+    "geometry": "straight",
+    "start_um": [
+      3300,
+      0
+    ],
+    "end_um": [
+      3600,
+      0
+    ]
+  }
+]

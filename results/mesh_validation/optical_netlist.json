@@ -1,0 +1,280 @@
+{
+  "instances": {
+    "bypass_L1_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      }
+    },
+    "bypass_L1_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      }
+    },
+    "bypass_L3_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      }
+    },
+    "bypass_L3_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      }
+    },
+    "input_link_0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      }
+    },
+    "input_link_1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      }
+    },
+    "input_link_2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      }
+    },
+    "input_link_3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      }
+    },
+    "link_L1_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      }
+    },
+    "link_L1_C1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -70
+      }
+    },
+    "link_L1_C2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 70
+      }
+    },
+    "link_L1_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      }
+    },
+    "link_L2_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      }
+    },
+    "link_L2_C1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 70
+      }
+    },
+    "link_L2_C2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -70
+      }
+    },
+    "link_L2_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      }
+    },
+    "link_L3_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      }
+    },
+    "link_L3_C1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -70
+      }
+    },
+    "link_L3_C2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 70
+      }
+    },
+    "link_L3_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      }
+    },
+    "mzi_0": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      }
+    },
+    "mzi_1": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      }
+    },
+    "mzi_2": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      }
+    },
+    "mzi_3": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      }
+    },
+    "mzi_4": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      }
+    },
+    "mzi_5": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      }
+    },
+    "output_link_0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 0
+      }
+    },
+    "output_link_1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      }
+    },
+    "output_link_2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      }
+    },
+    "output_link_3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 0
+      }
+    },
+    "output_phase_0": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      }
+    },
+    "output_phase_1": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      }
+    },
+    "output_phase_2": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      }
+    },
+    "output_phase_3": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      }
+    }
+  },
+  "connections": {
+    "bypass_L1_C0,o1": "link_L1_C0,o2",
+    "bypass_L1_C0,o2": "link_L2_C0,o1",
+    "bypass_L1_C3,o1": "link_L1_C3,o2",
+    "bypass_L1_C3,o2": "link_L2_C3,o1",
+    "bypass_L3_C0,o1": "link_L3_C0,o2",
+    "bypass_L3_C0,o2": "output_link_0,o1",
+    "bypass_L3_C3,o1": "link_L3_C3,o2",
+    "bypass_L3_C3,o2": "output_link_3,o1",
+    "input_link_0,o2": "mzi_0,in_0",
+    "input_link_1,o2": "mzi_0,in_1",
+    "input_link_2,o2": "mzi_1,in_0",
+    "input_link_3,o2": "mzi_1,in_1",
+    "link_L1_C0,o1": "mzi_0,out_0",
+    "link_L1_C1,o1": "mzi_0,out_1",
+    "link_L1_C1,o2": "mzi_2,in_0",
+    "link_L1_C2,o1": "mzi_1,out_0",
+    "link_L1_C2,o2": "mzi_2,in_1",
+    "link_L1_C3,o1": "mzi_1,out_1",
+    "link_L2_C0,o2": "mzi_3,in_0",
+    "link_L2_C1,o1": "mzi_2,out_0",
+    "link_L2_C1,o2": "mzi_3,in_1",
+    "link_L2_C2,o1": "mzi_2,out_1",
+    "link_L2_C2,o2": "mzi_4,in_0",
+    "link_L2_C3,o2": "mzi_4,in_1",
+    "link_L3_C0,o1": "mzi_3,out_0",
+    "link_L3_C1,o1": "mzi_3,out_1",
+    "link_L3_C1,o2": "mzi_5,in_0",
+    "link_L3_C2,o1": "mzi_4,out_0",
+    "link_L3_C2,o2": "mzi_5,in_1",
+    "link_L3_C3,o1": "mzi_4,out_1",
+    "mzi_5,out_0": "output_link_1,o1",
+    "mzi_5,out_1": "output_link_2,o1",
+    "output_link_0,o2": "output_phase_0,o1",
+    "output_link_1,o2": "output_phase_1,o1",
+    "output_link_2,o2": "output_phase_2,o1",
+    "output_link_3,o2": "output_phase_3,o1"
+  },
+  "ports": {
+    "in_0": "input_link_0,o1",
+    "in_1": "input_link_1,o1",
+    "in_2": "input_link_2,o1",
+    "in_3": "input_link_3,o1",
+    "out_0": "output_phase_0,o2",
+    "out_1": "output_phase_1,o2",
+    "out_2": "output_phase_2,o2",
+    "out_3": "output_phase_3,o2"
+  }
+}

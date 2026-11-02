@@ -1,0 +1,132 @@
+{
+  "status": "review draft; team review and licensed physical simulation pending",
+  "main_slide_count": 7,
+  "backup_slide_count": 7,
+  "main_seconds": 450,
+  "transition_buffer_seconds": 30,
+  "font": "Helvetica Neue",
+  "source_sha256": {
+    "results/pdr_study/summary.json": "c72278b95aef691b6d9090ca52ad3a9262d921e1368b63e8acb9e2c11a8e5a87",
+    "results/mesh_validation/mesh_validation.json": "5c69d05903172918f1de55f9006d2074ddc39d296b5dff0c7d1850962cf90c90",
+    "results/mesh_validation/placement_concept.json": "f521bb8df343823120f2b0885ff7ac28447ed7a1c616f096f5fb5c60748ba0ff",
+    "results/pdk_validation/mzi_validation.json": "1d5d807f6354a778e7de60e94df97cdd3b2a709c470b1027e371b1d3cfa97573",
+    "presentation/build_pdr.mjs": "4e43e5233b83207d8e19546880df4c1bee272a1f5d57938e25743b169bdbe6ce"
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Calibration-Aware 4\u00d74 Photonic\nLinear Processor",
+      "main": true,
+      "seconds": 35,
+      "speaker": "Aparnaa"
+    },
+    {
+      "slide": 2,
+      "title": "System boundary and targets",
+      "main": true,
+      "seconds": 60,
+      "speaker": "Aparnaa"
+    },
+    {
+      "slide": 3,
+      "title": "Six MZIs and sixteen phase controls",
+      "main": true,
+      "seconds": 70,
+      "speaker": "Aparnaa"
+    },
+    {
+      "slide": 4,
+      "title": "Calibration algorithm and measurement budget",
+      "main": true,
+      "seconds": 60,
+      "speaker": "Tanmay"
+    },
+    {
+      "slide": 5,
+      "title": "Optical error falls, but inference can worsen",
+      "main": true,
+      "seconds": 110,
+      "speaker": "Tanmay"
+    },
+    {
+      "slide": 6,
+      "title": "Routed core and preliminary die placement",
+      "main": true,
+      "seconds": 70,
+      "speaker": "Sharanya"
+    },
+    {
+      "slide": 7,
+      "title": "Remaining physical checks and review questions",
+      "main": true,
+      "seconds": 45,
+      "speaker": "Sharanya"
+    },
+    {
+      "slide": 8,
+      "title": "MZI phase sweeps",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    },
+    {
+      "slide": 9,
+      "title": "Error definitions and optical throughput",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    },
+    {
+      "slide": 10,
+      "title": "Thermal sensitivity of one fixed virtual device",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    },
+    {
+      "slide": 11,
+      "title": "Frozen inference protocol and complete outcomes",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    },
+    {
+      "slide": 12,
+      "title": "FastX simulation queue",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    },
+    {
+      "slide": 13,
+      "title": "Optical and electrical interface accounting",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    },
+    {
+      "slide": 14,
+      "title": "References and assistance disclosure",
+      "main": false,
+      "seconds": null,
+      "speaker": "As needed"
+    }
+  ],
+  "physical_simulations": "not run",
+  "pdf_format": "high-resolution rendered preview; editable charts and text are in PPTX",
+  "files": [
+    "ECE8803_PDR_Review_Draft.pptx",
+    "ECE8803_PDR_Review_Draft.pdf"
+  ],
+  "validation": {
+    "slides_visually_reviewed": 14,
+    "pdf_pages": 14,
+    "package_integrity": "pass",
+    "native_chart_count": 4,
+    "native_table_count": 7,
+    "layout_findings": 0,
+    "layout_warnings": 0,
+    "first_party_pptx_reimport": "pass",
+    "native_powerpoint_application_execution": "not performed"
+  }
+}

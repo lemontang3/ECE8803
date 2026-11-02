@@ -1,0 +1,854 @@
+{
+  "status": "PLACEMENT CONCEPT; not a full-chip routed layout or DRC result",
+  "die_size_um": [
+    5400,
+    1800
+  ],
+  "die_area_mm2": 9.72,
+  "horizontal_size_derivation_um": {
+    "west_edge": 100.0,
+    "west_optical_fanout": 500.0,
+    "actual_core_width": 4115.9,
+    "east_optical_fanout": 500.0,
+    "east_edge": 100.0
+  },
+  "horizontal_sum_before_rounding_um": 5315.9,
+  "vertical_size_derivation_um": {
+    "south_edge": 100.0,
+    "south_pad_band": 200.0,
+    "south_wire_corridor": 100.0,
+    "reference_and_loopback_band": 200.0,
+    "core_reference_clearance": 200.0,
+    "actual_core_height": 311.0,
+    "north_wire_corridor": 300.0,
+    "north_pad_band": 200.0,
+    "north_edge": 100.0
+  },
+  "vertical_sum_before_rounding_um": 1711.0,
+  "rounding": "round each total upward to 100um; spare height extends north wiring clearance",
+  "actual_core_bbox_um": [
+    600.0,
+    800.0,
+    4115.9,
+    311.0
+  ],
+  "reference_mzi_placement_um": [
+    600.0,
+    480.0,
+    615.9,
+    35.75
+  ],
+  "loopback_reserved_bbox_um": [
+    1700.0,
+    440.0,
+    800.0,
+    120.0
+  ],
+  "pad_count": 36,
+  "core_pads": 32,
+  "reference_pads": 4,
+  "pad_row_span_um": 2630.0,
+  "pad_size_um": [
+    80,
+    80
+  ],
+  "pad_pitch_um": 150.0,
+  "optical_interface_count": 14,
+  "optical_interface_pitch_um": 127.0,
+  "assumptions": [
+    "independent two-terminal controls; no shared ground",
+    "18 pads per north/south row; positions only, no metal routes",
+    "7 optical interface reservations per west/east edge",
+    "500um initial optical fanout corridor each side, not route feasibility proof",
+    "200um core/reference clearance is provisional, not a thermal isolation result",
+    "loopback is a reserved block; geometry and path length remain unbuilt"
+  ],
+  "built_geometry": [
+    "routed six-MZI/four-phase core polygons",
+    "standalone reference MZI polygons"
+  ],
+  "not_built_or_verified": [
+    "fiber/edge couplers",
+    "interface fanout routes",
+    "pad metal/electrical fanout",
+    "loopback geometry",
+    "full-chip connectivity",
+    "thermal spacing",
+    "DRC"
+  ],
+  "pad_map": [
+    {
+      "pad_id": "P01",
+      "row": "north",
+      "center_um": [
+        1425.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 0,
+      "instance": "mzi_0",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P02",
+      "row": "north",
+      "center_um": [
+        1575.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 0,
+      "instance": "mzi_0",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P03",
+      "row": "north",
+      "center_um": [
+        1725.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 1,
+      "instance": "mzi_0",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P04",
+      "row": "north",
+      "center_um": [
+        1875.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 1,
+      "instance": "mzi_0",
+      "control": "phi",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P05",
+      "row": "north",
+      "center_um": [
+        2025.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 2,
+      "instance": "mzi_1",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P06",
+      "row": "north",
+      "center_um": [
+        2175.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 2,
+      "instance": "mzi_1",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P07",
+      "row": "north",
+      "center_um": [
+        2325.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 3,
+      "instance": "mzi_1",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P08",
+      "row": "north",
+      "center_um": [
+        2475.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 3,
+      "instance": "mzi_1",
+      "control": "phi",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P09",
+      "row": "north",
+      "center_um": [
+        2625.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 4,
+      "instance": "mzi_2",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P10",
+      "row": "north",
+      "center_um": [
+        2775.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 4,
+      "instance": "mzi_2",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P11",
+      "row": "north",
+      "center_um": [
+        2925.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 5,
+      "instance": "mzi_2",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P12",
+      "row": "north",
+      "center_um": [
+        3075.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 5,
+      "instance": "mzi_2",
+      "control": "phi",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P13",
+      "row": "north",
+      "center_um": [
+        3225.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 6,
+      "instance": "mzi_3",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P14",
+      "row": "north",
+      "center_um": [
+        3375.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 6,
+      "instance": "mzi_3",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P15",
+      "row": "north",
+      "center_um": [
+        3525.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 7,
+      "instance": "mzi_3",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P16",
+      "row": "north",
+      "center_um": [
+        3675.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 7,
+      "instance": "mzi_3",
+      "control": "phi",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P17",
+      "row": "north",
+      "center_um": [
+        3825.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 8,
+      "instance": "mzi_4",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P18",
+      "row": "north",
+      "center_um": [
+        3975.0,
+        1600
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 8,
+      "instance": "mzi_4",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P19",
+      "row": "south",
+      "center_um": [
+        1425.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 9,
+      "instance": "mzi_4",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P20",
+      "row": "south",
+      "center_um": [
+        1575.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 9,
+      "instance": "mzi_4",
+      "control": "phi",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P21",
+      "row": "south",
+      "center_um": [
+        1725.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 10,
+      "instance": "mzi_5",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P22",
+      "row": "south",
+      "center_um": [
+        1875.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 10,
+      "instance": "mzi_5",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P23",
+      "row": "south",
+      "center_um": [
+        2025.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 11,
+      "instance": "mzi_5",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P24",
+      "row": "south",
+      "center_um": [
+        2175.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 11,
+      "instance": "mzi_5",
+      "control": "phi",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P25",
+      "row": "south",
+      "center_um": [
+        2325.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 12,
+      "instance": "output_phase_0",
+      "control": "phase",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P26",
+      "row": "south",
+      "center_um": [
+        2475.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 12,
+      "instance": "output_phase_0",
+      "control": "phase",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P27",
+      "row": "south",
+      "center_um": [
+        2625.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 13,
+      "instance": "output_phase_1",
+      "control": "phase",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P28",
+      "row": "south",
+      "center_um": [
+        2775.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 13,
+      "instance": "output_phase_1",
+      "control": "phase",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P29",
+      "row": "south",
+      "center_um": [
+        2925.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 14,
+      "instance": "output_phase_2",
+      "control": "phase",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P30",
+      "row": "south",
+      "center_um": [
+        3075.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 14,
+      "instance": "output_phase_2",
+      "control": "phase",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P31",
+      "row": "south",
+      "center_um": [
+        3225.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 15,
+      "instance": "output_phase_3",
+      "control": "phase",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P32",
+      "row": "south",
+      "center_um": [
+        3375.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "core",
+      "control_index": 15,
+      "instance": "output_phase_3",
+      "control": "phase",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P33",
+      "row": "south",
+      "center_um": [
+        3525.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "reference_mzi",
+      "control_index": null,
+      "instance": "reference_mzi",
+      "control": "theta",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P34",
+      "row": "south",
+      "center_um": [
+        3675.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "reference_mzi",
+      "control_index": null,
+      "instance": "reference_mzi",
+      "control": "theta",
+      "terminal": "right"
+    },
+    {
+      "pad_id": "P35",
+      "row": "south",
+      "center_um": [
+        3825.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "reference_mzi",
+      "control_index": null,
+      "instance": "reference_mzi",
+      "control": "phi",
+      "terminal": "left"
+    },
+    {
+      "pad_id": "P36",
+      "row": "south",
+      "center_um": [
+        3975.0,
+        200.0
+      ],
+      "size_um": [
+        80.0,
+        80.0
+      ],
+      "block": "reference_mzi",
+      "control_index": null,
+      "instance": "reference_mzi",
+      "control": "phi",
+      "terminal": "right"
+    }
+  ],
+  "optical_interface_map": [
+    {
+      "id": "W1",
+      "side": "west",
+      "block": "core",
+      "logical_port": "in_0",
+      "reserved_center_um": [
+        100.0,
+        1281.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "W2",
+      "side": "west",
+      "block": "core",
+      "logical_port": "in_1",
+      "reserved_center_um": [
+        100.0,
+        1154.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "W3",
+      "side": "west",
+      "block": "core",
+      "logical_port": "in_2",
+      "reserved_center_um": [
+        100.0,
+        1027.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "W4",
+      "side": "west",
+      "block": "core",
+      "logical_port": "in_3",
+      "reserved_center_um": [
+        100.0,
+        900.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "W5",
+      "side": "west",
+      "block": "reference_mzi",
+      "logical_port": "in_0",
+      "reserved_center_um": [
+        100.0,
+        773.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "W6",
+      "side": "west",
+      "block": "reference_mzi",
+      "logical_port": "in_1",
+      "reserved_center_um": [
+        100.0,
+        646.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "W7",
+      "side": "west",
+      "block": "loopback_reserve",
+      "logical_port": "in",
+      "reserved_center_um": [
+        100.0,
+        519.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E1",
+      "side": "east",
+      "block": "core",
+      "logical_port": "out_0",
+      "reserved_center_um": [
+        5300,
+        1281.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E2",
+      "side": "east",
+      "block": "core",
+      "logical_port": "out_1",
+      "reserved_center_um": [
+        5300,
+        1154.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E3",
+      "side": "east",
+      "block": "core",
+      "logical_port": "out_2",
+      "reserved_center_um": [
+        5300,
+        1027.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E4",
+      "side": "east",
+      "block": "core",
+      "logical_port": "out_3",
+      "reserved_center_um": [
+        5300,
+        900.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E5",
+      "side": "east",
+      "block": "reference_mzi",
+      "logical_port": "out_0",
+      "reserved_center_um": [
+        5300,
+        773.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E6",
+      "side": "east",
+      "block": "reference_mzi",
+      "logical_port": "out_1",
+      "reserved_center_um": [
+        5300,
+        646.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    },
+    {
+      "id": "E7",
+      "side": "east",
+      "block": "loopback_reserve",
+      "logical_port": "out",
+      "reserved_center_um": [
+        5300,
+        519.0
+      ],
+      "status": "reserved interface location; coupler/fiber geometry not built"
+    }
+  ],
+  "source_sha256": {
+    "layout/mesh_cell.py": "f27c99d63b74280fe58ccb5707b1577a9616b80d88b73f11f1ead7cdba084c02",
+    "layout/mzi_cell.py": "1c20773774d553ca8d4c1eed09c3bcc77350df337cbc9295dfce2c8859565770",
+    "experiments/mesh_floorplan.py": "6305dfa3367eebd2d1a338f0e3a633393822407fc89f3aeceb3cf8695f9ea0fc"
+  }
+}

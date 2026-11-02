@@ -1,0 +1,83 @@
+{
+  "measurement_case_id": "thermal_sensitivity_seed42_c0.10",
+  "before": {
+    "raw_relative_field_matrix_error": 1.6180534991706428,
+    "common_phase_aligned_matrix_error_diagnostic": 0.7682181167882892,
+    "mean_basis_power_transmission": 1.0,
+    "mean_insertion_loss_db": -0.0,
+    "unitarity_residual_fro": 5.967650465983282e-16
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.7718681390174588,
+    "common_phase_aligned_matrix_error_diagnostic": 0.7691795003073552,
+    "mean_basis_power_transmission": 1.0,
+    "mean_insertion_loss_db": -0.0,
+    "unitarity_residual_fro": 4.84034479902731e-16
+  },
+  "after": {
+    "raw_relative_field_matrix_error": 0.6480215870650139,
+    "common_phase_aligned_matrix_error_diagnostic": 0.6238815841879068,
+    "mean_basis_power_transmission": 1.0,
+    "mean_insertion_loss_db": -0.0,
+    "unitarity_residual_fro": 5.494063970005862e-16
+  },
+  "held_out_error_before": 1.6402512560468019,
+  "held_out_error_after": 0.6243458053294961,
+  "inference_before_correct": 9,
+  "inference_after_correct": 20,
+  "inference_before_confusion": [
+    [
+      0,
+      3,
+      7
+    ],
+    [
+      1,
+      9,
+      0
+    ],
+    [
+      5,
+      5,
+      0
+    ]
+  ],
+  "inference_after_confusion": [
+    [
+      9,
+      1,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ]
+  ],
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "inference_before": 30,
+    "verification_after": 64,
+    "inference_after": 30
+  },
+  "objective_evaluation_counts": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "verification_acquisitions": 128,
+  "inference_acquisitions": 60,
+  "total_acquisitions": 2528,
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "checks": "bounds, exact acquisition counts, unchanged classifier, fresh field agreement, unitary matrices, monotone best observed error passed"
+}

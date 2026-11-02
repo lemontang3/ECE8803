@@ -1,0 +1,12 @@
+/Users/tanmaygupta/Desktop/ECE 8803/ECE8803/layout/mzi_cell.py:12: UserWarning: pai_pdk cells ['bend_circular', 'bend_euler', 'pad', 'taper'] share a name with a Generic PDK cell that other Generic PDK components depend on internally as a default. The original Generic PDK version stays registered under that name (gf.get_component(name) resolves to it); the pai_pdk wrapper is still usable directly, e.g. pai_pdk.bend_circular(...).
+  import pai_pdk as pai
+{
+  "die_size_um": [
+    5400,
+    1800
+  ],
+  "horizontal_sum_um": 5315.9,
+  "vertical_sum_um": 1711.0,
+  "pads": 36,
+  "optical_interfaces": 14
+}
