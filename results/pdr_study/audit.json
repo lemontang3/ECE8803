@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "unique_case_count": 20,
+  "logged_acquisitions": 50444,
+  "checks": [
+    "saved JSONL stage counts agree with metrics",
+    "stored inference fields match logs exactly",
+    "frozen coefficient replay reproduces every prediction",
+    "raw held-out errors independently recomputed from logs",
+    "current source hashes match; original simulation hashes retained separately after documentation-only correction",
+    "paired random draws identical across scenarios",
+    "thermal sensitivity phase/split parameters identical",
+    "all study Markdown local links resolve",
+    "README regenerated from persisted results without optimizer execution",
+    "all numerical artifacts unchanged by documentation-only correction"
+  ],
+  "cases": [
+    {
+      "case": "combined_seed40",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "combined_seed41",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "combined_seed42",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "combined_seed43",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "combined_seed44",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "nominal_seed40",
+      "saved_log_count": 2412,
+      "passed": true
+    },
+    {
+      "case": "phase_only_seed40",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "phase_only_seed41",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "phase_only_seed42",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "phase_only_seed43",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "phase_only_seed44",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "splitter_only_seed40",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "splitter_only_seed41",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "splitter_only_seed42",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "splitter_only_seed43",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "splitter_only_seed44",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "thermal_only_seed40",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "thermal_sensitivity_seed42_c0.00",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "thermal_sensitivity_seed42_c0.05",
+      "saved_log_count": 2528,
+      "passed": true
+    },
+    {
+      "case": "thermal_sensitivity_seed42_c0.10",
+      "saved_log_count": 2528,
+      "passed": true
+    }
+  ],
+  "markdown_links": [
+    {
+      "document": "results/pdr_study/README.md",
+      "target": "optical_error_by_scenario.png",
+      "exists": true
+    },
+    {
+      "document": "results/pdr_study/README.md",
+      "target": "inference_by_scenario.png",
+      "exists": true
+    },
+    {
+      "document": "results/pdr_study/README.md",
+      "target": "thermal_sensitivity_seed42.png",
+      "exists": true
+    }
+  ],
+  "documentation_correction_audit": {
+    "passed": true,
+    "unchanged_numerical_artifact_count": 86,
+    "original_simulation_source_hashes_retained": true,
+    "numerical_execution_prefix_unchanged": true,
+    "optimizer_rerun": false
+  }
+}

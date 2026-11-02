@@ -1,0 +1,83 @@
+{
+  "measurement_case_id": "thermal_only_seed40",
+  "before": {
+    "raw_relative_field_matrix_error": 0.4460151423383707,
+    "common_phase_aligned_matrix_error_diagnostic": 0.16293209675312437,
+    "mean_basis_power_transmission": 1.0000000000000009,
+    "mean_insertion_loss_db": -3.857309866213147e-15,
+    "unitarity_residual_fro": 2.1064875811932228e-15
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.2249275962097347,
+    "common_phase_aligned_matrix_error_diagnostic": 0.22269512481946452,
+    "mean_basis_power_transmission": 1.0000000000000009,
+    "mean_insertion_loss_db": -3.857309866213147e-15,
+    "unitarity_residual_fro": 2.115277115914413e-15
+  },
+  "after": {
+    "raw_relative_field_matrix_error": 0.1433147254056777,
+    "common_phase_aligned_matrix_error_diagnostic": 0.12832083941028585,
+    "mean_basis_power_transmission": 1.0000000000000009,
+    "mean_insertion_loss_db": -3.857309866213147e-15,
+    "unitarity_residual_fro": 2.6715465260391026e-15
+  },
+  "held_out_error_before": 0.4507910111989113,
+  "held_out_error_after": 0.1374136580578527,
+  "inference_before_correct": 29,
+  "inference_after_correct": 26,
+  "inference_before_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "inference_after_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      3,
+      7
+    ]
+  ],
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "inference_before": 30,
+    "verification_after": 64,
+    "inference_after": 30
+  },
+  "objective_evaluation_counts": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "verification_acquisitions": 128,
+  "inference_acquisitions": 60,
+  "total_acquisitions": 2528,
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "checks": "bounds, exact acquisition counts, unchanged classifier, fresh field agreement, unitary matrices, monotone best observed error passed"
+}

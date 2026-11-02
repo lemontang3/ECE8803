@@ -1,0 +1,36 @@
+# MODE 2025 R2: run ONCE in a NEW, EMPTY layout project.
+# Build only. No solver run or file overwrite.
+# Assumed baseline: vertical-wall 500 x 220 nm Si in uniform SiO2.
+# 220 nm follows the installed Generic layer stack, not the tutorial's 200 nm.
+# Does not yet implement Generic's 10-degree sidewall or finite BOX/substrate.
+
+wg_width = 0.5e-6;
+wg_height = 0.22e-6;
+
+addrect;
+set("name","oxide_cladding");
+set("x",0); set("x span",4e-6);
+set("y",0); set("y span",6e-6);
+set("z",wg_height/2); set("z span",6e-6);
+set("material","SiO2 (Glass) - Palik");
+set("override mesh order from material database",1); set("mesh order",3);
+
+addrect;
+set("name","wg_core");
+set("x",0); set("x span",4e-6);
+set("y",0); set("y span",wg_width);
+set("z min",0); set("z max",wg_height);
+set("material","Si (Silicon) - Palik");
+set("override mesh order from material database",1); set("mesh order",2);
+
+addfde;
+set("name","FDE");
+set("solver type","2D X normal");
+set("x",0); set("y",0); set("y span",3e-6);
+set("z",wg_height/2); set("z span",3e-6);
+set("y min bc","PML"); set("y max bc","PML");
+set("z min bc","PML"); set("z max bc","PML");
+set("mesh cells y",150); set("mesh cells z",150);
+
+?"BUILD ONLY: inspect YZ cross-section and materials before Calculate Modes.";
+?"Check: width 0.500 um, height 0.220 um, Si core inside SiO2, X-normal FDE.";

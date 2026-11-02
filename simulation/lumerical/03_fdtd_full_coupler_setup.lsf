@@ -1,0 +1,80 @@
+# FDTD 2025 R2: BUILD ONLY in a NEW, EMPTY layout project.
+# First put pai_compute_coupler.gds in the current working directory.
+# This imports the actual 100 um long planar coupler, INCLUDING S-bends.
+# Vertical-wall extrusion / uniform SiO2 are explicit first-model assumptions.
+# Do not run until geometry, source profile and memory estimate are reviewed.
+
+wg_height = 0.22e-6;
+wg_width = 0.5e-6;
+port_y = [-14.632;15.368;15.368;-14.632]*1e-6;
+port_x = [-43.5;-43.5;63.5;63.5]*1e-6;
+
+addrect;
+set("name","oxide_cladding");
+set("x",10e-6); set("x span",140e-6);
+set("y",0.368e-6); set("y span",42e-6);
+set("z",wg_height/2); set("z span",6e-6);
+set("material","SiO2 (Glass) - Palik");
+set("override mesh order from material database",1); set("mesh order",3);
+
+gdsimport("pai_compute_coupler.gds","pai_compute_coupler_G0p236_L20_D30_D40","1:0","Si (Silicon) - Palik",0,wg_height);
+
+# Extend all four ports through the PML; no gap at the GDS boundaries.
+for (port_index=1:4) {
+    addrect;
+    set("name","access_p"+num2str(port_index));
+    if (port_index<3) { set("x min",-50e-6); set("x max",-40e-6); }
+    else { set("x min",60e-6); set("x max",70e-6); }
+    set("y",port_y(port_index)); set("y span",wg_width);
+    set("z min",0); set("z max",wg_height);
+    set("material","Si (Silicon) - Palik");
+    set("override mesh order from material database",1); set("mesh order",2);
+}
+
+addfdtd;
+set("name","FDTD"); set("dimension","3D");
+set("x min",-48e-6); set("x max",68e-6);
+set("y",0.368e-6); set("y span",35e-6);
+set("z",wg_height/2); set("z span",3e-6);
+set("x min bc","PML"); set("x max bc","PML");
+set("y min bc","PML"); set("y max bc","PML");
+set("z min bc","PML"); set("z max bc","PML");
+set("mesh accuracy",2);
+set("simulation time",5e-12); set("auto shutoff min",1e-5);
+
+# Initial local resolution candidate, not a converged-mesh claim.
+addmesh;
+set("name","coupling_mesh");
+set("x min",-2e-6); set("x max",22e-6);
+set("y",0.368e-6); set("y span",1.8e-6);
+set("z",wg_height/2); set("z span",0.62e-6);
+set("override x mesh",1); set("override y mesh",1); set("override z mesh",1);
+set("dx",40e-9); set("dy",20e-9); set("dz",20e-9);
+
+# One excitation only: input port p2 (upper left), propagating +X.
+addmode;
+set("name","src_p2"); set("injection axis","x"); set("direction","Forward");
+set("x",-45e-6); set("y",port_y(2)); set("y span",2.5e-6);
+set("z",wg_height/2); set("z span",2.5e-6);
+set("wavelength start",1.545e-6); set("wavelength stop",1.555e-6);
+set("mode selection","fundamental TE mode");
+setglobalmonitor("frequency points",41);
+
+for (port_index=1:4) {
+    field_name = "field_p"+num2str(port_index);
+    expansion_name = "mode_p"+num2str(port_index);
+    adddftmonitor;
+    set("name",field_name); set("monitor type","2D X-normal");
+    set("x",port_x(port_index)); set("y",port_y(port_index)); set("y span",2.5e-6);
+    set("z",wg_height/2); set("z span",2.5e-6);
+    addmodeexpansion;
+    set("name",expansion_name); set("monitor type","2D X-normal");
+    set("x",port_x(port_index)); set("y",port_y(port_index)); set("y span",2.5e-6);
+    set("z",wg_height/2); set("z span",2.5e-6);
+    set("mode selection","fundamental TE mode");
+    setexpansion("p"+num2str(port_index),field_name);
+}
+
+?"BUILD ONLY. Verify exact GDS port positions, material priority, TE profile, mesh and memory.";
+?"p2 excitation provides ONE scattering column, not a complete four-port S matrix.";
+?"Monitor planes are 3.5 um outside component ports; preserve that offset in exports.";

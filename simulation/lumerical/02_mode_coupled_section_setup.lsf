@@ -1,0 +1,38 @@
+# MODE 2025 R2: run ONCE in a NEW, EMPTY layout project.
+# Build only: two infinite straight guides, NOT the full S-bend coupler.
+# Same simplified vertical-wall, uniform-SiO2 stack as checkpoint 01.
+
+wg_width = 0.5e-6;
+wg_height = 0.22e-6;
+coupler_gap = 0.236e-6;
+centre_sep = wg_width + coupler_gap;
+
+addrect;
+set("name","oxide_cladding");
+set("x",0); set("x span",4e-6);
+set("y",0); set("y span",6e-6);
+set("z",wg_height/2); set("z span",6e-6);
+set("material","SiO2 (Glass) - Palik");
+set("override mesh order from material database",1); set("mesh order",3);
+
+for (guide_index=1:2) {
+    addrect;
+    set("name","wg_core_"+num2str(guide_index));
+    set("x",0); set("x span",4e-6);
+    set("y",(guide_index-1.5)*centre_sep); set("y span",wg_width);
+    set("z min",0); set("z max",wg_height);
+    set("material","Si (Silicon) - Palik");
+    set("override mesh order from material database",1); set("mesh order",2);
+}
+
+addfde;
+set("name","FDE");
+set("solver type","2D X normal");
+set("x",0); set("y",0); set("y span",4e-6);
+set("z",wg_height/2); set("z span",3e-6);
+set("y min bc","PML"); set("y max bc","PML");
+set("z min bc","PML"); set("z max bc","PML");
+set("mesh cells y",200); set("mesh cells z",150);
+
+?"BUILD ONLY: inspect 500 nm cores and 236 nm edge gap.";
+?"After solving, identify TE-like even and odd Ey profiles; do not assume mode numbers.";

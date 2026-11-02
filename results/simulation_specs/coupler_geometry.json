@@ -1,0 +1,59 @@
+{
+  "status": "geometry export only; no licensed electromagnetic simulation",
+  "gds_filename": "pai_compute_coupler.gds",
+  "top_cell": "pai_compute_coupler_G0p236_L20_D30_D40",
+  "core_layer_datatype": "1:0",
+  "gds_sha256": "aaa094e82eb2aaaa88adab82614083bd3f491bcf8f5ae6e03bd3493942c34818",
+  "layout_source_sha256": "1c20773774d553ca8d4c1eed09c3bcc77350df337cbc9295dfce2c8859565770",
+  "gdsfactory_version": "9.51.0",
+  "dimensions_um": {
+    "width": 0.5,
+    "gap": 0.236,
+    "coupling_length": 20.0,
+    "sbend_dx_each": 40.0,
+    "external_port_spacing": 30.0
+  },
+  "ports": {
+    "o1": {
+      "x_um": -40.0,
+      "y_um": -14.632,
+      "width_um": 0.5,
+      "orientation_deg": 180.0
+    },
+    "o2": {
+      "x_um": -40.0,
+      "y_um": 15.368,
+      "width_um": 0.5,
+      "orientation_deg": 180.0
+    },
+    "o3": {
+      "x_um": 60.0,
+      "y_um": 15.368,
+      "width_um": 0.5,
+      "orientation_deg": 0.0
+    },
+    "o4": {
+      "x_um": 60.0,
+      "y_um": -14.632,
+      "width_um": 0.5,
+      "orientation_deg": 0.0
+    }
+  },
+  "installed_generic_stack": {
+    "core_thickness_um": 0.22,
+    "core_zmin_um": 0,
+    "core_sidewall_angle_deg": 10.0,
+    "box_thickness_um": 3.0,
+    "cladding_thickness_um": 3.0
+  },
+  "first_solver_assumptions": {
+    "vertical_walls": true,
+    "uniform_silica_cladding": true,
+    "finite_box_and_substrate_omitted": true,
+    "wavelength_um": 1.55,
+    "core_material": "Si (Silicon) - Palik",
+    "cladding_material": "SiO2 (Glass) - Palik"
+  },
+  "course_tutorial_difference": "FDE tutorial uses rectangular 0.5 x 0.2 um core; not the installed 0.22 um generic stack",
+  "reference_planes": "GDS component ports; FDTD access monitors require explicit de-embedding"
+}

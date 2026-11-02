@@ -1,0 +1,846 @@
+{
+  "instances": {
+    "bypass_L1_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      },
+      "info": {
+        "route_length_um": 600,
+        "geometry_type": "straight"
+      }
+    },
+    "bypass_L1_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      },
+      "info": {
+        "route_length_um": 600,
+        "geometry_type": "straight"
+      }
+    },
+    "bypass_L3_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      },
+      "info": {
+        "route_length_um": 600,
+        "geometry_type": "straight"
+      }
+    },
+    "bypass_L3_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 600,
+        "dy": 0
+      },
+      "info": {
+        "route_length_um": 600,
+        "geometry_type": "straight"
+      }
+    },
+    "input_link_0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "input_link_1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "input_link_2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "input_link_3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L1_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L1_C1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -70
+      },
+      "info": {
+        "route_length_um": 311.23,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L1_C2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 70
+      },
+      "info": {
+        "route_length_um": 311.23,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L1_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L2_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L2_C1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 70
+      },
+      "info": {
+        "route_length_um": 311.23,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L2_C2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -70
+      },
+      "info": {
+        "route_length_um": 311.23,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L2_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L3_C0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L3_C1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -70
+      },
+      "info": {
+        "route_length_um": 311.23,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L3_C2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 70
+      },
+      "info": {
+        "route_length_um": 311.23,
+        "geometry_type": "S-bend"
+      }
+    },
+    "link_L3_C3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "mzi_0": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      },
+      "info": {
+        "phase_convention": "C2 D(theta) C1 D(phi); upper channel0",
+        "status": "bare preliminary cell; no DRC or extracted optical parameters"
+      }
+    },
+    "mzi_1": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      },
+      "info": {
+        "phase_convention": "C2 D(theta) C1 D(phi); upper channel0",
+        "status": "bare preliminary cell; no DRC or extracted optical parameters"
+      }
+    },
+    "mzi_2": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      },
+      "info": {
+        "phase_convention": "C2 D(theta) C1 D(phi); upper channel0",
+        "status": "bare preliminary cell; no DRC or extracted optical parameters"
+      }
+    },
+    "mzi_3": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      },
+      "info": {
+        "phase_convention": "C2 D(theta) C1 D(phi); upper channel0",
+        "status": "bare preliminary cell; no DRC or extracted optical parameters"
+      }
+    },
+    "mzi_4": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      },
+      "info": {
+        "phase_convention": "C2 D(theta) C1 D(phi); upper channel0",
+        "status": "bare preliminary cell; no DRC or extracted optical parameters"
+      }
+    },
+    "mzi_5": {
+      "component": "pai_compute_mzi",
+      "settings": {
+        "phase_length": 200
+      },
+      "info": {
+        "phase_convention": "C2 D(theta) C1 D(phi); upper channel0",
+        "status": "bare preliminary cell; no DRC or extracted optical parameters"
+      }
+    },
+    "output_link_0": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 0
+      },
+      "info": {
+        "route_length_um": 300,
+        "geometry_type": "straight"
+      }
+    },
+    "output_link_1": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "output_link_2": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": -35
+      },
+      "info": {
+        "route_length_um": 302.882,
+        "geometry_type": "S-bend"
+      }
+    },
+    "output_link_3": {
+      "component": "pai_mesh_link",
+      "settings": {
+        "dx": 300,
+        "dy": 0
+      },
+      "info": {
+        "route_length_um": 300,
+        "geometry_type": "straight"
+      }
+    },
+    "output_phase_0": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    },
+    "output_phase_1": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    },
+    "output_phase_2": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    },
+    "output_phase_3": {
+      "component": "pai_compute_phase",
+      "settings": {
+        "length": 200
+      },
+      "info": {}
+    }
+  },
+  "placements": {
+    "bypass_L1_C0": {
+      "x": 900,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false
+    },
+    "bypass_L1_C3": {
+      "x": 900,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "bypass_L3_C0": {
+      "x": 2700,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false
+    },
+    "bypass_L3_C3": {
+      "x": 2700,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "input_link_0": {
+      "x": -300,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false
+    },
+    "input_link_1": {
+      "x": -300,
+      "y": 200,
+      "rotation": 0,
+      "mirror": false
+    },
+    "input_link_2": {
+      "x": -300,
+      "y": 100,
+      "rotation": 0,
+      "mirror": false
+    },
+    "input_link_3": {
+      "x": -300,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L1_C0": {
+      "x": 600,
+      "y": 265,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L1_C1": {
+      "x": 600,
+      "y": 235,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L1_C2": {
+      "x": 600,
+      "y": 65,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L1_C3": {
+      "x": 600,
+      "y": 35,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L2_C0": {
+      "x": 1500,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L2_C1": {
+      "x": 1500,
+      "y": 165,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L2_C2": {
+      "x": 1500,
+      "y": 135,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L2_C3": {
+      "x": 1500,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L3_C0": {
+      "x": 2400,
+      "y": 265,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L3_C1": {
+      "x": 2400,
+      "y": 235,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L3_C2": {
+      "x": 2400,
+      "y": 65,
+      "rotation": 0,
+      "mirror": false
+    },
+    "link_L3_C3": {
+      "x": 2400,
+      "y": 35,
+      "rotation": 0,
+      "mirror": false
+    },
+    "mzi_0": {
+      "x": 240,
+      "y": 249.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "mzi_1": {
+      "x": 240,
+      "y": 49.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "mzi_2": {
+      "x": 1140,
+      "y": 149.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "mzi_3": {
+      "x": 2040,
+      "y": 249.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "mzi_4": {
+      "x": 2040,
+      "y": 49.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "mzi_5": {
+      "x": 2940,
+      "y": 149.632,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_link_0": {
+      "x": 3300,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_link_1": {
+      "x": 3300,
+      "y": 165,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_link_2": {
+      "x": 3300,
+      "y": 135,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_link_3": {
+      "x": 3300,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_phase_0": {
+      "x": 3600,
+      "y": 300,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_phase_1": {
+      "x": 3600,
+      "y": 200,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_phase_2": {
+      "x": 3600,
+      "y": 100,
+      "rotation": 0,
+      "mirror": false
+    },
+    "output_phase_3": {
+      "x": 3600,
+      "y": 0,
+      "rotation": 0,
+      "mirror": false
+    }
+  },
+  "ports": {
+    "in_0": "input_link_0,o1",
+    "in_1": "input_link_1,o1",
+    "in_2": "input_link_2,o1",
+    "in_3": "input_link_3,o1",
+    "mzi_0_phi_l_e1": "mzi_0,phi_l_e1",
+    "mzi_0_phi_l_e2": "mzi_0,phi_l_e2",
+    "mzi_0_phi_l_e3": "mzi_0,phi_l_e3",
+    "mzi_0_phi_l_e4": "mzi_0,phi_l_e4",
+    "mzi_0_phi_r_e1": "mzi_0,phi_r_e1",
+    "mzi_0_phi_r_e2": "mzi_0,phi_r_e2",
+    "mzi_0_phi_r_e3": "mzi_0,phi_r_e3",
+    "mzi_0_phi_r_e4": "mzi_0,phi_r_e4",
+    "mzi_0_theta_l_e1": "mzi_0,theta_l_e1",
+    "mzi_0_theta_l_e2": "mzi_0,theta_l_e2",
+    "mzi_0_theta_l_e3": "mzi_0,theta_l_e3",
+    "mzi_0_theta_l_e4": "mzi_0,theta_l_e4",
+    "mzi_0_theta_r_e1": "mzi_0,theta_r_e1",
+    "mzi_0_theta_r_e2": "mzi_0,theta_r_e2",
+    "mzi_0_theta_r_e3": "mzi_0,theta_r_e3",
+    "mzi_0_theta_r_e4": "mzi_0,theta_r_e4",
+    "mzi_1_phi_l_e1": "mzi_1,phi_l_e1",
+    "mzi_1_phi_l_e2": "mzi_1,phi_l_e2",
+    "mzi_1_phi_l_e3": "mzi_1,phi_l_e3",
+    "mzi_1_phi_l_e4": "mzi_1,phi_l_e4",
+    "mzi_1_phi_r_e1": "mzi_1,phi_r_e1",
+    "mzi_1_phi_r_e2": "mzi_1,phi_r_e2",
+    "mzi_1_phi_r_e3": "mzi_1,phi_r_e3",
+    "mzi_1_phi_r_e4": "mzi_1,phi_r_e4",
+    "mzi_1_theta_l_e1": "mzi_1,theta_l_e1",
+    "mzi_1_theta_l_e2": "mzi_1,theta_l_e2",
+    "mzi_1_theta_l_e3": "mzi_1,theta_l_e3",
+    "mzi_1_theta_l_e4": "mzi_1,theta_l_e4",
+    "mzi_1_theta_r_e1": "mzi_1,theta_r_e1",
+    "mzi_1_theta_r_e2": "mzi_1,theta_r_e2",
+    "mzi_1_theta_r_e3": "mzi_1,theta_r_e3",
+    "mzi_1_theta_r_e4": "mzi_1,theta_r_e4",
+    "mzi_2_phi_l_e1": "mzi_2,phi_l_e1",
+    "mzi_2_phi_l_e2": "mzi_2,phi_l_e2",
+    "mzi_2_phi_l_e3": "mzi_2,phi_l_e3",
+    "mzi_2_phi_l_e4": "mzi_2,phi_l_e4",
+    "mzi_2_phi_r_e1": "mzi_2,phi_r_e1",
+    "mzi_2_phi_r_e2": "mzi_2,phi_r_e2",
+    "mzi_2_phi_r_e3": "mzi_2,phi_r_e3",
+    "mzi_2_phi_r_e4": "mzi_2,phi_r_e4",
+    "mzi_2_theta_l_e1": "mzi_2,theta_l_e1",
+    "mzi_2_theta_l_e2": "mzi_2,theta_l_e2",
+    "mzi_2_theta_l_e3": "mzi_2,theta_l_e3",
+    "mzi_2_theta_l_e4": "mzi_2,theta_l_e4",
+    "mzi_2_theta_r_e1": "mzi_2,theta_r_e1",
+    "mzi_2_theta_r_e2": "mzi_2,theta_r_e2",
+    "mzi_2_theta_r_e3": "mzi_2,theta_r_e3",
+    "mzi_2_theta_r_e4": "mzi_2,theta_r_e4",
+    "mzi_3_phi_l_e1": "mzi_3,phi_l_e1",
+    "mzi_3_phi_l_e2": "mzi_3,phi_l_e2",
+    "mzi_3_phi_l_e3": "mzi_3,phi_l_e3",
+    "mzi_3_phi_l_e4": "mzi_3,phi_l_e4",
+    "mzi_3_phi_r_e1": "mzi_3,phi_r_e1",
+    "mzi_3_phi_r_e2": "mzi_3,phi_r_e2",
+    "mzi_3_phi_r_e3": "mzi_3,phi_r_e3",
+    "mzi_3_phi_r_e4": "mzi_3,phi_r_e4",
+    "mzi_3_theta_l_e1": "mzi_3,theta_l_e1",
+    "mzi_3_theta_l_e2": "mzi_3,theta_l_e2",
+    "mzi_3_theta_l_e3": "mzi_3,theta_l_e3",
+    "mzi_3_theta_l_e4": "mzi_3,theta_l_e4",
+    "mzi_3_theta_r_e1": "mzi_3,theta_r_e1",
+    "mzi_3_theta_r_e2": "mzi_3,theta_r_e2",
+    "mzi_3_theta_r_e3": "mzi_3,theta_r_e3",
+    "mzi_3_theta_r_e4": "mzi_3,theta_r_e4",
+    "mzi_4_phi_l_e1": "mzi_4,phi_l_e1",
+    "mzi_4_phi_l_e2": "mzi_4,phi_l_e2",
+    "mzi_4_phi_l_e3": "mzi_4,phi_l_e3",
+    "mzi_4_phi_l_e4": "mzi_4,phi_l_e4",
+    "mzi_4_phi_r_e1": "mzi_4,phi_r_e1",
+    "mzi_4_phi_r_e2": "mzi_4,phi_r_e2",
+    "mzi_4_phi_r_e3": "mzi_4,phi_r_e3",
+    "mzi_4_phi_r_e4": "mzi_4,phi_r_e4",
+    "mzi_4_theta_l_e1": "mzi_4,theta_l_e1",
+    "mzi_4_theta_l_e2": "mzi_4,theta_l_e2",
+    "mzi_4_theta_l_e3": "mzi_4,theta_l_e3",
+    "mzi_4_theta_l_e4": "mzi_4,theta_l_e4",
+    "mzi_4_theta_r_e1": "mzi_4,theta_r_e1",
+    "mzi_4_theta_r_e2": "mzi_4,theta_r_e2",
+    "mzi_4_theta_r_e3": "mzi_4,theta_r_e3",
+    "mzi_4_theta_r_e4": "mzi_4,theta_r_e4",
+    "mzi_5_phi_l_e1": "mzi_5,phi_l_e1",
+    "mzi_5_phi_l_e2": "mzi_5,phi_l_e2",
+    "mzi_5_phi_l_e3": "mzi_5,phi_l_e3",
+    "mzi_5_phi_l_e4": "mzi_5,phi_l_e4",
+    "mzi_5_phi_r_e1": "mzi_5,phi_r_e1",
+    "mzi_5_phi_r_e2": "mzi_5,phi_r_e2",
+    "mzi_5_phi_r_e3": "mzi_5,phi_r_e3",
+    "mzi_5_phi_r_e4": "mzi_5,phi_r_e4",
+    "mzi_5_theta_l_e1": "mzi_5,theta_l_e1",
+    "mzi_5_theta_l_e2": "mzi_5,theta_l_e2",
+    "mzi_5_theta_l_e3": "mzi_5,theta_l_e3",
+    "mzi_5_theta_l_e4": "mzi_5,theta_l_e4",
+    "mzi_5_theta_r_e1": "mzi_5,theta_r_e1",
+    "mzi_5_theta_r_e2": "mzi_5,theta_r_e2",
+    "mzi_5_theta_r_e3": "mzi_5,theta_r_e3",
+    "mzi_5_theta_r_e4": "mzi_5,theta_r_e4",
+    "out_0": "output_phase_0,o2",
+    "out_1": "output_phase_1,o2",
+    "out_2": "output_phase_2,o2",
+    "out_3": "output_phase_3,o2",
+    "output_phase_0_l_e1": "output_phase_0,l_e1",
+    "output_phase_0_l_e2": "output_phase_0,l_e2",
+    "output_phase_0_l_e3": "output_phase_0,l_e3",
+    "output_phase_0_l_e4": "output_phase_0,l_e4",
+    "output_phase_0_r_e1": "output_phase_0,r_e1",
+    "output_phase_0_r_e2": "output_phase_0,r_e2",
+    "output_phase_0_r_e3": "output_phase_0,r_e3",
+    "output_phase_0_r_e4": "output_phase_0,r_e4",
+    "output_phase_1_l_e1": "output_phase_1,l_e1",
+    "output_phase_1_l_e2": "output_phase_1,l_e2",
+    "output_phase_1_l_e3": "output_phase_1,l_e3",
+    "output_phase_1_l_e4": "output_phase_1,l_e4",
+    "output_phase_1_r_e1": "output_phase_1,r_e1",
+    "output_phase_1_r_e2": "output_phase_1,r_e2",
+    "output_phase_1_r_e3": "output_phase_1,r_e3",
+    "output_phase_1_r_e4": "output_phase_1,r_e4",
+    "output_phase_2_l_e1": "output_phase_2,l_e1",
+    "output_phase_2_l_e2": "output_phase_2,l_e2",
+    "output_phase_2_l_e3": "output_phase_2,l_e3",
+    "output_phase_2_l_e4": "output_phase_2,l_e4",
+    "output_phase_2_r_e1": "output_phase_2,r_e1",
+    "output_phase_2_r_e2": "output_phase_2,r_e2",
+    "output_phase_2_r_e3": "output_phase_2,r_e3",
+    "output_phase_2_r_e4": "output_phase_2,r_e4",
+    "output_phase_3_l_e1": "output_phase_3,l_e1",
+    "output_phase_3_l_e2": "output_phase_3,l_e2",
+    "output_phase_3_l_e3": "output_phase_3,l_e3",
+    "output_phase_3_l_e4": "output_phase_3,l_e4",
+    "output_phase_3_r_e1": "output_phase_3,r_e1",
+    "output_phase_3_r_e2": "output_phase_3,r_e2",
+    "output_phase_3_r_e3": "output_phase_3,r_e3",
+    "output_phase_3_r_e4": "output_phase_3,r_e4"
+  },
+  "nets": [
+    {
+      "p1": "bypass_L1_C0,o1",
+      "p2": "link_L1_C0,o2"
+    },
+    {
+      "p1": "bypass_L1_C0,o2",
+      "p2": "link_L2_C0,o1"
+    },
+    {
+      "p1": "bypass_L1_C3,o1",
+      "p2": "link_L1_C3,o2"
+    },
+    {
+      "p1": "bypass_L1_C3,o2",
+      "p2": "link_L2_C3,o1"
+    },
+    {
+      "p1": "bypass_L3_C0,o1",
+      "p2": "link_L3_C0,o2"
+    },
+    {
+      "p1": "bypass_L3_C0,o2",
+      "p2": "output_link_0,o1"
+    },
+    {
+      "p1": "bypass_L3_C3,o1",
+      "p2": "link_L3_C3,o2"
+    },
+    {
+      "p1": "bypass_L3_C3,o2",
+      "p2": "output_link_3,o1"
+    },
+    {
+      "p1": "input_link_0,o2",
+      "p2": "mzi_0,in_0"
+    },
+    {
+      "p1": "input_link_1,o2",
+      "p2": "mzi_0,in_1"
+    },
+    {
+      "p1": "input_link_2,o2",
+      "p2": "mzi_1,in_0"
+    },
+    {
+      "p1": "input_link_3,o2",
+      "p2": "mzi_1,in_1"
+    },
+    {
+      "p1": "link_L1_C0,o1",
+      "p2": "mzi_0,out_0"
+    },
+    {
+      "p1": "link_L1_C1,o1",
+      "p2": "mzi_0,out_1"
+    },
+    {
+      "p1": "link_L1_C1,o2",
+      "p2": "mzi_2,in_0"
+    },
+    {
+      "p1": "link_L1_C2,o1",
+      "p2": "mzi_1,out_0"
+    },
+    {
+      "p1": "link_L1_C2,o2",
+      "p2": "mzi_2,in_1"
+    },
+    {
+      "p1": "link_L1_C3,o1",
+      "p2": "mzi_1,out_1"
+    },
+    {
+      "p1": "link_L2_C0,o2",
+      "p2": "mzi_3,in_0"
+    },
+    {
+      "p1": "link_L2_C1,o1",
+      "p2": "mzi_2,out_0"
+    },
+    {
+      "p1": "link_L2_C1,o2",
+      "p2": "mzi_3,in_1"
+    },
+    {
+      "p1": "link_L2_C2,o1",
+      "p2": "mzi_2,out_1"
+    },
+    {
+      "p1": "link_L2_C2,o2",
+      "p2": "mzi_4,in_0"
+    },
+    {
+      "p1": "link_L2_C3,o2",
+      "p2": "mzi_4,in_1"
+    },
+    {
+      "p1": "link_L3_C0,o1",
+      "p2": "mzi_3,out_0"
+    },
+    {
+      "p1": "link_L3_C1,o1",
+      "p2": "mzi_3,out_1"
+    },
+    {
+      "p1": "link_L3_C1,o2",
+      "p2": "mzi_5,in_0"
+    },
+    {
+      "p1": "link_L3_C2,o1",
+      "p2": "mzi_4,out_0"
+    },
+    {
+      "p1": "link_L3_C2,o2",
+      "p2": "mzi_5,in_1"
+    },
+    {
+      "p1": "link_L3_C3,o1",
+      "p2": "mzi_4,out_1"
+    },
+    {
+      "p1": "mzi_5,out_0",
+      "p2": "output_link_1,o1"
+    },
+    {
+      "p1": "mzi_5,out_1",
+      "p2": "output_link_2,o1"
+    },
+    {
+      "p1": "output_link_0,o2",
+      "p2": "output_phase_0,o1"
+    },
+    {
+      "p1": "output_link_1,o2",
+      "p2": "output_phase_1,o1"
+    },
+    {
+      "p1": "output_link_2,o2",
+      "p2": "output_phase_2,o1"
+    },
+    {
+      "p1": "output_link_3,o2",
+      "p2": "output_phase_3,o1"
+    }
+  ]
+}

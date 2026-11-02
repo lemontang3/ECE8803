@@ -1,0 +1,306 @@
+[
+  {
+    "index": 0,
+    "instance": "mzi_0",
+    "setting": "theta",
+    "terminal_groups": [
+      "mzi_0_theta_l",
+      "mzi_0_theta_r"
+    ],
+    "access_ports": [
+      "mzi_0_theta_l_e1",
+      "mzi_0_theta_l_e2",
+      "mzi_0_theta_l_e3",
+      "mzi_0_theta_l_e4",
+      "mzi_0_theta_r_e1",
+      "mzi_0_theta_r_e2",
+      "mzi_0_theta_r_e3",
+      "mzi_0_theta_r_e4"
+    ]
+  },
+  {
+    "index": 1,
+    "instance": "mzi_0",
+    "setting": "phi",
+    "terminal_groups": [
+      "mzi_0_phi_l",
+      "mzi_0_phi_r"
+    ],
+    "access_ports": [
+      "mzi_0_phi_l_e1",
+      "mzi_0_phi_l_e2",
+      "mzi_0_phi_l_e3",
+      "mzi_0_phi_l_e4",
+      "mzi_0_phi_r_e1",
+      "mzi_0_phi_r_e2",
+      "mzi_0_phi_r_e3",
+      "mzi_0_phi_r_e4"
+    ]
+  },
+  {
+    "index": 2,
+    "instance": "mzi_1",
+    "setting": "theta",
+    "terminal_groups": [
+      "mzi_1_theta_l",
+      "mzi_1_theta_r"
+    ],
+    "access_ports": [
+      "mzi_1_theta_l_e1",
+      "mzi_1_theta_l_e2",
+      "mzi_1_theta_l_e3",
+      "mzi_1_theta_l_e4",
+      "mzi_1_theta_r_e1",
+      "mzi_1_theta_r_e2",
+      "mzi_1_theta_r_e3",
+      "mzi_1_theta_r_e4"
+    ]
+  },
+  {
+    "index": 3,
+    "instance": "mzi_1",
+    "setting": "phi",
+    "terminal_groups": [
+      "mzi_1_phi_l",
+      "mzi_1_phi_r"
+    ],
+    "access_ports": [
+      "mzi_1_phi_l_e1",
+      "mzi_1_phi_l_e2",
+      "mzi_1_phi_l_e3",
+      "mzi_1_phi_l_e4",
+      "mzi_1_phi_r_e1",
+      "mzi_1_phi_r_e2",
+      "mzi_1_phi_r_e3",
+      "mzi_1_phi_r_e4"
+    ]
+  },
+  {
+    "index": 4,
+    "instance": "mzi_2",
+    "setting": "theta",
+    "terminal_groups": [
+      "mzi_2_theta_l",
+      "mzi_2_theta_r"
+    ],
+    "access_ports": [
+      "mzi_2_theta_l_e1",
+      "mzi_2_theta_l_e2",
+      "mzi_2_theta_l_e3",
+      "mzi_2_theta_l_e4",
+      "mzi_2_theta_r_e1",
+      "mzi_2_theta_r_e2",
+      "mzi_2_theta_r_e3",
+      "mzi_2_theta_r_e4"
+    ]
+  },
+  {
+    "index": 5,
+    "instance": "mzi_2",
+    "setting": "phi",
+    "terminal_groups": [
+      "mzi_2_phi_l",
+      "mzi_2_phi_r"
+    ],
+    "access_ports": [
+      "mzi_2_phi_l_e1",
+      "mzi_2_phi_l_e2",
+      "mzi_2_phi_l_e3",
+      "mzi_2_phi_l_e4",
+      "mzi_2_phi_r_e1",
+      "mzi_2_phi_r_e2",
+      "mzi_2_phi_r_e3",
+      "mzi_2_phi_r_e4"
+    ]
+  },
+  {
+    "index": 6,
+    "instance": "mzi_3",
+    "setting": "theta",
+    "terminal_groups": [
+      "mzi_3_theta_l",
+      "mzi_3_theta_r"
+    ],
+    "access_ports": [
+      "mzi_3_theta_l_e1",
+      "mzi_3_theta_l_e2",
+      "mzi_3_theta_l_e3",
+      "mzi_3_theta_l_e4",
+      "mzi_3_theta_r_e1",
+      "mzi_3_theta_r_e2",
+      "mzi_3_theta_r_e3",
+      "mzi_3_theta_r_e4"
+    ]
+  },
+  {
+    "index": 7,
+    "instance": "mzi_3",
+    "setting": "phi",
+    "terminal_groups": [
+      "mzi_3_phi_l",
+      "mzi_3_phi_r"
+    ],
+    "access_ports": [
+      "mzi_3_phi_l_e1",
+      "mzi_3_phi_l_e2",
+      "mzi_3_phi_l_e3",
+      "mzi_3_phi_l_e4",
+      "mzi_3_phi_r_e1",
+      "mzi_3_phi_r_e2",
+      "mzi_3_phi_r_e3",
+      "mzi_3_phi_r_e4"
+    ]
+  },
+  {
+    "index": 8,
+    "instance": "mzi_4",
+    "setting": "theta",
+    "terminal_groups": [
+      "mzi_4_theta_l",
+      "mzi_4_theta_r"
+    ],
+    "access_ports": [
+      "mzi_4_theta_l_e1",
+      "mzi_4_theta_l_e2",
+      "mzi_4_theta_l_e3",
+      "mzi_4_theta_l_e4",
+      "mzi_4_theta_r_e1",
+      "mzi_4_theta_r_e2",
+      "mzi_4_theta_r_e3",
+      "mzi_4_theta_r_e4"
+    ]
+  },
+  {
+    "index": 9,
+    "instance": "mzi_4",
+    "setting": "phi",
+    "terminal_groups": [
+      "mzi_4_phi_l",
+      "mzi_4_phi_r"
+    ],
+    "access_ports": [
+      "mzi_4_phi_l_e1",
+      "mzi_4_phi_l_e2",
+      "mzi_4_phi_l_e3",
+      "mzi_4_phi_l_e4",
+      "mzi_4_phi_r_e1",
+      "mzi_4_phi_r_e2",
+      "mzi_4_phi_r_e3",
+      "mzi_4_phi_r_e4"
+    ]
+  },
+  {
+    "index": 10,
+    "instance": "mzi_5",
+    "setting": "theta",
+    "terminal_groups": [
+      "mzi_5_theta_l",
+      "mzi_5_theta_r"
+    ],
+    "access_ports": [
+      "mzi_5_theta_l_e1",
+      "mzi_5_theta_l_e2",
+      "mzi_5_theta_l_e3",
+      "mzi_5_theta_l_e4",
+      "mzi_5_theta_r_e1",
+      "mzi_5_theta_r_e2",
+      "mzi_5_theta_r_e3",
+      "mzi_5_theta_r_e4"
+    ]
+  },
+  {
+    "index": 11,
+    "instance": "mzi_5",
+    "setting": "phi",
+    "terminal_groups": [
+      "mzi_5_phi_l",
+      "mzi_5_phi_r"
+    ],
+    "access_ports": [
+      "mzi_5_phi_l_e1",
+      "mzi_5_phi_l_e2",
+      "mzi_5_phi_l_e3",
+      "mzi_5_phi_l_e4",
+      "mzi_5_phi_r_e1",
+      "mzi_5_phi_r_e2",
+      "mzi_5_phi_r_e3",
+      "mzi_5_phi_r_e4"
+    ]
+  },
+  {
+    "index": 12,
+    "instance": "output_phase_0",
+    "setting": "phase",
+    "terminal_groups": [
+      "output_phase_0_l",
+      "output_phase_0_r"
+    ],
+    "access_ports": [
+      "output_phase_0_l_e1",
+      "output_phase_0_l_e2",
+      "output_phase_0_l_e3",
+      "output_phase_0_l_e4",
+      "output_phase_0_r_e1",
+      "output_phase_0_r_e2",
+      "output_phase_0_r_e3",
+      "output_phase_0_r_e4"
+    ]
+  },
+  {
+    "index": 13,
+    "instance": "output_phase_1",
+    "setting": "phase",
+    "terminal_groups": [
+      "output_phase_1_l",
+      "output_phase_1_r"
+    ],
+    "access_ports": [
+      "output_phase_1_l_e1",
+      "output_phase_1_l_e2",
+      "output_phase_1_l_e3",
+      "output_phase_1_l_e4",
+      "output_phase_1_r_e1",
+      "output_phase_1_r_e2",
+      "output_phase_1_r_e3",
+      "output_phase_1_r_e4"
+    ]
+  },
+  {
+    "index": 14,
+    "instance": "output_phase_2",
+    "setting": "phase",
+    "terminal_groups": [
+      "output_phase_2_l",
+      "output_phase_2_r"
+    ],
+    "access_ports": [
+      "output_phase_2_l_e1",
+      "output_phase_2_l_e2",
+      "output_phase_2_l_e3",
+      "output_phase_2_l_e4",
+      "output_phase_2_r_e1",
+      "output_phase_2_r_e2",
+      "output_phase_2_r_e3",
+      "output_phase_2_r_e4"
+    ]
+  },
+  {
+    "index": 15,
+    "instance": "output_phase_3",
+    "setting": "phase",
+    "terminal_groups": [
+      "output_phase_3_l",
+      "output_phase_3_r"
+    ],
+    "access_ports": [
+      "output_phase_3_l_e1",
+      "output_phase_3_l_e2",
+      "output_phase_3_l_e3",
+      "output_phase_3_l_e4",
+      "output_phase_3_r_e1",
+      "output_phase_3_r_e2",
+      "output_phase_3_r_e3",
+      "output_phase_3_r_e4"
+    ]
+  }
+]

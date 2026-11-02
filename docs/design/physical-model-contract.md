@@ -1,12 +1,12 @@
 # Physical design and model contract
 
-Status: design decisions and acceptance gates, based on source inspection on October 29, 2026. The course 23-cell build self-test and the first bare-MZI/SAX integration checks now pass; see [evidence](../../results/pdk_validation/README.md). Component optical/thermal characterization and full-chip routing remain pending. Numerical defaults below are starting assumptions unless explicitly identified as source facts.
+Status updated **November 1, 2026**. The course 23-cell self-test and 50 bare-MZI/SAX checks pass. The full **4.1159 × 0.311 mm routed bare core** is built: 24 drawn links, 36 optical netlist connections and 44 matched behavioral checks (13 settings + 31 sweep points). [Core evidence](../../results/mesh_validation/README.md) uses phase-neutral/lossless route fixtures; it does not characterize the actual unequal path lengths. The **5.4 × 1.8 mm full-die placement concept** reserves pads/fiber access but does not route or verify them. Physical extraction, full chip routing and DRC remain pending. Numerical defaults below are assumptions unless explicitly identified as source facts.
 
 This contract connects the mathematical processor to a physically drawn circuit. A result is ready for review only when its ports, controls, units, reference planes, and model provenance are defined.
 
 ## 1. Architecture to implement
 
-The committed core implements a four-mode coherent transformation, ideally `y = Ux`, using six tunable two-input/two-output Mach-Zehnder interferometers (MZIs) and four output phase controls. Hardware is represented by a transfer matrix `T`, which becomes generally nonunitary when loss is included. The present pilot's phase, thermal and lossless-coupler errors alone preserve unitarity.
+The committed core implements a four-mode coherent transformation, ideally `y = Ux`, using six tunable two-input/two-output Mach-Zehnder interferometers (MZIs) and four output phase controls. Hardware is represented by a transfer matrix `T`, which becomes generally nonunitary when loss is included. The current behavioral study's phase, thermal and lossless-coupler errors alone preserve unitarity.
 
 Use the same mode-pair sequence as [the mathematical model](../../models/mesh.py):
 
@@ -22,7 +22,7 @@ The mathematical MZI convention is
 
 Vectors are columns, the rightmost matrix acts first, and `exp(+i phase)` is the phase convention. Therefore `phi` lies on the first input arm **before** the first coupler, and `theta` lies on one internal arm between the couplers. The drawn cell must implement this order, or the analytical model and programming method must be changed and revalidated together. With six two-control MZIs plus four boundary phases, the current architecture has **16 controls**.
 
-Proposed baseline: one silicon TE platform at 1550 nm, with thermal controls for static programming. Confirm the actual layer stack and cross-section in the installed course PDK. This avoids unnecessary Si/SiN transitions and separates slow weight updates from external input-data encoding. It is a design choice, not a measured process specification.
+Design baseline: silicon TE at 1550 nm, with thermal controls for static programming. Installed Generic strip inspection gives 500 nm width and 220 nm core height; the layer stack declares a 10° sidewall and 3 µm BOX/cladding. The first prepared MODE model intentionally simplifies this to vertical walls in uniform silica; no licensed mode result exists yet. This avoids unnecessary Si/SiN transitions and separates slow weight updates from external input-data encoding. It is a design choice, not a measured process specification.
 
 General nonunitary matrix multiplication is outside this committed core. Do not attribute arbitrary learned weights to one unitary mesh without specifying additional scaling/mixing hardware.
 
@@ -47,19 +47,19 @@ Inspect actual function implementations and built geometry when source comments 
 | `in_0` through `in_3` | Four complex optical input amplitudes | Physical port name, position, orientation, layer, mode/polarization, reference plane |
 | `out_0` through `out_3` | Four output fields | Same information, with receiver channel mapping |
 
-Treat these as logical names until the actual component ports are inspected. Document the mapping; do not rely on automatic port renaming or sorted dictionary order to define channel order.
+The actual bare-core port positions/orientations and logical mapping are retained in [ports.json](../../results/mesh_validation/ports.json). Preserve this mapping through fiber fanout; do not rely on automatic port renaming or sorted dictionary order to define channel order.
 
 ### Control mapping
 
-Use control indices `2j` and `2j+1` for MZI `j`'s internal `theta` and input `phi`, respectively; indices 12–15 are output phases on channels 0–3. The final mapping must contain one row per control:
+Use control indices `2j` and `2j+1` for MZI `j`'s internal `theta` and input `phi`, respectively; indices 12–15 are output phases on channels 0–3. The built [16-control map](../../results/mesh_validation/control_map.json) records instance, phase setting, terminal groups and exposed access directions. The [placement manifest](../../results/mesh_validation/placement_concept.json) adds proposed pad IDs. These are logical reservations; electrical continuity and physical drive mapping are still open.
 
-| Control ID | Phase role / channel | Layout instance | Heater terminal pair | Pad IDs | Command units and bounds | Model parameter | Calibration record |
-|---|---|---|---|---|---|---|---|
-| `theta_0` / index 0 | MZI 0 internal arm | To be filled from actual layout | To be filled from actual ports | To be assigned | Abstract phase first; physical drive later | Exact instance-setting key | Sweep/fit provenance |
-| `phi_0` / index 1 | MZI 0 input arm | To be filled from actual layout | To be filled from actual ports | To be assigned | Same convention | Exact instance-setting key | Sweep/fit provenance |
-| Remaining controls | Expand the pattern through output phase 3 | Required before final layout | Required | Required | Required | Required | Required |
+| Control example | Built instance/setting | Terminal groups | Drive status |
+|---|---|---|---|
+| index 0, internal θ | `mzi_0`, `theta` | `mzi_0_theta_l`, `mzi_0_theta_r` | Abstract radians 0…2π; physical phase/power relation pending |
+| index 1, input φ | `mzi_0`, `phi` | `mzi_0_phi_l`, `mzi_0_phi_r` | Same convention |
+| indices 2–15 | Full machine-readable map above | 32 terminal groups total for core | Pad reservations exist; actual metal routes pending |
 
-The `l_e1…e4` and `r_e1…e4` heater ports are access orientations for two contact groups, not eight independent electrodes. Check physical continuity and select suitable routing ports. Electrical mapping must survive even if the optical simulator omits electrical ports.
+The `l_e1…e4` and `r_e1…e4` heater ports are access orientations for two contact groups, not eight independent electrodes. Check physical continuity and select suitable routing ports. The full core exposes 128 such access directions for 32 terminal groups, not 128 electrodes. Electrical mapping must survive even if the optical simulator omits electrical ports.
 
 ### Conditional I/O budget
 
@@ -67,7 +67,7 @@ If every heater has two independent external terminals, 16 core heaters require 
 
 If all test structures are externally accessible, the core requires 8 optical interfaces, the four-port reference MZI 4, and a loopback 2: **14 optical interfaces total**. Fewer reference ports are possible only with a corresponding change to the characterization procedure.
 
-Pads and fiber access may determine die size. As an arithmetic planning example, 18 pads at 150 µm pitch with 80 µm pad width span `(18−1)×150 + 80 = 2630 µm` before margins. This is not a measured project width. Also note that `pad()` defaults to 80×80 µm while `pad_row()` defaults to a Generic `pad_small` component; explicitly select the intended pad rather than assuming equivalence.
+Pads and fiber access determine additional reserved space. In the current placement concept, 18 pads at 150 µm pitch with 80 µm pad width span `(18−1)×150 + 80 = 2630 µm` before margins. This is the pad-row span, not the die width or a validated packaging rule. Also note that `pad()` defaults to 80×80 µm while `pad_row()` defaults to a Generic `pad_small` component; explicitly select the intended pad rather than assuming equivalence.
 
 ## 4. External system boundary and observables
 
@@ -103,7 +103,9 @@ The ideal coupler model assumes a power split ratio `k`; geometry alone does not
 
 ## 6. Component extraction and convergence plan
 
-Run focused extraction only after the geometry, polarization, and wavelength are fixed. Whole-chip FDTD is not required to validate the circuit hierarchy.
+The prepared [FastX runbook and setup scripts](../simulation/fastx-runbook.md) follow the order **empty MODE build → inspect → selected mode/convergence → coupled supermodes → resource-conditional full-coupler FDTD**. MODE/FDTD access is confirmed, but the LSFs have not been executed in the licensed application. Begin the inspection checkpoint now; no additional learning prerequisite is required.
+
+Run focused extraction with declared geometry, polarization and wavelength. Whole-chip FDTD is not required to validate the circuit hierarchy. The uniform-section supermode estimate omits S-bends and scattering; one full-coupler FDTD source gives one S-matrix column, not complete four-port characterization.
 
 1. **Waveguide:** use MODE/FDE to characterize supported modes, effective index, group index/dispersion, and selected geometry sensitivities for the actual cross-section. Record material models, domain, mesh, boundaries and mode selection. Check the chosen mode stays consistently tracked across sweeps.
 2. **Coupler:** use selected FDTD or appropriate mode-based simulations to obtain complex transmission through the chosen splitter geometry over the intended wavelength window. Define and de-embed access reference planes so exported phases match the circuit model. Record unused-port treatment and reflected/radiated power rather than silently normalizing it away.
@@ -126,13 +128,13 @@ At the MZI level, require:
 - Expected bar/cross behavior, passivity, and lossless power conservation in the ideal limit.
 - Explicit tests of non-50:50 couplers, finite phase range, loss, and wavelength dependence as those models are introduced.
 
-At mesh level, require identity, permutation, normalized Fourier, and random-unitary cases. Compare the hand-built mathematical model with the layout-derived circuit. For a reciprocal reflectionless multiport, the reverse block is the transpose of the forward block under consistent ordering; the forward computation matrix need not itself be symmetric.
+The current full-core check uses normalized Fourier settings, 12 random control vectors and a 31-point phase sweep: 44 checks, maximum complex-entry error 3.24e−16. These random controls are not a set of programmed random-unitary targets. They validate connectivity/conventions under matched fixtures. Future target coverage can add identity, permutation and declared random unitaries; compare the mathematical model with the layout-derived circuit. For a reciprocal reflectionless multiport, the reverse block is the transpose of the forward block under consistent ordering; the forward computation matrix need not itself be symmetric.
 
-Verify again after routing. Layout-dependent path lengths, bypasses, bend losses, and heater adjacency may invalidate a schematic-only calibration. Keep absolute transmission separate from any gain/phase-normalized numerical accuracy metric.
+The bare optical core is routed, but its current route models deliberately omit propagation phase/loss. Verify again after replacing these fixtures and completing full-chip fanout. Layout-dependent path lengths, bypasses, bend losses and heater adjacency may invalidate a schematic-only calibration. Keep absolute transmission separate from any gain/phase-normalized numerical accuracy metric.
 
 ## 8. Layout and DRC gates
 
-Derive the rough die width and height from placed cells, fiber access, pads, routing corridors, and clearance. The course example's 4000×2000 µm boundary is not a required or validated project size.
+Derive the rough die width and height from placed cells, fiber access, pads, routing corridors, and clearance. The course example's 4000×2000 µm boundary is not a required or validated project size. The current [placement concept](../../results/mesh_validation/PLACEMENT_CONCEPT.md) derives **5.4 × 1.8 mm = 9.72 mm²** from the actual 4.1159 × 0.311 mm bare core and explicit routing/pad/reference reserves. It supersedes the older 4.4 × 1.6 mm sketch while preserving that history. Neither is a completed DRC-clean die.
 
 Start with a layout concept separating core optical inputs/outputs and electrical pad access. Preserve adequate space for the reference MZI and loopback, and show all their external connections. Document crossings, path lengths, bend constraints, metal routing layers, and thermal spacing. Replace the current index-neighbor crosstalk model with actual physical-neighbor information when geometry exists.
 
@@ -150,6 +152,6 @@ The supplied ZIP contains no DRC deck. Obtain the current instructor deck and re
 
 The package requirements report testing with gdsfactory 9.51.0 and gplugins 2.1.5, while the package README recommends Python 3.14 and the module describes Python 3.12–3.14. These are supplied-package statements, not independent compatibility verification. The existing Python 3.9.6 reference environment has only been used for the analytical experiment and should not be treated as the layout environment.
 
-Create a separate layout/SAX environment, reproduce the course self-test, and record exact resolved versions before pinning it for teammates. Retain failures and explain any version change. Notebook 16 deliberately omits active models and is expected to fail; that is distinct from an environment failure.
+The separate layout/SAX environment has passed the self-test and core checks: Python 3.12.13, gdsfactory 9.51.0, gplugins 2.1.5 and SAX 0.18.2; see `requirements-pdk-lock.txt` and the result metadata. Teammates should reproduce that recorded environment. Retain failures and explain any version change. Notebook 16 deliberately omits active models and is expected to fail; that is distinct from an environment failure.
 
-The remaining explicit decisions are: instructor acceptance of the registered project coupler/MZI, active-model parameters, current DRC deck, external coherent-receiver assumptions, final pad strategy, and supported tool access for component extraction. Resolve these with concrete diagrams and model tables. Missing values remain labeled assumptions or open decisions; they must not be filled with invented process data.
+The remaining explicit decisions are: instructor acceptance of the registered project coupler/MZI, active-model parameters, current DRC deck, external coherent-receiver assumptions, final pad strategy, and first licensed-run validation/resource limits for component extraction (MODE/FDTD access is confirmed). Resolve these with concrete diagrams and model tables. Missing values remain labeled assumptions or open decisions; they must not be filled with invented process data.

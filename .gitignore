@@ -4,6 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .venv-pdk/
+.venv-study/
+presentation/.build/
 venv/
 .env
 .env.*
@@ -13,3 +15,6 @@ results/scratch/
 *.fsp
 *.lms
 *.icp
+
+# Private chart-workbook validation scratch
+.chart-data-*/

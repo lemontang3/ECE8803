@@ -1,0 +1,9 @@
+# Generated scientific and presentation artifacts are binary, even when PDF
+# compression happens to use an ASCII-safe stream.
+*.pdf binary
+*.pptx binary
+*.gds binary
+*.npz binary
+*.gz binary
+# Python's CSV writer emits standard CRLF records; preserve recorded bytes.
+*.csv whitespace=cr-at-eol
