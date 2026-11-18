@@ -1,0 +1,13 @@
+# Run AFTER the S-parameter sweep from 04 has finished (same project, still open).
+# Writes:
+#   pai_coupler_sparams.dat      INTERCONNECT-format S matrix (Optical N-Port S-Parameter element,
+#                                and the input to models/coupler_sparams.py)
+#   pai_coupler_sparams_raw.mat  raw sweep result, kept for provenance
+# If the sweep has a different name in the Objects tree, change sweep_name.
+
+sweep_name = "s-parameter sweep";
+?getsweepresult(sweep_name);          # lists the available result names; check "S matrix" is there
+exportsweep(sweep_name, "pai_coupler_sparams.dat");
+S = getsweepresult(sweep_name, "S matrix");
+matlabsave("pai_coupler_sparams_raw.mat", S);
+?"Exported pai_coupler_sparams.dat and pai_coupler_sparams_raw.mat. Send both, plus a screenshot of the setup.";

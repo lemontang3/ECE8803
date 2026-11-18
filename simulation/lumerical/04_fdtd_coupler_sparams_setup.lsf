@@ -1,0 +1,80 @@
+# FDTD 2025 R2: full-coupler S-PARAMETER build. BUILD ONLY, in a NEW, EMPTY project.
+# Replaces the single-source/expansion-monitor setup in 03 with four FDTD ports,
+# so one S-parameter matrix sweep yields the complete 4x4 S matrix.
+# First put pai_compute_coupler.gds in the current working directory.
+#
+# Port map (matches gdsfactory coupler ports and layout/mzi_cell.py):
+#   o1 = lower-left   o2 = upper-left   o3 = upper-right   o4 = lower-right
+#   MZI channel 0 travels o2 -> o3 (through); channel 1 travels o1 -> o4.
+#
+# Reference planes: ports sit ACCESS_UM outside the GDS port planes (x = -40, +60 um)
+# so the mode is launched in straight guide. models/coupler_sparams.py removes this
+# extra length (de-embedding) using n_eff from the FDE run. Keep ACCESS_UM in sync.
+
+deleteall;   # start clean so re-running does not duplicate objects
+
+wg_height = 0.22e-6;
+wg_width  = 0.5e-6;
+ACCESS_UM = 2;
+port_y = [-14.632; 15.368; 15.368; -14.632]*1e-6;
+gds_x  = [-40; -40; 60; 60]*1e-6;
+port_x = gds_x + [-1; -1; 1; 1]*ACCESS_UM*1e-6;
+
+addrect;
+set("name","oxide_cladding");
+set("x",10e-6); set("x span",170e-6);      # extends well past the PML on all sides
+set("y",0.368e-6); set("y span",50e-6);
+set("z",wg_height/2); set("z span",8e-6);
+set("material","SiO2 (Glass) - Palik");
+set("override mesh order from material database",1); set("mesh order",3);
+
+gdsimport("pai_compute_coupler.gds","pai_compute_coupler_G0p236_L20_D30_D40","1:0","Si (Silicon) - Palik",0,wg_height);
+
+# Straight access guides run 12 um past the FDTD x limits, i.e. fully THROUGH the PML.
+# (Rev 2: the first version ended only 2 um past x min/max, inside the PML, which
+#  reflected ~ -19 dB and put ripple on the S-parameters.)
+for (i=1:4) {
+    addrect;
+    set("name","access_o"+num2str(i));
+    if (i<3) { set("x min",-60e-6); set("x max",-40e-6); }
+    else     { set("x min", 60e-6); set("x max", 80e-6); }
+    set("y",port_y(i)); set("y span",wg_width);
+    set("z min",0); set("z max",wg_height);
+    set("material","Si (Silicon) - Palik");
+    set("override mesh order from material database",1); set("mesh order",2);
+}
+
+addfdtd;
+set("dimension","3D");   # the FDTD region name is fixed; do not set it
+set("x min",-48e-6); set("x max",68e-6);
+set("y",0.368e-6); set("y span",35e-6);
+set("z",wg_height/2); set("z span",3e-6);
+set("mesh accuracy",2);
+set("simulation time",7e-12); set("auto shutoff min",1e-5);
+
+addmesh;
+set("name","coupling_mesh");
+set("x min",-2e-6); set("x max",22e-6);
+set("y",0.368e-6); set("y span",1.8e-6);
+set("z",wg_height/2); set("z span",0.62e-6);
+set("override x mesh",1); set("override y mesh",1); set("override z mesh",1);
+set("dx",40e-9); set("dy",20e-9); set("dz",20e-9);
+
+# Wide band so the CDR can show split vs wavelength (1500-1600 nm).
+setglobalsource("wavelength start",1.50e-6);
+setglobalsource("wavelength stop",1.60e-6);
+setglobalmonitor("frequency points",101);
+
+for (i=1:4) {
+    addport;
+    set("name","o"+num2str(i));
+    set("injection axis","x-axis");
+    if (i<3) { set("direction","Forward"); } else { set("direction","Backward"); }
+    set("x",port_x(i)); set("y",port_y(i)); set("y span",2.5e-6);
+    set("z",wg_height/2); set("z span",2.5e-6);
+    set("mode selection","fundamental TE mode");
+}
+
+?"BUILD ONLY. Next: check geometry and each port's TE mode profile, then the memory estimate.";
+?"Then add Optimizations and Sweeps > S-parameter sweep (it lists o1..o4), run it, and run 05.";
+?"Ports are " + num2str(ACCESS_UM) + " um outside the GDS planes; de-embed with the same value.";
