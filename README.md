@@ -1,60 +1,43 @@
-# Calibration-Aware 4×4 Photonic Linear Processor
+# Coupler S-matrix: 3D FDTD
 
-ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay Gupta
+**Current file: `pai_coupler_sparams_v2.dat`.** Use it for the circuit and calibration code. A mesh-convergence check is still running; until it reports, treat the numbers as preliminary in the report and slides. `pai_coupler_sparams_prelim_v1.dat` is kept for history and agrees with v2 within 5e-7.
 
-**PDR: Tuesday, November 3, 2026.** Eight-minute presentation plus two minutes for questions. Status updated November 1.
+## What was simulated
+- Exact layout cell `pai_compute_coupler(gap=0.236, length=20, dy=30, dx=40)`, imported from `results/simulation_specs/pai_compute_coupler.gds`, S-bends included.
+- Ansys Lumerical FDTD 2026 R1, 3D, four FDTD ports (fundamental TE), S-parameter matrix sweep.
+- 500 × 220 nm Si (Palik) in uniform SiO2 (Palik), vertical sidewalls.
+- 1500–1600 nm, 101 points.
+- Mesh accuracy 1, plus a 40/20/20 nm override over the 20 µm coupling section. z-symmetric boundary (TE).
+- Simulation time 7 ps (auto shutoff reached).
+- **v2:** auto symmetry off; o1 and o2 excited in separate simulations (o3 and o4 columns follow from reciprocity and symmetry). Access waveguides extended 12 µm past the FDTD x limits (rev 2 of `04_fdtd_coupler_sparams_setup.lsf`).
+- Scripts: `simulation/lumerical/04_fdtd_coupler_sparams_setup.lsf` and `05_export_coupler_sparams.lsf`.
 
-## Start here
+## Ports and reference planes
+o1 lower-left, o2 upper-left, o3 upper-right, o4 lower-right (gdsfactory coupler ports). MZI channel 0 is o2 → o3. The `["o3","LEFT"]` label in the file header is only an INTERCONNECT symbol label; it does not affect the data.
+The FDTD ports sit **2 µm outside** the GDS ports; load with `access_um=2.0` to de-embed.
 
-**Next hands-on action: [FastX MODE setup and inspection](docs/simulation/fastx-runbook.md#first-checkpoint-build-and-inspect-one-waveguide).** Open a new empty MODE project, build the prepared waveguide once, and inspect the geometry before solving. The licensed scripts are prepared; no licensed result has been produced by this preparation.
+```python
+from coupler_sparams import CouplerSParams          # models/coupler_sparams.py
+cs = CouplerSParams.from_lumerical_dat("results/coupler_fdtd/pai_coupler_sparams_v2.dat", access_um=2.0)
+print(cs.report())
+k = cs.split_ratio(1.55)       # cross power fraction, for models/mesh.py ratios
+C = cs.coupler_2x2(1.55)       # complex 2x2 in models/mesh.py convention
+```
 
-**Current results: [Declared calibration and inference study](results/pdr_study/README.md)** and **[PDR evidence register](docs/pdr/evidence.md)**. Lower optical error did not consistently improve inference; those outcomes are retained.
-
-- [Your actions: what to do next and why](docs/your-actions.md)
-- [PDR priorities, timing and remaining gates](docs/pdr/working-plan.md)
-- [PDR scope and defensible claims](docs/pdr/triage-and-scope.md)
-- [Instructor feedback → implemented evidence and remaining work](docs/pdr/feedback.md)
-- [Complete execution plan: PDR through final submission](docs/project-execution-plan.md)
-- [Course requirements and grading sources](docs/requirements-and-sources.md)
-- [Presentation workspace](presentation/README.md)
-- [Course package and environment notes](docs/design/course-package.md)
-- [Open tasks](https://github.com/lemontang3/ECE8803/issues) · [Contribution rules](CONTRIBUTING.md)
-
-**PDR review draft:** [PowerPoint](presentation/output/ECE8803_PDR_Review_Draft.pptx) · [PDF](presentation/output/ECE8803_PDR_Review_Draft.pdf). Seven main plus seven backup slides; The 14-slide package and rendered PDF have been inspected; team review/rehearsal and physical-simulation checkpoints remain open. This is a review aid, not a submission-ready claim.
-
-## Current evidence
-
-| Artifact | What it establishes |
+## Values (1550 nm), v2
+| Quantity | Value |
 |---|---|
-| [Routed bare core and SAX checks](results/mesh_validation/README.md) | Actual 4.1159 × 0.311 mm core; 24 drawn links, 36 optical netlist connections; 44 matched behavioral checks with phase-neutral, lossless routes |
-| [Revised full-die placement](results/mesh_validation/PLACEMENT_CONCEPT.md) | 5.4 × 1.8 mm = 9.72 mm² reservation, 36 pads and 14 optical interfaces; full fanout/electrical routing and DRC pending |
-| [Calibration and frozen inference](results/pdr_study/README.md) | 20 unique behavioral cases, 50,444 logged acquisitions; 19 exhausted the refinement budget; no physical loss/noise model |
-| [Four-port MZI validation](results/pdk_validation/README.md) | Geometry and layout-derived behavioral SAX consistency in 50 cases |
-| [System and hierarchical diagrams](results/pdr_schematic/README.md) | Four optical channels, six MZIs and 16 commands; its older 4.4 × 1.6 mm placement is superseded |
+| Through o2→o3 / cross o2→o4 | 0.521 / 0.438 |
+| Cross fraction k | 0.46 (± ~0.03 from reflection ripple) |
+| Insertion loss | 0.19 dB |
+| Cross/through relative phase | +0.496π (ideal +0.5π) |
+| k across 1500–1600 nm | ≈ 0.30 → 0.64; 50:50 near 1564 nm |
+| Effective coupling κ_eff (L = 20 µm) | ≈ 0.037 rad/µm (vs 0.030 straight-section supermode) |
 
-The provisional lossless phase-only benchmark reaches **5.15% median raw output error**, above the <5% objective. Geometry/SAX agreement does not establish physical coupling, propagation phase, heater efficiency, thermal behavior, or manufacturing readiness. Licensed component extraction, full pad/fiber routing and DRC, and team review remain open.
-
-## Technical contracts
-
-- [Physical circuit, controls, models, layout and verification](docs/design/physical-model-contract.md)
-- [Calibration, measurements, variation and inference](docs/design/calibration-and-inference-protocol.md)
-- [Parameter assumptions and open inputs](docs/design/parameter-ledger.md)
-
-## Project boundary
-
-A four-mode coherent unitary processor using six programmable MZIs and four output phase controls. Input encoding, reference-assisted coherent readout, and control electronics are external behavioral blocks. Arbitrary matrix multiplication is outside the committed core scope. Generated plans, reference code and draft presentation material are learning/review aids; the team must meet the course's own-work and disclosure requirements for submitted work.
-
-## Repository map
-
-| Folder | Contents |
-|---|---|
-| `docs/` | Design decisions, assumptions, review plans, evidence and FastX runbook |
-| `vendor/pai_pdk/` | Unmodified course PDK/examples; instructor outputs are reference only |
-| `models/` | Analytical and circuit models |
-| `layout/` | Project cells and routed bare core |
-| `experiments/` | Reproducible behavioral/layout experiments |
-| `simulation/` | Prepared physical-simulation setups and geometry export |
-| `results/` | Documented data/figures with provenance, including labeled historical runs |
-| `presentation/` | PDR outline, build source and review exports |
-
-Keep `main` readable and reproducible. Use focused branches and reviews; retain documented useful outputs. Do not commit environments, caches, credentials, or unexplained simulator dumps.
+## Checks
+- **Top-bottom symmetry:** o1 and o2 were excited separately and agree to 4e-7. ✔
+- **Passivity:** max singular value 0.997 (≤ 1). ✔
+- **Port mode:** n_eff 2.4477 at 1548.4 nm, matching FDE (2.4457) to 0.1%, and identical on Lumerical 2025 R2 and 2026 R1. ✔
+- **Auto shutoff** reached (residual < 1e-5). ✔
+- **Reflection:** about −19 dB at 1550 nm (ripple −14 to −34 dB across the band), higher than expected for this coupler. Extending the access guides through the PML (v2) did not change it, so its cause is unresolved: the coarse mesh, or the port/PML placement. It puts a few % ripple on through/cross.
+- **Mesh convergence:** pending (finer mesh over the coupling region and the closely spaced S-bends, o2 only).
