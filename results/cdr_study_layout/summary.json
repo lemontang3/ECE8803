@@ -1,0 +1,2757 @@
+{
+  "status": "CDR behavioral study, coupler=v2; not device/PDK validation",
+  "generated_utc": "2026-11-20T22:00:31.097997+00:00",
+  "source_revision_at_run": "a513108240a730ea96c946ab1a21b8e8e3ba4fcf",
+  "source_sha256": {
+    "experiments/cdr_study.py": "922771f5d3a30a48250cdb36119b28dcbd5275eacc0853270e6ee13a8821e135",
+    "experiments/pdr_phase_only.py": "1b1c6f505cc3a30702207bbc5dd869b7d6c9963357221eed74687397a0e88185",
+    "models/mesh.py": "0f737c82ab641f0c827a1589cc2d85ad2e6f24764016155bb164a4fc4ea6fd4d",
+    "models/mesh_v2.py": "b8a0c697b1dd8e0b7e9d4b0501de08842f5cfa110cc54715b5e65829311a36bb",
+    "results/initial_reference/arrays.npz": "534821d945a8242392977fd104c3c0a3284b334b0e4528af130c806f1bd34d8c"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1"
+  },
+  "coupler": {
+    "source": "data/coupler/pai_coupler_sparams_v2.dat",
+    "sha256": "50108494d6346aa3826dc023e719a2f851146ed32b936680838a67c8786cf76d",
+    "wavelength_um": 1.55,
+    "access_um_placeholder": 0.0,
+    "split_ratio": 0.46034728625923715,
+    "base_coupler_real": [
+      [
+        0.7185797454623141,
+        0.008867221299785006
+      ],
+      [
+        0.008867328147230893,
+        0.7185799275277441
+      ]
+    ],
+    "base_coupler_imag": [
+      [
+        3.915505988567895e-17,
+        0.6636236425641112
+      ],
+      [
+        0.6636235906767602,
+        1.9396813727762312e-07
+      ]
+    ],
+    "common_phase_removed": true,
+    "report": "source: /home/claude/work/repo/data/coupler/pai_coupler_sparams_v2.dat\nband: 1500-1600 nm, 101 points\nat 1550 nm: cross power k = 0.460 (ch0), 0.460 (ch1)\n  insertion loss: 0.192 dB (ch0), 0.192 dB (ch1)\n  worst reflection into input side: -18.7 dB\n  cross/through relative phase: +0.496 pi (ideal +0.5 pi)\nmax |S - S^T| over band (reciprocity): 4.17e-07\ntop-bottom symmetry, max ||S(o3,o2)|-|S(o4,o1)|| over band: 3.94e-07\nmax singular value over band (passivity, must be <= 1): 0.996932"
+  },
+  "thermal": {
+    "model": "layout heater geometry + 2D finite-difference table (see models/thermal_layout.py)",
+    "heaters_csv": "data/layout/heater_lines.csv",
+    "heaters_sha256": "94b5abd89cf780e82e7bf9a6c65c8c8c62225c3f973b5b716d2bed2a21ac2d4d",
+    "table_csv": "data/thermal/heater_crosstalk_vs_distance.csv",
+    "table_sha256": "61b23ddd05d15c872c35d0fbc8b7dde23c28f5ad6be423fe0a9bc7ddf3dd8945",
+    "max_offdiagonal": 4.9017999999999966e-11,
+    "in_mzi_diagonal": -0.0007494200000000001,
+    "table_notes_received": false,
+    "sweep": "multiples of the layout matrix"
+  },
+  "coupler_lossless": false,
+  "sanity_checks": "Passed: MZI analytic powers, lossless conservation, mesh unitarity, Fourier convention",
+  "unique_principal_devices": 17,
+  "unique_devices_including_sensitivity": 20,
+  "acquisitions_all_unique_cases": 50560,
+  "bound_rounding_clip_acquisitions_total": 0,
+  "bound_rounding_policy": "commands within 1e-12 rad of 0 or 2*pi (float rounding) are clipped and logged; larger violations raise",
+  "optimizer_budget_exhaustion_count_unique": 20,
+  "inference": {
+    "split_seed": 8803,
+    "selected_C": 100.0,
+    "C_candidates": [
+      {
+        "C": 0.01,
+        "validation_correct_of_30": 26
+      },
+      {
+        "C": 0.1,
+        "validation_correct_of_30": 28
+      },
+      {
+        "C": 1.0,
+        "validation_correct_of_30": 29
+      },
+      {
+        "C": 10.0,
+        "validation_correct_of_30": 29
+      },
+      {
+        "C": 100.0,
+        "validation_correct_of_30": 30
+      }
+    ],
+    "ideal_test_correct": 29,
+    "common_amplitude_scale": 0.27362624641325584,
+    "test_indices": [
+      131,
+      74,
+      46,
+      109,
+      136,
+      13,
+      134,
+      95,
+      39,
+      47,
+      137,
+      61,
+      20,
+      129,
+      108,
+      70,
+      64,
+      144,
+      107,
+      91,
+      51,
+      76,
+      66,
+      43,
+      37,
+      31,
+      41,
+      7,
+      84,
+      116
+    ],
+    "readout_identical_to_pdr_frozen_model": true
+  },
+  "aggregate": {
+    "nominal": {
+      "unique_devices": 1,
+      "stochastic_ensemble": false,
+      "before_raw_output_error": 0.16144566197306537,
+      "after_raw_output_error": 0.1312513291288975,
+      "before_min_max": [
+        0.16144566197306537,
+        0.16144566197306537
+      ],
+      "after_min_max": [
+        0.1312513291288975,
+        0.1312513291288975
+      ],
+      "after_iqr": null,
+      "unique_devices_below_5_percent": 0,
+      "mean_insertion_loss_db_before": 1.141129309618011,
+      "inference_before_correct_counts": [
+        27
+      ],
+      "inference_after_correct_counts": [
+        27
+      ]
+    },
+    "phase_only": {
+      "unique_devices": 5,
+      "stochastic_ensemble": true,
+      "before_raw_output_error": 0.23712800219102634,
+      "after_raw_output_error": 0.1389187071767589,
+      "before_min_max": [
+        0.206891966153924,
+        0.2750778136343757
+      ],
+      "after_min_max": [
+        0.13744244874945247,
+        0.1477864403982583
+      ],
+      "after_iqr": [
+        0.1385232802528046,
+        0.1421663368190291
+      ],
+      "unique_devices_below_5_percent": 0,
+      "mean_insertion_loss_db_before": 1.1408758054491246,
+      "inference_before_correct_counts": [
+        28,
+        27,
+        29,
+        28,
+        26
+      ],
+      "inference_after_correct_counts": [
+        28,
+        28,
+        27,
+        27,
+        27
+      ]
+    },
+    "splitter_only": {
+      "unique_devices": 5,
+      "stochastic_ensemble": true,
+      "before_raw_output_error": 0.16799295997395755,
+      "after_raw_output_error": 0.13510583274374005,
+      "before_min_max": [
+        0.15899299673081155,
+        0.18034049335804173
+      ],
+      "after_min_max": [
+        0.1295122059276479,
+        0.14254913868114177
+      ],
+      "after_iqr": [
+        0.13341760807761072,
+        0.13682612665178087
+      ],
+      "unique_devices_below_5_percent": 0,
+      "mean_insertion_loss_db_before": 1.1411057312594424,
+      "inference_before_correct_counts": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "inference_after_correct_counts": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ]
+    },
+    "thermal_only": {
+      "unique_devices": 1,
+      "stochastic_ensemble": false,
+      "before_raw_output_error": 0.1626328729566721,
+      "after_raw_output_error": 0.13333756437246028,
+      "before_min_max": [
+        0.1626328729566721,
+        0.1626328729566721
+      ],
+      "after_min_max": [
+        0.13333756437246028,
+        0.13333756437246028
+      ],
+      "after_iqr": null,
+      "unique_devices_below_5_percent": 0,
+      "mean_insertion_loss_db_before": 1.141110037859269,
+      "inference_before_correct_counts": [
+        27
+      ],
+      "inference_after_correct_counts": [
+        27
+      ]
+    },
+    "combined": {
+      "unique_devices": 5,
+      "stochastic_ensemble": true,
+      "before_raw_output_error": 0.2500496874835935,
+      "after_raw_output_error": 0.1451060282871486,
+      "before_min_max": [
+        0.21291742078604514,
+        0.28788919916917916
+      ],
+      "after_min_max": [
+        0.1345848352164625,
+        0.15273122985571935
+      ],
+      "after_iqr": [
+        0.14228375815741073,
+        0.14675584892270863
+      ],
+      "unique_devices_below_5_percent": 0,
+      "mean_insertion_loss_db_before": 1.1406905482188692,
+      "inference_before_correct_counts": [
+        28,
+        27,
+        28,
+        27,
+        26
+      ],
+      "inference_after_correct_counts": [
+        28,
+        28,
+        28,
+        27,
+        27
+      ]
+    }
+  },
+  "principal_cases": [
+    {
+      "scenario": "nominal",
+      "declared_seed": 40,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_nominal_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16227601768868663,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15791725386242259,
+        "mean_basis_power_transmission": 0.7689304668770757,
+        "mean_insertion_loss_db": 1.141129309618011,
+        "unitarity_residual_fro": 0.4748979307906987
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14449172300398933,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1442683779825579,
+        "mean_basis_power_transmission": 0.7689486820016885,
+        "mean_insertion_loss_db": 1.1410264312076666,
+        "unitarity_residual_fro": 0.4749813547809553
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13170095836305526,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13166390988705243,
+        "mean_basis_power_transmission": 0.7689173558399933,
+        "mean_insertion_loss_db": 1.1412033618223048,
+        "unitarity_residual_fro": 0.47483093133928067
+      },
+      "held_out_error_before": 0.16144566197306537,
+      "held_out_error_after": 0.1312513291288975,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "nominal",
+      "declared_seed": 41,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_nominal_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16227601768868663,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15791725386242259,
+        "mean_basis_power_transmission": 0.7689304668770757,
+        "mean_insertion_loss_db": 1.141129309618011,
+        "unitarity_residual_fro": 0.4748979307906987
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14449172300398933,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1442683779825579,
+        "mean_basis_power_transmission": 0.7689486820016885,
+        "mean_insertion_loss_db": 1.1410264312076666,
+        "unitarity_residual_fro": 0.4749813547809553
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13170095836305526,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13166390988705243,
+        "mean_basis_power_transmission": 0.7689173558399933,
+        "mean_insertion_loss_db": 1.1412033618223048,
+        "unitarity_residual_fro": 0.47483093133928067
+      },
+      "held_out_error_before": 0.16144566197306537,
+      "held_out_error_after": 0.1312513291288975,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "nominal",
+      "declared_seed": 42,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_nominal_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16227601768868663,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15791725386242259,
+        "mean_basis_power_transmission": 0.7689304668770757,
+        "mean_insertion_loss_db": 1.141129309618011,
+        "unitarity_residual_fro": 0.4748979307906987
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14449172300398933,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1442683779825579,
+        "mean_basis_power_transmission": 0.7689486820016885,
+        "mean_insertion_loss_db": 1.1410264312076666,
+        "unitarity_residual_fro": 0.4749813547809553
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13170095836305526,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13166390988705243,
+        "mean_basis_power_transmission": 0.7689173558399933,
+        "mean_insertion_loss_db": 1.1412033618223048,
+        "unitarity_residual_fro": 0.47483093133928067
+      },
+      "held_out_error_before": 0.16144566197306537,
+      "held_out_error_after": 0.1312513291288975,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "nominal",
+      "declared_seed": 43,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_nominal_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16227601768868663,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15791725386242259,
+        "mean_basis_power_transmission": 0.7689304668770757,
+        "mean_insertion_loss_db": 1.141129309618011,
+        "unitarity_residual_fro": 0.4748979307906987
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14449172300398933,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1442683779825579,
+        "mean_basis_power_transmission": 0.7689486820016885,
+        "mean_insertion_loss_db": 1.1410264312076666,
+        "unitarity_residual_fro": 0.4749813547809553
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13170095836305526,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13166390988705243,
+        "mean_basis_power_transmission": 0.7689173558399933,
+        "mean_insertion_loss_db": 1.1412033618223048,
+        "unitarity_residual_fro": 0.47483093133928067
+      },
+      "held_out_error_before": 0.16144566197306537,
+      "held_out_error_after": 0.1312513291288975,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "nominal",
+      "declared_seed": 44,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_nominal_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16227601768868663,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15791725386242259,
+        "mean_basis_power_transmission": 0.7689304668770757,
+        "mean_insertion_loss_db": 1.141129309618011,
+        "unitarity_residual_fro": 0.4748979307906987
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14449172300398933,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1442683779825579,
+        "mean_basis_power_transmission": 0.7689486820016885,
+        "mean_insertion_loss_db": 1.1410264312076666,
+        "unitarity_residual_fro": 0.4749813547809553
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13170095836305526,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13166390988705243,
+        "mean_basis_power_transmission": 0.7689173558399933,
+        "mean_insertion_loss_db": 1.1412033618223048,
+        "unitarity_residual_fro": 0.47483093133928067
+      },
+      "held_out_error_before": 0.16144566197306537,
+      "held_out_error_after": 0.1312513291288975,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "phase_only",
+      "declared_seed": 40,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_phase_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.28773112412333096,
+        "common_phase_aligned_matrix_error_diagnostic": 0.2100270460542165,
+        "mean_basis_power_transmission": 0.7689753518056812,
+        "mean_insertion_loss_db": 1.1408758054491246,
+        "unitarity_residual_fro": 0.47505048649573217
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.16978953157358154,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16971234922020112,
+        "mean_basis_power_transmission": 0.7689676340660029,
+        "mean_insertion_loss_db": 1.1409193931735835,
+        "unitarity_residual_fro": 0.4750334065098567
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14295454671421998,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14226428012844988,
+        "mean_basis_power_transmission": 0.76898962216245,
+        "mean_insertion_loss_db": 1.1407952114524527,
+        "unitarity_residual_fro": 0.47514001463871713
+      },
+      "held_out_error_before": 0.2750778136343757,
+      "held_out_error_after": 0.1421663368190291,
+      "inference_before_correct": 28,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "phase_only",
+      "declared_seed": 41,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_phase_only_seed41",
+      "before": {
+        "raw_relative_field_matrix_error": 0.20680114909283023,
+        "common_phase_aligned_matrix_error_diagnostic": 0.18732143385471628,
+        "mean_basis_power_transmission": 0.7691469412620493,
+        "mean_insertion_loss_db": 1.13990682717349,
+        "unitarity_residual_fro": 0.47583577405635813
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1717309578854055,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16849516999054656,
+        "mean_basis_power_transmission": 0.7691111112486465,
+        "mean_insertion_loss_db": 1.1401091440355375,
+        "unitarity_residual_fro": 0.4756817966939896
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13919225322226042,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13875445689981875,
+        "mean_basis_power_transmission": 0.7690734255623803,
+        "mean_insertion_loss_db": 1.1403219492640877,
+        "unitarity_residual_fro": 0.47551284105157426
+      },
+      "held_out_error_before": 0.206891966153924,
+      "held_out_error_after": 0.1389187071767589,
+      "inference_before_correct": 27,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "phase_only",
+      "declared_seed": 42,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_phase_only_seed42",
+      "before": {
+        "raw_relative_field_matrix_error": 0.2537809888995078,
+        "common_phase_aligned_matrix_error_diagnostic": 0.24750885295370692,
+        "mean_basis_power_transmission": 0.7689430657232148,
+        "mean_insertion_loss_db": 1.14105815149947,
+        "unitarity_residual_fro": 0.4749382329776654
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.20165771097481572,
+        "common_phase_aligned_matrix_error_diagnostic": 0.20085119943407492,
+        "mean_basis_power_transmission": 0.7689943916157116,
+        "mean_insertion_loss_db": 1.1407682755777668,
+        "unitarity_residual_fro": 0.47516337850190415
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14770635966200432,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14764608669600754,
+        "mean_basis_power_transmission": 0.768936196392281,
+        "mean_insertion_loss_db": 1.1410969492463732,
+        "unitarity_residual_fro": 0.4749104332979397
+      },
+      "held_out_error_before": 0.24592127630639085,
+      "held_out_error_after": 0.1477864403982583,
+      "inference_before_correct": 29,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "phase_only",
+      "declared_seed": 43,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_phase_only_seed43",
+      "before": {
+        "raw_relative_field_matrix_error": 0.22997954456995853,
+        "common_phase_aligned_matrix_error_diagnostic": 0.21608271015093736,
+        "mean_basis_power_transmission": 0.7690094380866177,
+        "mean_insertion_loss_db": 1.1406833005060453,
+        "unitarity_residual_fro": 0.4752330766881845
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.18096559576503157,
+        "common_phase_aligned_matrix_error_diagnostic": 0.18079022621731874,
+        "mean_basis_power_transmission": 0.7690588938883884,
+        "mean_insertion_loss_db": 1.1404040101602522,
+        "unitarity_residual_fro": 0.47545648790776446
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.138528038090222,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13836956900838335,
+        "mean_basis_power_transmission": 0.7690245233808499,
+        "mean_insertion_loss_db": 1.140598107848311,
+        "unitarity_residual_fro": 0.4753000349537093
+      },
+      "held_out_error_before": 0.23712800219102634,
+      "held_out_error_after": 0.1385232802528046,
+      "inference_before_correct": 28,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "phase_only",
+      "declared_seed": 44,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_phase_only_seed44",
+      "before": {
+        "raw_relative_field_matrix_error": 0.21281914564599183,
+        "common_phase_aligned_matrix_error_diagnostic": 0.20355033947867748,
+        "mean_basis_power_transmission": 0.7688769181126069,
+        "mean_insertion_loss_db": 1.1414317653502164,
+        "unitarity_residual_fro": 0.47466719442903044
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.16084856265446035,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15751056380986203,
+        "mean_basis_power_transmission": 0.7689573011355185,
+        "mean_insertion_loss_db": 1.1409777514794879,
+        "unitarity_residual_fro": 0.47501169952369043
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13731254014345104,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1368900372577939,
+        "mean_basis_power_transmission": 0.7689637714243024,
+        "mean_insertion_loss_db": 1.1409412085025392,
+        "unitarity_residual_fro": 0.475037808054622
+      },
+      "held_out_error_before": 0.21116802920002187,
+      "held_out_error_after": 0.13744244874945247,
+      "inference_before_correct": 26,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "splitter_only",
+      "declared_seed": 40,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_splitter_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.15915738185484646,
+        "common_phase_aligned_matrix_error_diagnostic": 0.154593840321528,
+        "mean_basis_power_transmission": 0.7689562357592904,
+        "mean_insertion_loss_db": 1.1409837685539972,
+        "unitarity_residual_fro": 0.47501588743387735
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1441175632776632,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14355947902008095,
+        "mean_basis_power_transmission": 0.768931289797292,
+        "mean_insertion_loss_db": 1.141124661739781,
+        "unitarity_residual_fro": 0.4748988686552706
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.1338100489058049,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13380891254614682,
+        "mean_basis_power_transmission": 0.7689289200725429,
+        "mean_insertion_loss_db": 1.1411380460301808,
+        "unitarity_residual_fro": 0.4748846697079403
+      },
+      "held_out_error_before": 0.15899299673081155,
+      "held_out_error_after": 0.13341760807761072,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "splitter_only",
+      "declared_seed": 41,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_splitter_only_seed41",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16033256308775468,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1560559261281839,
+        "mean_basis_power_transmission": 0.7689326139441379,
+        "mean_insertion_loss_db": 1.1411171829288533,
+        "unitarity_residual_fro": 0.47490432962661244
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1408928989701962,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14067546681534004,
+        "mean_basis_power_transmission": 0.7689424111906237,
+        "mean_insertion_loss_db": 1.141061848262289,
+        "unitarity_residual_fro": 0.4749523036595368
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.1300753179875726,
+        "common_phase_aligned_matrix_error_diagnostic": 0.12971360491371206,
+        "mean_basis_power_transmission": 0.7689345707590981,
+        "mean_insertion_loss_db": 1.141106130817881,
+        "unitarity_residual_fro": 0.4749083586588078
+      },
+      "held_out_error_before": 0.15920537662984577,
+      "held_out_error_after": 0.1295122059276479,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "splitter_only",
+      "declared_seed": 42,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_splitter_only_seed42",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16895979521661708,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16475472485875844,
+        "mean_basis_power_transmission": 0.7689017744169415,
+        "mean_insertion_loss_db": 1.141291368609562,
+        "unitarity_residual_fro": 0.4747631618487564
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14796124614245285,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14795256799288933,
+        "mean_basis_power_transmission": 0.7689802845990604,
+        "mean_insertion_loss_db": 1.1408479465838326,
+        "unitarity_residual_fro": 0.47511159428072997
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.1354990843115317,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1353945303051278,
+        "mean_basis_power_transmission": 0.7689548305127999,
+        "mean_insertion_loss_db": 1.1409917051741298,
+        "unitarity_residual_fro": 0.4749915921217572
+      },
+      "held_out_error_before": 0.16799295997395755,
+      "held_out_error_after": 0.13510583274374005,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "splitter_only",
+      "declared_seed": 43,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_splitter_only_seed43",
+      "before": {
+        "raw_relative_field_matrix_error": 0.1799054389337025,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1758348255077332,
+        "mean_basis_power_transmission": 0.7689509069191046,
+        "mean_insertion_loss_db": 1.1410138651160513,
+        "unitarity_residual_fro": 0.4749788224777195
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1620057706234195,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16109540740789663,
+        "mean_basis_power_transmission": 0.7689567885363704,
+        "mean_insertion_loss_db": 1.1409806465564358,
+        "unitarity_residual_fro": 0.47500957487892653
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14240944484162077,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14229763671188633,
+        "mean_basis_power_transmission": 0.7689307859482127,
+        "mean_insertion_loss_db": 1.141127507494004,
+        "unitarity_residual_fro": 0.47488264481026315
+      },
+      "held_out_error_before": 0.18034049335804173,
+      "held_out_error_after": 0.14254913868114177,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "splitter_only",
+      "declared_seed": 44,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_splitter_only_seed44",
+      "before": {
+        "raw_relative_field_matrix_error": 0.17386377754606366,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16971663390593789,
+        "mean_basis_power_transmission": 0.7689346415024124,
+        "mean_insertion_loss_db": 1.1411057312594424,
+        "unitarity_residual_fro": 0.47490430123528504
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.15720617303811618,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1567059980069671,
+        "mean_basis_power_transmission": 0.7689847546915483,
+        "mean_insertion_loss_db": 1.1408227010619716,
+        "unitarity_residual_fro": 0.47512367748485207
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13710875864056976,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1371019425231656,
+        "mean_basis_power_transmission": 0.7689442543820582,
+        "mean_insertion_loss_db": 1.1410514380300267,
+        "unitarity_residual_fro": 0.47493547329574864
+      },
+      "held_out_error_before": 0.17319600534219184,
+      "held_out_error_after": 0.13682612665178087,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "thermal_only",
+      "declared_seed": 40,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_thermal_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16339319484950462,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1579052743597418,
+        "mean_basis_power_transmission": 0.768933879003166,
+        "mean_insertion_loss_db": 1.141110037859269,
+        "unitarity_residual_fro": 0.47491198344642854
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14454682414550127,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14332947496631587,
+        "mean_basis_power_transmission": 0.7689414655546309,
+        "mean_insertion_loss_db": 1.1410671891661082,
+        "unitarity_residual_fro": 0.4749505108517329
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13367039139775033,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13359628449394578,
+        "mean_basis_power_transmission": 0.7689359151369086,
+        "mean_insertion_loss_db": 1.1410985377745126,
+        "unitarity_residual_fro": 0.4749160771839746
+      },
+      "held_out_error_before": 0.1626328729566721,
+      "held_out_error_after": 0.13333756437246028,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "thermal_only",
+      "declared_seed": 41,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_thermal_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16339319484950462,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1579052743597418,
+        "mean_basis_power_transmission": 0.768933879003166,
+        "mean_insertion_loss_db": 1.141110037859269,
+        "unitarity_residual_fro": 0.47491198344642854
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14454682414550127,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14332947496631587,
+        "mean_basis_power_transmission": 0.7689414655546309,
+        "mean_insertion_loss_db": 1.1410671891661082,
+        "unitarity_residual_fro": 0.4749505108517329
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13367039139775033,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13359628449394578,
+        "mean_basis_power_transmission": 0.7689359151369086,
+        "mean_insertion_loss_db": 1.1410985377745126,
+        "unitarity_residual_fro": 0.4749160771839746
+      },
+      "held_out_error_before": 0.1626328729566721,
+      "held_out_error_after": 0.13333756437246028,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "thermal_only",
+      "declared_seed": 42,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_thermal_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16339319484950462,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1579052743597418,
+        "mean_basis_power_transmission": 0.768933879003166,
+        "mean_insertion_loss_db": 1.141110037859269,
+        "unitarity_residual_fro": 0.47491198344642854
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14454682414550127,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14332947496631587,
+        "mean_basis_power_transmission": 0.7689414655546309,
+        "mean_insertion_loss_db": 1.1410671891661082,
+        "unitarity_residual_fro": 0.4749505108517329
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13367039139775033,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13359628449394578,
+        "mean_basis_power_transmission": 0.7689359151369086,
+        "mean_insertion_loss_db": 1.1410985377745126,
+        "unitarity_residual_fro": 0.4749160771839746
+      },
+      "held_out_error_before": 0.1626328729566721,
+      "held_out_error_after": 0.13333756437246028,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "thermal_only",
+      "declared_seed": 43,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_thermal_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16339319484950462,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1579052743597418,
+        "mean_basis_power_transmission": 0.768933879003166,
+        "mean_insertion_loss_db": 1.141110037859269,
+        "unitarity_residual_fro": 0.47491198344642854
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14454682414550127,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14332947496631587,
+        "mean_basis_power_transmission": 0.7689414655546309,
+        "mean_insertion_loss_db": 1.1410671891661082,
+        "unitarity_residual_fro": 0.4749505108517329
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13367039139775033,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13359628449394578,
+        "mean_basis_power_transmission": 0.7689359151369086,
+        "mean_insertion_loss_db": 1.1410985377745126,
+        "unitarity_residual_fro": 0.4749160771839746
+      },
+      "held_out_error_before": 0.1626328729566721,
+      "held_out_error_after": 0.13333756437246028,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "thermal_only",
+      "declared_seed": 44,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_thermal_only_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.16339319484950462,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1579052743597418,
+        "mean_basis_power_transmission": 0.768933879003166,
+        "mean_insertion_loss_db": 1.141110037859269,
+        "unitarity_residual_fro": 0.47491198344642854
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.14454682414550127,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14332947496631587,
+        "mean_basis_power_transmission": 0.7689414655546309,
+        "mean_insertion_loss_db": 1.1410671891661082,
+        "unitarity_residual_fro": 0.4749505108517329
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13367039139775033,
+        "common_phase_aligned_matrix_error_diagnostic": 0.13359628449394578,
+        "mean_basis_power_transmission": 0.7689359151369086,
+        "mean_insertion_loss_db": 1.1410985377745126,
+        "unitarity_residual_fro": 0.4749160771839746
+      },
+      "held_out_error_before": 0.1626328729566721,
+      "held_out_error_after": 0.13333756437246028,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "combined",
+      "declared_seed": 40,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_combined_seed40",
+      "before": {
+        "raw_relative_field_matrix_error": 0.29902640044493806,
+        "common_phase_aligned_matrix_error_diagnostic": 0.22120398940967123,
+        "mean_basis_power_transmission": 0.7690081547281714,
+        "mean_insertion_loss_db": 1.1406905482188692,
+        "unitarity_residual_fro": 0.4751989480132831
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.17501453938817849,
+        "common_phase_aligned_matrix_error_diagnostic": 0.17472681058631592,
+        "mean_basis_power_transmission": 0.7689903749448521,
+        "mean_insertion_loss_db": 1.1407909600415902,
+        "unitarity_residual_fro": 0.4751363280060037
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14628837613369333,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14552804011761641,
+        "mean_basis_power_transmission": 0.7689528295579824,
+        "mean_insertion_loss_db": 1.1410030062900336,
+        "unitarity_residual_fro": 0.47497781810646283
+      },
+      "held_out_error_before": 0.28788919916917916,
+      "held_out_error_after": 0.1451060282871486,
+      "inference_before_correct": 28,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "combined",
+      "declared_seed": 41,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_combined_seed41",
+      "before": {
+        "raw_relative_field_matrix_error": 0.21302778477449263,
+        "common_phase_aligned_matrix_error_diagnostic": 0.19230857899132606,
+        "mean_basis_power_transmission": 0.7691539074110114,
+        "mean_insertion_loss_db": 1.1398674933844333,
+        "unitarity_residual_fro": 0.4758631381546103
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.16471246177319046,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16408253857859234,
+        "mean_basis_power_transmission": 0.7689069047211012,
+        "mean_insertion_loss_db": 1.1412623914966444,
+        "unitarity_residual_fro": 0.47479186217759606
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.13489277496902705,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1347506490463175,
+        "mean_basis_power_transmission": 0.7689172253100559,
+        "mean_insertion_loss_db": 1.1412040990723606,
+        "unitarity_residual_fro": 0.4748389910128341
+      },
+      "held_out_error_before": 0.21291742078604514,
+      "held_out_error_after": 0.1345848352164625,
+      "inference_before_correct": 27,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "combined",
+      "declared_seed": 42,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_combined_seed42",
+      "before": {
+        "raw_relative_field_matrix_error": 0.26052208162265966,
+        "common_phase_aligned_matrix_error_diagnostic": 0.253497372517099,
+        "mean_basis_power_transmission": 0.7689204952976466,
+        "mean_insertion_loss_db": 1.1411856297950433,
+        "unitarity_residual_fro": 0.47482990418497567
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.21148027743352402,
+        "common_phase_aligned_matrix_error_diagnostic": 0.2016420405897937,
+        "mean_basis_power_transmission": 0.7689912271268555,
+        "mean_insertion_loss_db": 1.140786147266962,
+        "unitarity_residual_fro": 0.475154237291687
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.15198100680663762,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1519600377845325,
+        "mean_basis_power_transmission": 0.7690650837090224,
+        "mean_insertion_loss_db": 1.1403690558264734,
+        "unitarity_residual_fro": 0.4754849685797295
+      },
+      "held_out_error_before": 0.2500496874835935,
+      "held_out_error_after": 0.15273122985571935,
+      "inference_before_correct": 28,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "combined",
+      "declared_seed": 43,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_combined_seed43",
+      "before": {
+        "raw_relative_field_matrix_error": 0.2434067987136433,
+        "common_phase_aligned_matrix_error_diagnostic": 0.22855647081299418,
+        "mean_basis_power_transmission": 0.7690345364290851,
+        "mean_insertion_loss_db": 1.1405415611043104,
+        "unitarity_residual_fro": 0.47533347866609205
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1864317095239254,
+        "common_phase_aligned_matrix_error_diagnostic": 0.18489744136991124,
+        "mean_basis_power_transmission": 0.7690340014738271,
+        "mean_insertion_loss_db": 1.1405445821415519,
+        "unitarity_residual_fro": 0.4753415630060651
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14633326456724832,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14623846033842663,
+        "mean_basis_power_transmission": 0.7690086119660906,
+        "mean_insertion_loss_db": 1.1406879659855733,
+        "unitarity_residual_fro": 0.47522246160557025
+      },
+      "held_out_error_before": 0.253003250527499,
+      "held_out_error_after": 0.14675584892270863,
+      "inference_before_correct": 27,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "scenario": "combined",
+      "declared_seed": 44,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_combined_seed44",
+      "before": {
+        "raw_relative_field_matrix_error": 0.22483071479459077,
+        "common_phase_aligned_matrix_error_diagnostic": 0.21751355776672088,
+        "mean_basis_power_transmission": 0.7688862813208163,
+        "mean_insertion_loss_db": 1.1413788782781398,
+        "unitarity_residual_fro": 0.47469572007309196
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1803288768082389,
+        "common_phase_aligned_matrix_error_diagnostic": 0.16990495478480783,
+        "mean_basis_power_transmission": 0.7689119950407908,
+        "mean_insertion_loss_db": 1.1412336404161025,
+        "unitarity_residual_fro": 0.4748077233517494
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14187611620698862,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14172494383490186,
+        "mean_basis_power_transmission": 0.7689608134968198,
+        "mean_insertion_loss_db": 1.140957914283774,
+        "unitarity_residual_fro": 0.47501958020494506
+      },
+      "held_out_error_before": 0.2250153497025625,
+      "held_out_error_after": 0.14228375815741073,
+      "inference_before_correct": 26,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    }
+  ],
+  "thermal_sensitivity": [
+    {
+      "thermal_coefficient": 0.0,
+      "declared_seed": 42,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_thermal_sensitivity_seed42_c0.00",
+      "before": {
+        "raw_relative_field_matrix_error": 0.25850441935027696,
+        "common_phase_aligned_matrix_error_diagnostic": 0.2524624030932285,
+        "mean_basis_power_transmission": 0.7689170923268561,
+        "mean_insertion_loss_db": 1.14120485017889,
+        "unitarity_residual_fro": 0.4748159063350428
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.21300556859292621,
+        "common_phase_aligned_matrix_error_diagnostic": 0.2112026804773898,
+        "mean_basis_power_transmission": 0.7689876367479738,
+        "mean_insertion_loss_db": 1.1408064242912166,
+        "unitarity_residual_fro": 0.47513931951579935
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.15131049767260868,
+        "common_phase_aligned_matrix_error_diagnostic": 0.15085899281383808,
+        "mean_basis_power_transmission": 0.7690673012083149,
+        "mean_insertion_loss_db": 1.1403565335271473,
+        "unitarity_residual_fro": 0.47549823821434106
+      },
+      "held_out_error_before": 0.2484336346802722,
+      "held_out_error_after": 0.15273841042408523,
+      "inference_before_correct": 28,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "thermal_coefficient": 1.0,
+      "declared_seed": 42,
+      "reused_identical_device": true,
+      "measurement_case_id": "v2_layout_combined_seed42",
+      "before": {
+        "raw_relative_field_matrix_error": 0.26052208162265966,
+        "common_phase_aligned_matrix_error_diagnostic": 0.253497372517099,
+        "mean_basis_power_transmission": 0.7689204952976466,
+        "mean_insertion_loss_db": 1.1411856297950433,
+        "unitarity_residual_fro": 0.47482990418497567
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.21148027743352402,
+        "common_phase_aligned_matrix_error_diagnostic": 0.2016420405897937,
+        "mean_basis_power_transmission": 0.7689912271268555,
+        "mean_insertion_loss_db": 1.140786147266962,
+        "unitarity_residual_fro": 0.475154237291687
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.15198100680663762,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1519600377845325,
+        "mean_basis_power_transmission": 0.7690650837090224,
+        "mean_insertion_loss_db": 1.1403690558264734,
+        "unitarity_residual_fro": 0.4754849685797295
+      },
+      "held_out_error_before": 0.2500496874835935,
+      "held_out_error_after": 0.15273122985571935,
+      "inference_before_correct": 28,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "thermal_coefficient": 10.0,
+      "declared_seed": 42,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_thermal_sensitivity_seed42_c10.00",
+      "before": {
+        "raw_relative_field_matrix_error": 0.2824803873226597,
+        "common_phase_aligned_matrix_error_diagnostic": 0.26392495488159157,
+        "mean_basis_power_transmission": 0.7689511609337274,
+        "mean_insertion_loss_db": 1.141012430471397,
+        "unitarity_residual_fro": 0.47495602604601284
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.1929798993544338,
+        "common_phase_aligned_matrix_error_diagnostic": 0.1925921469790505,
+        "mean_basis_power_transmission": 0.7689409673429184,
+        "mean_insertion_loss_db": 1.1410700030430723,
+        "unitarity_residual_fro": 0.47492301001105375
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.14202426641824428,
+        "common_phase_aligned_matrix_error_diagnostic": 0.14192954466308946,
+        "mean_basis_power_transmission": 0.768942567241611,
+        "mean_insertion_loss_db": 1.1410609668949092,
+        "unitarity_residual_fro": 0.4749276920471243
+      },
+      "held_out_error_before": 0.26866780806391083,
+      "held_out_error_after": 0.14127059107491902,
+      "inference_before_correct": 28,
+      "inference_after_correct": 27,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    },
+    {
+      "thermal_coefficient": 100.0,
+      "declared_seed": 42,
+      "reused_identical_device": false,
+      "measurement_case_id": "v2_layout_thermal_sensitivity_seed42_c100.00",
+      "before": {
+        "raw_relative_field_matrix_error": 0.6470666569429234,
+        "common_phase_aligned_matrix_error_diagnostic": 0.43595166769769494,
+        "mean_basis_power_transmission": 0.7692506587816191,
+        "mean_insertion_loss_db": 1.1393212315317283,
+        "unitarity_residual_fro": 0.47618575113898914
+      },
+      "after_scan": {
+        "raw_relative_field_matrix_error": 0.28005419738438747,
+        "common_phase_aligned_matrix_error_diagnostic": 0.2798877043759096,
+        "mean_basis_power_transmission": 0.7690347485138533,
+        "mean_insertion_loss_db": 1.1405403634047604,
+        "unitarity_residual_fro": 0.4752219542204187
+      },
+      "after": {
+        "raw_relative_field_matrix_error": 0.2229236149109517,
+        "common_phase_aligned_matrix_error_diagnostic": 0.21657306649176142,
+        "mean_basis_power_transmission": 0.7691257394159581,
+        "mean_insertion_loss_db": 1.1400265438515516,
+        "unitarity_residual_fro": 0.4756645496831333
+      },
+      "held_out_error_before": 0.6181954981459771,
+      "held_out_error_after": 0.21974840583352495,
+      "inference_before_correct": 29,
+      "inference_after_correct": 28,
+      "inference_before_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "inference_after_confusion": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "stage_acquisition_counts": {
+        "baseline": 4,
+        "coordinate_scan": 1536,
+        "powell_refinement": 800,
+        "verification_before": 64,
+        "inference_before": 30,
+        "verification_after": 64,
+        "inference_after": 30
+      },
+      "objective_evaluation_counts": {
+        "baseline": 1,
+        "coordinate_scan": 384,
+        "powell_refinement": 200
+      },
+      "calibration_acquisitions": 2340,
+      "total_acquisitions": 2528,
+      "bound_rounding_clips": [],
+      "optimizer_success": false,
+      "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+    }
+  ],
+  "splitter_on_top_definition": "split draw shifts cross-coupled power fraction at fixed excess loss and fixed element phases (shift_split)",
+  "assumptions_and_exclusions": [
+    "single wavelength; no wavelength sweep",
+    "no receiver noise/drift; stable coherent readout",
+    "thermal = layout geometry + 2D finite-difference table; table notes (BCs, power, oxide) not yet received; 2D lateral table also used for axial gaps",
+    "route/waveguide propagation loss and route phase NOT included",
+    "coupler reflections (about -19 dB) and back-coupling NOT modelled",
+    "common coupler phase removed (delay assumed absorbed in controls)",
+    "one Fourier target; five fixed seeds; no yield claim"
+  ]
+}

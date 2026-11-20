@@ -1,0 +1,103 @@
+{
+  "measurement_case_id": "v2_thermal_sensitivity_seed42_c0.10",
+  "before": {
+    "raw_relative_field_matrix_error": 1.5073065633549425,
+    "common_phase_aligned_matrix_error_diagnostic": 0.7300204465439554,
+    "mean_basis_power_transmission": 0.7687294329191682,
+    "mean_insertion_loss_db": 1.142264904545126,
+    "unitarity_residual_fro": 0.47417682315882803
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.800806294829251,
+    "common_phase_aligned_matrix_error_diagnostic": 0.7995626465867341,
+    "mean_basis_power_transmission": 0.76897118355578,
+    "mean_insertion_loss_db": 1.1408993465526633,
+    "unitarity_residual_fro": 0.4751712389056746
+  },
+  "after": {
+    "raw_relative_field_matrix_error": 0.6533741232049132,
+    "common_phase_aligned_matrix_error_diagnostic": 0.6387185437715459,
+    "mean_basis_power_transmission": 0.7690598081790014,
+    "mean_insertion_loss_db": 1.140398847081908,
+    "unitarity_residual_fro": 0.4755565160825645
+  },
+  "held_out_error_before": 1.528576036424755,
+  "held_out_error_after": 0.6326204761876205,
+  "inference_before_correct": 9,
+  "inference_after_correct": 17,
+  "inference_before_confusion": [
+    [
+      0,
+      6,
+      4
+    ],
+    [
+      1,
+      9,
+      0
+    ],
+    [
+      4,
+      6,
+      0
+    ]
+  ],
+  "inference_after_confusion": [
+    [
+      7,
+      3,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ]
+  ],
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "inference_before": 30,
+    "verification_after": 64,
+    "inference_after": 30
+  },
+  "objective_evaluation_counts": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "total_acquisitions": 2528,
+  "bound_rounding_clips": [
+    {
+      "acquisition_id": 2189,
+      "stage": "powell_refinement",
+      "max_violation_rad": 2.7755575615628914e-17
+    },
+    {
+      "acquisition_id": 2190,
+      "stage": "powell_refinement",
+      "max_violation_rad": 2.7755575615628914e-17
+    },
+    {
+      "acquisition_id": 2191,
+      "stage": "powell_refinement",
+      "max_violation_rad": 2.7755575615628914e-17
+    },
+    {
+      "acquisition_id": 2192,
+      "stage": "powell_refinement",
+      "max_violation_rad": 2.7755575615628914e-17
+    }
+  ],
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+}

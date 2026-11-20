@@ -1,0 +1,82 @@
+{
+  "measurement_case_id": "v2_layout_combined_seed40",
+  "before": {
+    "raw_relative_field_matrix_error": 0.29902640044493806,
+    "common_phase_aligned_matrix_error_diagnostic": 0.22120398940967123,
+    "mean_basis_power_transmission": 0.7690081547281714,
+    "mean_insertion_loss_db": 1.1406905482188692,
+    "unitarity_residual_fro": 0.4751989480132831
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.17501453938817849,
+    "common_phase_aligned_matrix_error_diagnostic": 0.17472681058631592,
+    "mean_basis_power_transmission": 0.7689903749448521,
+    "mean_insertion_loss_db": 1.1407909600415902,
+    "unitarity_residual_fro": 0.4751363280060037
+  },
+  "after": {
+    "raw_relative_field_matrix_error": 0.14628837613369333,
+    "common_phase_aligned_matrix_error_diagnostic": 0.14552804011761641,
+    "mean_basis_power_transmission": 0.7689528295579824,
+    "mean_insertion_loss_db": 1.1410030062900336,
+    "unitarity_residual_fro": 0.47497781810646283
+  },
+  "held_out_error_before": 0.28788919916917916,
+  "held_out_error_after": 0.1451060282871486,
+  "inference_before_correct": 28,
+  "inference_after_correct": 28,
+  "inference_before_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      2,
+      8
+    ]
+  ],
+  "inference_after_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      1,
+      9
+    ]
+  ],
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "inference_before": 30,
+    "verification_after": 64,
+    "inference_after": 30
+  },
+  "objective_evaluation_counts": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "total_acquisitions": 2528,
+  "bound_rounding_clips": [],
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+}
