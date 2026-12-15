@@ -1,0 +1,5267 @@
+[
+  {
+    "evaluation_id": 1,
+    "stage": "baseline",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.407689614188152,
+    "best_error": 0.407689614188152,
+    "calibration_acquisitions": 4
+  },
+  {
+    "evaluation_id": 2,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 0,
+    "error": 0.6515551071763229,
+    "best_error": 0.407689614188152,
+    "calibration_acquisitions": 8
+  },
+  {
+    "evaluation_id": 3,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 1,
+    "error": 0.5633262519416532,
+    "best_error": 0.407689614188152,
+    "calibration_acquisitions": 12
+  },
+  {
+    "evaluation_id": 4,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 2,
+    "error": 0.47942077618513823,
+    "best_error": 0.407689614188152,
+    "calibration_acquisitions": 16
+  },
+  {
+    "evaluation_id": 5,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 3,
+    "error": 0.4107539034269916,
+    "best_error": 0.407689614188152,
+    "calibration_acquisitions": 20
+  },
+  {
+    "evaluation_id": 6,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 4,
+    "error": 0.37233246674695203,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 24
+  },
+  {
+    "evaluation_id": 7,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 5,
+    "error": 0.3766965930179881,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 28
+  },
+  {
+    "evaluation_id": 8,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 6,
+    "error": 0.422272933025385,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 32
+  },
+  {
+    "evaluation_id": 9,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 7,
+    "error": 0.4951268042304971,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 36
+  },
+  {
+    "evaluation_id": 10,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 8,
+    "error": 0.5808443885033103,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 40
+  },
+  {
+    "evaluation_id": 11,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 9,
+    "error": 0.6693664856953689,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 44
+  },
+  {
+    "evaluation_id": 12,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 10,
+    "error": 0.7541994017213252,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 48
+  },
+  {
+    "evaluation_id": 13,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 11,
+    "error": 0.831002887929265,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 52
+  },
+  {
+    "evaluation_id": 14,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 12,
+    "error": 0.8967257387689642,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 56
+  },
+  {
+    "evaluation_id": 15,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 13,
+    "error": 0.9491646648225904,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 60
+  },
+  {
+    "evaluation_id": 16,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 14,
+    "error": 0.9867480406647491,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 64
+  },
+  {
+    "evaluation_id": 17,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 15,
+    "error": 1.008430927498306,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 68
+  },
+  {
+    "evaluation_id": 18,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 16,
+    "error": 1.0136454517411133,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 72
+  },
+  {
+    "evaluation_id": 19,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 17,
+    "error": 1.0022802460843712,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 76
+  },
+  {
+    "evaluation_id": 20,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 18,
+    "error": 0.9746778577105206,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 80
+  },
+  {
+    "evaluation_id": 21,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 19,
+    "error": 0.9316482221187977,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 84
+  },
+  {
+    "evaluation_id": 22,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 20,
+    "error": 0.8745043683629218,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 88
+  },
+  {
+    "evaluation_id": 23,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 21,
+    "error": 0.8051375108681179,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 92
+  },
+  {
+    "evaluation_id": 24,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 22,
+    "error": 0.7261680847513122,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 96
+  },
+  {
+    "evaluation_id": 25,
+    "stage": "coordinate_scan",
+    "control_index": 0,
+    "grid_index": 23,
+    "error": 0.6412456067243204,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 100
+  },
+  {
+    "evaluation_id": 26,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 0,
+    "error": 0.6804435498167377,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 104
+  },
+  {
+    "evaluation_id": 27,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 1,
+    "error": 0.5964138622681989,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 108
+  },
+  {
+    "evaluation_id": 28,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 2,
+    "error": 0.5122536668710976,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 112
+  },
+  {
+    "evaluation_id": 29,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 3,
+    "error": 0.43614801734950637,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 116
+  },
+  {
+    "evaluation_id": 30,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 4,
+    "error": 0.3804242389029511,
+    "best_error": 0.37233246674695203,
+    "calibration_acquisitions": 120
+  },
+  {
+    "evaluation_id": 31,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 5,
+    "error": 0.359766294407309,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 124
+  },
+  {
+    "evaluation_id": 32,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 6,
+    "error": 0.3815783130794747,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 128
+  },
+  {
+    "evaluation_id": 33,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 7,
+    "error": 0.43828925285247233,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 132
+  },
+  {
+    "evaluation_id": 34,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 8,
+    "error": 0.5152466684314821,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 136
+  },
+  {
+    "evaluation_id": 35,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 9,
+    "error": 0.6002180775606067,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 140
+  },
+  {
+    "evaluation_id": 36,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 10,
+    "error": 0.6850742733470236,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 144
+  },
+  {
+    "evaluation_id": 37,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 11,
+    "error": 0.7644998772207073,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 148
+  },
+  {
+    "evaluation_id": 38,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 12,
+    "error": 0.8348495760017921,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 152
+  },
+  {
+    "evaluation_id": 39,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 13,
+    "error": 0.8935129623355087,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 156
+  },
+  {
+    "evaluation_id": 40,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 14,
+    "error": 0.9385965539837919,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 160
+  },
+  {
+    "evaluation_id": 41,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 15,
+    "error": 0.968768229292738,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 164
+  },
+  {
+    "evaluation_id": 42,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 16,
+    "error": 0.9831821272728856,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 168
+  },
+  {
+    "evaluation_id": 43,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 17,
+    "error": 0.9814442558070976,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 172
+  },
+  {
+    "evaluation_id": 44,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 18,
+    "error": 0.9636004732303988,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 176
+  },
+  {
+    "evaluation_id": 45,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 19,
+    "error": 0.9301400688412071,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 180
+  },
+  {
+    "evaluation_id": 46,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 20,
+    "error": 0.8820161697369336,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 184
+  },
+  {
+    "evaluation_id": 47,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 21,
+    "error": 0.8206927935751446,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 188
+  },
+  {
+    "evaluation_id": 48,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 22,
+    "error": 0.748242014975284,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 192
+  },
+  {
+    "evaluation_id": 49,
+    "stage": "coordinate_scan",
+    "control_index": 1,
+    "grid_index": 23,
+    "error": 0.6675406416609214,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 196
+  },
+  {
+    "evaluation_id": 50,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 0,
+    "error": 0.6679192770837257,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 200
+  },
+  {
+    "evaluation_id": 51,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 1,
+    "error": 0.5779395719960143,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 204
+  },
+  {
+    "evaluation_id": 52,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 2,
+    "error": 0.48838278412696523,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 208
+  },
+  {
+    "evaluation_id": 53,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 3,
+    "error": 0.4085219579592438,
+    "best_error": 0.359766294407309,
+    "calibration_acquisitions": 212
+  },
+  {
+    "evaluation_id": 54,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 4,
+    "error": 0.35296565265130697,
+    "best_error": 0.35296565265130697,
+    "calibration_acquisitions": 216
+  },
+  {
+    "evaluation_id": 55,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 5,
+    "error": 0.33886749296824026,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 220
+  },
+  {
+    "evaluation_id": 56,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 6,
+    "error": 0.3720093289174305,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 224
+  },
+  {
+    "evaluation_id": 57,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 7,
+    "error": 0.4398861332780795,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 228
+  },
+  {
+    "evaluation_id": 58,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 8,
+    "error": 0.5253590076171022,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 232
+  },
+  {
+    "evaluation_id": 59,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 9,
+    "error": 0.6161706622016567,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 236
+  },
+  {
+    "evaluation_id": 60,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 10,
+    "error": 0.7047398610038894,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 240
+  },
+  {
+    "evaluation_id": 61,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 11,
+    "error": 0.7862162085350287,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 244
+  },
+  {
+    "evaluation_id": 62,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 12,
+    "error": 0.8572748481379389,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 248
+  },
+  {
+    "evaluation_id": 63,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 13,
+    "error": 0.9155279270781602,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 252
+  },
+  {
+    "evaluation_id": 64,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 14,
+    "error": 0.9592489103037224,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 256
+  },
+  {
+    "evaluation_id": 65,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 15,
+    "error": 0.9872434341609925,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 260
+  },
+  {
+    "evaluation_id": 66,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 16,
+    "error": 0.998789267887559,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 264
+  },
+  {
+    "evaluation_id": 67,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 17,
+    "error": 0.9936102198321816,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 268
+  },
+  {
+    "evaluation_id": 68,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 18,
+    "error": 0.9718686661447288,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 272
+  },
+  {
+    "evaluation_id": 69,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 19,
+    "error": 0.9341719144932947,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 276
+  },
+  {
+    "evaluation_id": 70,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 20,
+    "error": 0.8815953169411858,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 280
+  },
+  {
+    "evaluation_id": 71,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 21,
+    "error": 0.8157341983261395,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 284
+  },
+  {
+    "evaluation_id": 72,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 22,
+    "error": 0.7388124300340824,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 288
+  },
+  {
+    "evaluation_id": 73,
+    "stage": "coordinate_scan",
+    "control_index": 2,
+    "grid_index": 23,
+    "error": 0.653907112747331,
+    "best_error": 0.33886749296824026,
+    "calibration_acquisitions": 292
+  },
+  {
+    "evaluation_id": 74,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 0,
+    "error": 0.33886749296823815,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 296
+  },
+  {
+    "evaluation_id": 75,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 1,
+    "error": 0.3930745411875481,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 300
+  },
+  {
+    "evaluation_id": 76,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 2,
+    "error": 0.47273155354250707,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 304
+  },
+  {
+    "evaluation_id": 77,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 3,
+    "error": 0.5625869385376329,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 308
+  },
+  {
+    "evaluation_id": 78,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 4,
+    "error": 0.653081089471101,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 312
+  },
+  {
+    "evaluation_id": 79,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 5,
+    "error": 0.7383224850257591,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 316
+  },
+  {
+    "evaluation_id": 80,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 6,
+    "error": 0.814411888947784,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 320
+  },
+  {
+    "evaluation_id": 81,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 7,
+    "error": 0.8785960646307556,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 324
+  },
+  {
+    "evaluation_id": 82,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 8,
+    "error": 0.9288763361250543,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 328
+  },
+  {
+    "evaluation_id": 83,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 9,
+    "error": 0.963828557250626,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 332
+  },
+  {
+    "evaluation_id": 84,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 10,
+    "error": 0.9825202091119775,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 336
+  },
+  {
+    "evaluation_id": 85,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 11,
+    "error": 0.98447343633866,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 340
+  },
+  {
+    "evaluation_id": 86,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 12,
+    "error": 0.9696513679951868,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 344
+  },
+  {
+    "evaluation_id": 87,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 13,
+    "error": 0.9384589191241887,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 348
+  },
+  {
+    "evaluation_id": 88,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 14,
+    "error": 0.8917577541619698,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 352
+  },
+  {
+    "evaluation_id": 89,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 15,
+    "error": 0.8309032871983847,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 356
+  },
+  {
+    "evaluation_id": 90,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 16,
+    "error": 0.7578242368175648,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 360
+  },
+  {
+    "evaluation_id": 91,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 17,
+    "error": 0.6751902415586795,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 364
+  },
+  {
+    "evaluation_id": 92,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 18,
+    "error": 0.5867660675013584,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 368
+  },
+  {
+    "evaluation_id": 93,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 19,
+    "error": 0.49815426876162267,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 372
+  },
+  {
+    "evaluation_id": 94,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 20,
+    "error": 0.4182255691301343,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 376
+  },
+  {
+    "evaluation_id": 95,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 21,
+    "error": 0.36089700158933397,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 380
+  },
+  {
+    "evaluation_id": 96,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 22,
+    "error": 0.34300987832300744,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 384
+  },
+  {
+    "evaluation_id": 97,
+    "stage": "coordinate_scan",
+    "control_index": 3,
+    "grid_index": 23,
+    "error": 0.3717192610352072,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 388
+  },
+  {
+    "evaluation_id": 98,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 0,
+    "error": 0.5428877119510516,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 392
+  },
+  {
+    "evaluation_id": 99,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 1,
+    "error": 0.45616199619400855,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 396
+  },
+  {
+    "evaluation_id": 100,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 2,
+    "error": 0.3803863637430973,
+    "best_error": 0.33886749296823815,
+    "calibration_acquisitions": 400
+  },
+  {
+    "evaluation_id": 101,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 3,
+    "error": 0.33082113017524795,
+    "best_error": 0.33082113017524795,
+    "calibration_acquisitions": 404
+  },
+  {
+    "evaluation_id": 102,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 4,
+    "error": 0.32413976906634867,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 408
+  },
+  {
+    "evaluation_id": 103,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 5,
+    "error": 0.36323871391723955,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 412
+  },
+  {
+    "evaluation_id": 104,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 6,
+    "error": 0.43365534240935305,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 416
+  },
+  {
+    "evaluation_id": 105,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 7,
+    "error": 0.518806888971044,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 420
+  },
+  {
+    "evaluation_id": 106,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 8,
+    "error": 0.6075284255642178,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 424
+  },
+  {
+    "evaluation_id": 107,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 9,
+    "error": 0.6929956839863693,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 428
+  },
+  {
+    "evaluation_id": 108,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 10,
+    "error": 0.7708124741958019,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 432
+  },
+  {
+    "evaluation_id": 109,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 11,
+    "error": 0.8379369900264886,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 436
+  },
+  {
+    "evaluation_id": 110,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 12,
+    "error": 0.892173794178636,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 440
+  },
+  {
+    "evaluation_id": 111,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 13,
+    "error": 0.9319391497507542,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 444
+  },
+  {
+    "evaluation_id": 112,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 14,
+    "error": 0.9561522591168254,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 448
+  },
+  {
+    "evaluation_id": 113,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 15,
+    "error": 0.9641854846675476,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 452
+  },
+  {
+    "evaluation_id": 114,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 16,
+    "error": 0.9558435666794007,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 456
+  },
+  {
+    "evaluation_id": 115,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 17,
+    "error": 0.9313591505985024,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 460
+  },
+  {
+    "evaluation_id": 116,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 18,
+    "error": 0.8914014250668268,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 464
+  },
+  {
+    "evaluation_id": 117,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 19,
+    "error": 0.8371022270532715,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 468
+  },
+  {
+    "evaluation_id": 118,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 20,
+    "error": 0.7701139022757804,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 472
+  },
+  {
+    "evaluation_id": 119,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 21,
+    "error": 0.692731485275485,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 476
+  },
+  {
+    "evaluation_id": 120,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 22,
+    "error": 0.6081499668159163,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 480
+  },
+  {
+    "evaluation_id": 121,
+    "stage": "coordinate_scan",
+    "control_index": 4,
+    "grid_index": 23,
+    "error": 0.5210059922032448,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 484
+  },
+  {
+    "evaluation_id": 122,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 0,
+    "error": 0.880013427661453,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 488
+  },
+  {
+    "evaluation_id": 123,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 1,
+    "error": 0.9189658826884509,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 492
+  },
+  {
+    "evaluation_id": 124,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 2,
+    "error": 0.942647910849424,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 496
+  },
+  {
+    "evaluation_id": 125,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 3,
+    "error": 0.9504229014319218,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 500
+  },
+  {
+    "evaluation_id": 126,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 4,
+    "error": 0.9420808001479307,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 504
+  },
+  {
+    "evaluation_id": 127,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 5,
+    "error": 0.9178323817285988,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 508
+  },
+  {
+    "evaluation_id": 128,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 6,
+    "error": 0.8783164025941277,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 512
+  },
+  {
+    "evaluation_id": 129,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 7,
+    "error": 0.8246235355193373,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 516
+  },
+  {
+    "evaluation_id": 130,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 8,
+    "error": 0.7583506444312077,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 520
+  },
+  {
+    "evaluation_id": 131,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 9,
+    "error": 0.6817167667947356,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 524
+  },
+  {
+    "evaluation_id": 132,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 10,
+    "error": 0.5978099064621951,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 528
+  },
+  {
+    "evaluation_id": 133,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 11,
+    "error": 0.5111137087087488,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 532
+  },
+  {
+    "evaluation_id": 134,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 12,
+    "error": 0.42859439543402816,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 536
+  },
+  {
+    "evaluation_id": 135,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 13,
+    "error": 0.3615284596080748,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 540
+  },
+  {
+    "evaluation_id": 136,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 14,
+    "error": 0.3261172631731484,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 544
+  },
+  {
+    "evaluation_id": 137,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 15,
+    "error": 0.33547342409179526,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 548
+  },
+  {
+    "evaluation_id": 138,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 16,
+    "error": 0.38579833040139094,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 552
+  },
+  {
+    "evaluation_id": 139,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 17,
+    "error": 0.460991234941816,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 556
+  },
+  {
+    "evaluation_id": 140,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 18,
+    "error": 0.5465651624256812,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 560
+  },
+  {
+    "evaluation_id": 141,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 19,
+    "error": 0.6332062599134426,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 564
+  },
+  {
+    "evaluation_id": 142,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 20,
+    "error": 0.7151127643545055,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 568
+  },
+  {
+    "evaluation_id": 143,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 21,
+    "error": 0.7884380660849258,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 572
+  },
+  {
+    "evaluation_id": 144,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 22,
+    "error": 0.8504707421387935,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 576
+  },
+  {
+    "evaluation_id": 145,
+    "stage": "coordinate_scan",
+    "control_index": 5,
+    "grid_index": 23,
+    "error": 0.8992465051616433,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 580
+  },
+  {
+    "evaluation_id": 146,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 0,
+    "error": 0.5517461059575729,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 584
+  },
+  {
+    "evaluation_id": 147,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 1,
+    "error": 0.46382590392410133,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 588
+  },
+  {
+    "evaluation_id": 148,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 2,
+    "error": 0.38647134443890285,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 592
+  },
+  {
+    "evaluation_id": 149,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 3,
+    "error": 0.33486803389209213,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 596
+  },
+  {
+    "evaluation_id": 150,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 4,
+    "error": 0.32608523386743654,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 600
+  },
+  {
+    "evaluation_id": 151,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 5,
+    "error": 0.3639021901323061,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 604
+  },
+  {
+    "evaluation_id": 152,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 6,
+    "error": 0.43413168424892645,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 608
+  },
+  {
+    "evaluation_id": 153,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 7,
+    "error": 0.5198492152092393,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 612
+  },
+  {
+    "evaluation_id": 154,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 8,
+    "error": 0.6095571254416292,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 616
+  },
+  {
+    "evaluation_id": 155,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 9,
+    "error": 0.6962382511639817,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 620
+  },
+  {
+    "evaluation_id": 156,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 10,
+    "error": 0.7753889688313724,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 624
+  },
+  {
+    "evaluation_id": 157,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 11,
+    "error": 0.8439009598791473,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 628
+  },
+  {
+    "evaluation_id": 158,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 12,
+    "error": 0.8995312294034684,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 632
+  },
+  {
+    "evaluation_id": 159,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 13,
+    "error": 0.9406573563891606,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 636
+  },
+  {
+    "evaluation_id": 160,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 14,
+    "error": 0.9661640154688559,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 640
+  },
+  {
+    "evaluation_id": 161,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 15,
+    "error": 0.975390856179284,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 644
+  },
+  {
+    "evaluation_id": 162,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 16,
+    "error": 0.9681103829542282,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 648
+  },
+  {
+    "evaluation_id": 163,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 17,
+    "error": 0.9445224190803897,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 652
+  },
+  {
+    "evaluation_id": 164,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 18,
+    "error": 0.9052614067591883,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 656
+  },
+  {
+    "evaluation_id": 165,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 19,
+    "error": 0.8514202289446272,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 660
+  },
+  {
+    "evaluation_id": 166,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 20,
+    "error": 0.7846036881823514,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 664
+  },
+  {
+    "evaluation_id": 167,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 21,
+    "error": 0.7070419234389094,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 668
+  },
+  {
+    "evaluation_id": 168,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 22,
+    "error": 0.6218299425287869,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 672
+  },
+  {
+    "evaluation_id": 169,
+    "stage": "coordinate_scan",
+    "control_index": 6,
+    "grid_index": 23,
+    "error": 0.5334348175775229,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 676
+  },
+  {
+    "evaluation_id": 170,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 0,
+    "error": 0.6563325274067163,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 680
+  },
+  {
+    "evaluation_id": 171,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 1,
+    "error": 0.5674776946572856,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 684
+  },
+  {
+    "evaluation_id": 172,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 2,
+    "error": 0.4783629063091168,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 688
+  },
+  {
+    "evaluation_id": 173,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 3,
+    "error": 0.39778846672872803,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 692
+  },
+  {
+    "evaluation_id": 174,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 4,
+    "error": 0.3400095348526023,
+    "best_error": 0.32413976906634867,
+    "calibration_acquisitions": 696
+  },
+  {
+    "evaluation_id": 175,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 5,
+    "error": 0.32279915880886534,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 700
+  },
+  {
+    "evaluation_id": 176,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 6,
+    "error": 0.35343703656826286,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 704
+  },
+  {
+    "evaluation_id": 177,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 7,
+    "error": 0.4198149070843086,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 708
+  },
+  {
+    "evaluation_id": 178,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 8,
+    "error": 0.5043366572037761,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 712
+  },
+  {
+    "evaluation_id": 179,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 9,
+    "error": 0.5944805005138033,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 716
+  },
+  {
+    "evaluation_id": 180,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 10,
+    "error": 0.682625194124404,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 720
+  },
+  {
+    "evaluation_id": 181,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 11,
+    "error": 0.7639530162771553,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 724
+  },
+  {
+    "evaluation_id": 182,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 12,
+    "error": 0.8351789525109656,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 728
+  },
+  {
+    "evaluation_id": 183,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 13,
+    "error": 0.8939432182093702,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 732
+  },
+  {
+    "evaluation_id": 184,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 14,
+    "error": 0.9385314184850727,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 736
+  },
+  {
+    "evaluation_id": 185,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 15,
+    "error": 0.9677451667655149,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 740
+  },
+  {
+    "evaluation_id": 186,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 16,
+    "error": 0.9808425626839093,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 744
+  },
+  {
+    "evaluation_id": 187,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 17,
+    "error": 0.9775124444452379,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 748
+  },
+  {
+    "evaluation_id": 188,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 18,
+    "error": 0.9578667036381198,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 752
+  },
+  {
+    "evaluation_id": 189,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 19,
+    "error": 0.9224454461178306,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 756
+  },
+  {
+    "evaluation_id": 190,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 20,
+    "error": 0.8722371245767023,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 760
+  },
+  {
+    "evaluation_id": 191,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 21,
+    "error": 0.8087241399165298,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 764
+  },
+  {
+    "evaluation_id": 192,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 22,
+    "error": 0.7339785993389065,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 768
+  },
+  {
+    "evaluation_id": 193,
+    "stage": "coordinate_scan",
+    "control_index": 7,
+    "grid_index": 23,
+    "error": 0.650861573457398,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 772
+  },
+  {
+    "evaluation_id": 194,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 0,
+    "error": 0.598037563154209,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 776
+  },
+  {
+    "evaluation_id": 195,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 1,
+    "error": 0.6845073067062396,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 780
+  },
+  {
+    "evaluation_id": 196,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 2,
+    "error": 0.7636229141477804,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 784
+  },
+  {
+    "evaluation_id": 197,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 3,
+    "error": 0.8322888915004336,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 788
+  },
+  {
+    "evaluation_id": 198,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 4,
+    "error": 0.8882705207140035,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 792
+  },
+  {
+    "evaluation_id": 199,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 5,
+    "error": 0.9299446799040325,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 796
+  },
+  {
+    "evaluation_id": 200,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 6,
+    "error": 0.956184647823199,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 800
+  },
+  {
+    "evaluation_id": 201,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 7,
+    "error": 0.9663069321044078,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 804
+  },
+  {
+    "evaluation_id": 202,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 8,
+    "error": 0.9600479632602328,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 808
+  },
+  {
+    "evaluation_id": 203,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 9,
+    "error": 0.9375567052947336,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 812
+  },
+  {
+    "evaluation_id": 204,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 10,
+    "error": 0.8993987579288495,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 816
+  },
+  {
+    "evaluation_id": 205,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 11,
+    "error": 0.846574478437746,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 820
+  },
+  {
+    "evaluation_id": 206,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 12,
+    "error": 0.780562121079055,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 824
+  },
+  {
+    "evaluation_id": 207,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 13,
+    "error": 0.7034123173439398,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 828
+  },
+  {
+    "evaluation_id": 208,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 14,
+    "error": 0.6179533358060116,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 832
+  },
+  {
+    "evaluation_id": 209,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 15,
+    "error": 0.5282415743510984,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 836
+  },
+  {
+    "evaluation_id": 210,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 16,
+    "error": 0.44054482544315793,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 840
+  },
+  {
+    "evaluation_id": 211,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 17,
+    "error": 0.36526177530080367,
+    "best_error": 0.32279915880886534,
+    "calibration_acquisitions": 844
+  },
+  {
+    "evaluation_id": 212,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 18,
+    "error": 0.31882058153982357,
+    "best_error": 0.31882058153982357,
+    "calibration_acquisitions": 848
+  },
+  {
+    "evaluation_id": 213,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 19,
+    "error": 0.31810598960593667,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 852
+  },
+  {
+    "evaluation_id": 214,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 20,
+    "error": 0.3634696055505665,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 856
+  },
+  {
+    "evaluation_id": 215,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 21,
+    "error": 0.4382874746934013,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 860
+  },
+  {
+    "evaluation_id": 216,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 22,
+    "error": 0.5259743395611174,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 864
+  },
+  {
+    "evaluation_id": 217,
+    "stage": "coordinate_scan",
+    "control_index": 8,
+    "grid_index": 23,
+    "error": 0.6159675067984063,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 868
+  },
+  {
+    "evaluation_id": 218,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 0,
+    "error": 0.9032013288414076,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 872
+  },
+  {
+    "evaluation_id": 219,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 1,
+    "error": 0.857300212044681,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 876
+  },
+  {
+    "evaluation_id": 220,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 2,
+    "error": 0.7976801627567826,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 880
+  },
+  {
+    "evaluation_id": 221,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 3,
+    "error": 0.7261624072410009,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 884
+  },
+  {
+    "evaluation_id": 222,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 4,
+    "error": 0.6452527996739066,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 888
+  },
+  {
+    "evaluation_id": 223,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 5,
+    "error": 0.5584757741497209,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 892
+  },
+  {
+    "evaluation_id": 224,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 6,
+    "error": 0.47109842655976447,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 896
+  },
+  {
+    "evaluation_id": 225,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 7,
+    "error": 0.39160731999903076,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 900
+  },
+  {
+    "evaluation_id": 226,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 8,
+    "error": 0.33381013561280853,
+    "best_error": 0.31810598960593667,
+    "calibration_acquisitions": 904
+  },
+  {
+    "evaluation_id": 227,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 9,
+    "error": 0.3152716609419963,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 908
+  },
+  {
+    "evaluation_id": 228,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 10,
+    "error": 0.3438501065279669,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 912
+  },
+  {
+    "evaluation_id": 229,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 11,
+    "error": 0.4081339628900236,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 916
+  },
+  {
+    "evaluation_id": 230,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 12,
+    "error": 0.49072876614406147,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 920
+  },
+  {
+    "evaluation_id": 231,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 13,
+    "error": 0.579130139722493,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 924
+  },
+  {
+    "evaluation_id": 232,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 14,
+    "error": 0.6657324331487615,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 928
+  },
+  {
+    "evaluation_id": 233,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 15,
+    "error": 0.7457442771277313,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 932
+  },
+  {
+    "evaluation_id": 234,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 16,
+    "error": 0.8159094950006238,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 936
+  },
+  {
+    "evaluation_id": 235,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 17,
+    "error": 0.8738955331670835,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 940
+  },
+  {
+    "evaluation_id": 236,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 18,
+    "error": 0.918012403230438,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 944
+  },
+  {
+    "evaluation_id": 237,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 19,
+    "error": 0.9470831999667535,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 948
+  },
+  {
+    "evaluation_id": 238,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 20,
+    "error": 0.9603849290009773,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 952
+  },
+  {
+    "evaluation_id": 239,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 21,
+    "error": 0.957623409240627,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 956
+  },
+  {
+    "evaluation_id": 240,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 22,
+    "error": 0.9389266060969186,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 960
+  },
+  {
+    "evaluation_id": 241,
+    "stage": "coordinate_scan",
+    "control_index": 9,
+    "grid_index": 23,
+    "error": 0.9048513757486701,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 964
+  },
+  {
+    "evaluation_id": 242,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 0,
+    "error": 0.7145326741748057,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 968
+  },
+  {
+    "evaluation_id": 243,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 1,
+    "error": 0.6284828550883191,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 972
+  },
+  {
+    "evaluation_id": 244,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 2,
+    "error": 0.5358989278477932,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 976
+  },
+  {
+    "evaluation_id": 245,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 3,
+    "error": 0.44200586135725156,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 980
+  },
+  {
+    "evaluation_id": 246,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 4,
+    "error": 0.3557281710139561,
+    "best_error": 0.3152716609419963,
+    "calibration_acquisitions": 984
+  },
+  {
+    "evaluation_id": 247,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 5,
+    "error": 0.29320148488547426,
+    "best_error": 0.29320148488547426,
+    "calibration_acquisitions": 988
+  },
+  {
+    "evaluation_id": 248,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 6,
+    "error": 0.2770445392488099,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 992
+  },
+  {
+    "evaluation_id": 249,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 7,
+    "error": 0.31563767764905926,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 996
+  },
+  {
+    "evaluation_id": 250,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 8,
+    "error": 0.3909872614628278,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1000
+  },
+  {
+    "evaluation_id": 251,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 9,
+    "error": 0.4821388567333826,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1004
+  },
+  {
+    "evaluation_id": 252,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 10,
+    "error": 0.5765028595518107,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1008
+  },
+  {
+    "evaluation_id": 253,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 11,
+    "error": 0.6670730006661006,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1012
+  },
+  {
+    "evaluation_id": 254,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 12,
+    "error": 0.7495358667387946,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1016
+  },
+  {
+    "evaluation_id": 255,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 13,
+    "error": 0.8209409002958985,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1020
+  },
+  {
+    "evaluation_id": 256,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 14,
+    "error": 0.879146511838943,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1024
+  },
+  {
+    "evaluation_id": 257,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 15,
+    "error": 0.922585967356194,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1028
+  },
+  {
+    "evaluation_id": 258,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 16,
+    "error": 0.9501661303199908,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1032
+  },
+  {
+    "evaluation_id": 259,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 17,
+    "error": 0.9612237608616919,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1036
+  },
+  {
+    "evaluation_id": 260,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 18,
+    "error": 0.9555079674712309,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1040
+  },
+  {
+    "evaluation_id": 261,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 19,
+    "error": 0.9331758490115197,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1044
+  },
+  {
+    "evaluation_id": 262,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 20,
+    "error": 0.8947975114020167,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1048
+  },
+  {
+    "evaluation_id": 263,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 21,
+    "error": 0.8413732150236367,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1052
+  },
+  {
+    "evaluation_id": 264,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 22,
+    "error": 0.7743736060707818,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1056
+  },
+  {
+    "evaluation_id": 265,
+    "stage": "coordinate_scan",
+    "control_index": 10,
+    "grid_index": 23,
+    "error": 0.6958293775050546,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1060
+  },
+  {
+    "evaluation_id": 266,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 0,
+    "error": 0.768048196940223,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1064
+  },
+  {
+    "evaluation_id": 267,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 1,
+    "error": 0.8362533924761321,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1068
+  },
+  {
+    "evaluation_id": 268,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 2,
+    "error": 0.8911724110740833,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1072
+  },
+  {
+    "evaluation_id": 269,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 3,
+    "error": 0.9312665580270872,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1076
+  },
+  {
+    "evaluation_id": 270,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 4,
+    "error": 0.9554729602025652,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1080
+  },
+  {
+    "evaluation_id": 271,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 5,
+    "error": 0.9631595351144016,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1084
+  },
+  {
+    "evaluation_id": 272,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 6,
+    "error": 0.9541051813823226,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1088
+  },
+  {
+    "evaluation_id": 273,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 7,
+    "error": 0.9284928284450606,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1092
+  },
+  {
+    "evaluation_id": 274,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 8,
+    "error": 0.8869115484240387,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1096
+  },
+  {
+    "evaluation_id": 275,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 9,
+    "error": 0.8303703015495077,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1100
+  },
+  {
+    "evaluation_id": 276,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 10,
+    "error": 0.7603340990887748,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1104
+  },
+  {
+    "evaluation_id": 277,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 11,
+    "error": 0.6788093756425098,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1108
+  },
+  {
+    "evaluation_id": 278,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 12,
+    "error": 0.5885432546367477,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1112
+  },
+  {
+    "evaluation_id": 279,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 13,
+    "error": 0.49349924726936256,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1116
+  },
+  {
+    "evaluation_id": 280,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 14,
+    "error": 0.4000233420459658,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1120
+  },
+  {
+    "evaluation_id": 281,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 15,
+    "error": 0.3195598024852584,
+    "best_error": 0.2770445392488099,
+    "calibration_acquisitions": 1124
+  },
+  {
+    "evaluation_id": 282,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 16,
+    "error": 0.2724125511840895,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1128
+  },
+  {
+    "evaluation_id": 283,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 17,
+    "error": 0.27997985911677853,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1132
+  },
+  {
+    "evaluation_id": 284,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 18,
+    "error": 0.3381274486343432,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1136
+  },
+  {
+    "evaluation_id": 285,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 19,
+    "error": 0.4234378707322159,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1140
+  },
+  {
+    "evaluation_id": 286,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 20,
+    "error": 0.5180396061070005,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1144
+  },
+  {
+    "evaluation_id": 287,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 21,
+    "error": 0.6121831357902243,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1148
+  },
+  {
+    "evaluation_id": 288,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 22,
+    "error": 0.7003113368925445,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1152
+  },
+  {
+    "evaluation_id": 289,
+    "stage": "coordinate_scan",
+    "control_index": 11,
+    "grid_index": 23,
+    "error": 0.7788397349467223,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1156
+  },
+  {
+    "evaluation_id": 290,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 0,
+    "error": 0.30143011430558214,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1160
+  },
+  {
+    "evaluation_id": 291,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 1,
+    "error": 0.35477672940582133,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1164
+  },
+  {
+    "evaluation_id": 292,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 2,
+    "error": 0.43616295109683173,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1168
+  },
+  {
+    "evaluation_id": 293,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 3,
+    "error": 0.5283116524863751,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1172
+  },
+  {
+    "evaluation_id": 294,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 4,
+    "error": 0.6211406717707784,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1176
+  },
+  {
+    "evaluation_id": 295,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 5,
+    "error": 0.7087668616500966,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1180
+  },
+  {
+    "evaluation_id": 296,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 6,
+    "error": 0.7873981900326866,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1184
+  },
+  {
+    "evaluation_id": 297,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 7,
+    "error": 0.8543718150333807,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1188
+  },
+  {
+    "evaluation_id": 298,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 8,
+    "error": 0.9077382867130258,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1192
+  },
+  {
+    "evaluation_id": 299,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 9,
+    "error": 0.946078600980033,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1196
+  },
+  {
+    "evaluation_id": 300,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 10,
+    "error": 0.9684218873031804,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1200
+  },
+  {
+    "evaluation_id": 301,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 11,
+    "error": 0.9742080681376799,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1204
+  },
+  {
+    "evaluation_id": 302,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 12,
+    "error": 0.9632713550769187,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1208
+  },
+  {
+    "evaluation_id": 303,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 13,
+    "error": 0.935834368429398,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1212
+  },
+  {
+    "evaluation_id": 304,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 14,
+    "error": 0.892509984551084,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1216
+  },
+  {
+    "evaluation_id": 305,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 15,
+    "error": 0.8343136937571558,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1220
+  },
+  {
+    "evaluation_id": 306,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 16,
+    "error": 0.762696914950097,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1224
+  },
+  {
+    "evaluation_id": 307,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 17,
+    "error": 0.6796270682390195,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1228
+  },
+  {
+    "evaluation_id": 308,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 18,
+    "error": 0.5877773201402701,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1232
+  },
+  {
+    "evaluation_id": 309,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 19,
+    "error": 0.4909874668958263,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1236
+  },
+  {
+    "evaluation_id": 310,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 20,
+    "error": 0.39542409625286545,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1240
+  },
+  {
+    "evaluation_id": 311,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 21,
+    "error": 0.3124197762321413,
+    "best_error": 0.2724125511840895,
+    "calibration_acquisitions": 1244
+  },
+  {
+    "evaluation_id": 312,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 22,
+    "error": 0.26293331684321425,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1248
+  },
+  {
+    "evaluation_id": 313,
+    "stage": "coordinate_scan",
+    "control_index": 12,
+    "grid_index": 23,
+    "error": 0.27023768063581743,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1252
+  },
+  {
+    "evaluation_id": 314,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 0,
+    "error": 0.8045211506324148,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1256
+  },
+  {
+    "evaluation_id": 315,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 1,
+    "error": 0.8640376518654818,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1260
+  },
+  {
+    "evaluation_id": 316,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 2,
+    "error": 0.9093707392384652,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1264
+  },
+  {
+    "evaluation_id": 317,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 3,
+    "error": 0.939388561593239,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1268
+  },
+  {
+    "evaluation_id": 318,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 4,
+    "error": 0.9533682811247796,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1272
+  },
+  {
+    "evaluation_id": 319,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 5,
+    "error": 0.9509752429693835,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1276
+  },
+  {
+    "evaluation_id": 320,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 6,
+    "error": 0.9322552271390501,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1280
+  },
+  {
+    "evaluation_id": 321,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 7,
+    "error": 0.8976345235849086,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1284
+  },
+  {
+    "evaluation_id": 322,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 8,
+    "error": 0.8479283288292532,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1288
+  },
+  {
+    "evaluation_id": 323,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 9,
+    "error": 0.7843640926363066,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1292
+  },
+  {
+    "evaluation_id": 324,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 10,
+    "error": 0.7086370861680432,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1296
+  },
+  {
+    "evaluation_id": 325,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 11,
+    "error": 0.6230392958250071,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1300
+  },
+  {
+    "evaluation_id": 326,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 12,
+    "error": 0.53076276905079,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1304
+  },
+  {
+    "evaluation_id": 327,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 13,
+    "error": 0.4366370497211336,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1308
+  },
+  {
+    "evaluation_id": 328,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 14,
+    "error": 0.34893718496834114,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1312
+  },
+  {
+    "evaluation_id": 329,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 15,
+    "error": 0.2830792403400486,
+    "best_error": 0.26293331684321425,
+    "calibration_acquisitions": 1316
+  },
+  {
+    "evaluation_id": 330,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 16,
+    "error": 0.2624314972261282,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1320
+  },
+  {
+    "evaluation_id": 331,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 17,
+    "error": 0.29800165788413174,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1324
+  },
+  {
+    "evaluation_id": 332,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 18,
+    "error": 0.37210821606904265,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1328
+  },
+  {
+    "evaluation_id": 333,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 19,
+    "error": 0.4627880758359095,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1332
+  },
+  {
+    "evaluation_id": 334,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 20,
+    "error": 0.5570670459948179,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1336
+  },
+  {
+    "evaluation_id": 335,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 21,
+    "error": 0.6479172886855015,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1340
+  },
+  {
+    "evaluation_id": 336,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 22,
+    "error": 0.731085228013486,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1344
+  },
+  {
+    "evaluation_id": 337,
+    "stage": "coordinate_scan",
+    "control_index": 13,
+    "grid_index": 23,
+    "error": 0.8036781661922643,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1348
+  },
+  {
+    "evaluation_id": 338,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 0,
+    "error": 0.9464847993072605,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1352
+  },
+  {
+    "evaluation_id": 339,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 1,
+    "error": 0.9515306280322146,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1356
+  },
+  {
+    "evaluation_id": 340,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 2,
+    "error": 0.9402276189100249,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1360
+  },
+  {
+    "evaluation_id": 341,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 3,
+    "error": 0.912818004260374,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1364
+  },
+  {
+    "evaluation_id": 342,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 4,
+    "error": 0.8699256483279181,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1368
+  },
+  {
+    "evaluation_id": 343,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 5,
+    "error": 0.8125698139384752,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1372
+  },
+  {
+    "evaluation_id": 344,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 6,
+    "error": 0.7422005363416762,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1376
+  },
+  {
+    "evaluation_id": 345,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 7,
+    "error": 0.6607823340398093,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1380
+  },
+  {
+    "evaluation_id": 346,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 8,
+    "error": 0.5709911601806109,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1384
+  },
+  {
+    "evaluation_id": 347,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 9,
+    "error": 0.4766903188280874,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1388
+  },
+  {
+    "evaluation_id": 348,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 10,
+    "error": 0.3841185879722444,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1392
+  },
+  {
+    "evaluation_id": 349,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 11,
+    "error": 0.3047314417348605,
+    "best_error": 0.2624314972261282,
+    "calibration_acquisitions": 1396
+  },
+  {
+    "evaluation_id": 350,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 12,
+    "error": 0.259256421711565,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1400
+  },
+  {
+    "evaluation_id": 351,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 13,
+    "error": 0.2692415003028381,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1404
+  },
+  {
+    "evaluation_id": 352,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 14,
+    "error": 0.3290696880777915,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1408
+  },
+  {
+    "evaluation_id": 353,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 15,
+    "error": 0.41464959201590407,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1412
+  },
+  {
+    "evaluation_id": 354,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 16,
+    "error": 0.5086278470249177,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1416
+  },
+  {
+    "evaluation_id": 355,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 17,
+    "error": 0.601786530288089,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1420
+  },
+  {
+    "evaluation_id": 356,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 18,
+    "error": 0.6889047189954017,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1424
+  },
+  {
+    "evaluation_id": 357,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 19,
+    "error": 0.7666068658699516,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1428
+  },
+  {
+    "evaluation_id": 358,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 20,
+    "error": 0.8324934241361167,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1432
+  },
+  {
+    "evaluation_id": 359,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 21,
+    "error": 0.8847893616336113,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1436
+  },
+  {
+    "evaluation_id": 360,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 22,
+    "error": 0.9221968390874566,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1440
+  },
+  {
+    "evaluation_id": 361,
+    "stage": "coordinate_scan",
+    "control_index": 14,
+    "grid_index": 23,
+    "error": 0.9438321480913581,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1444
+  },
+  {
+    "evaluation_id": 362,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 0,
+    "error": 0.493000923456684,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1448
+  },
+  {
+    "evaluation_id": 363,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 1,
+    "error": 0.5877557957298819,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1452
+  },
+  {
+    "evaluation_id": 364,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 2,
+    "error": 0.6778411616549682,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1456
+  },
+  {
+    "evaluation_id": 365,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 3,
+    "error": 0.7593406996757358,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1460
+  },
+  {
+    "evaluation_id": 366,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 4,
+    "error": 0.8295351781014665,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1464
+  },
+  {
+    "evaluation_id": 367,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 5,
+    "error": 0.886430218903359,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1468
+  },
+  {
+    "evaluation_id": 368,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 6,
+    "error": 0.9285574050998541,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1472
+  },
+  {
+    "evaluation_id": 369,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 7,
+    "error": 0.9548881265789204,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1476
+  },
+  {
+    "evaluation_id": 370,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 8,
+    "error": 0.9647959932651193,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1480
+  },
+  {
+    "evaluation_id": 371,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 9,
+    "error": 0.9580409445675565,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1484
+  },
+  {
+    "evaluation_id": 372,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 10,
+    "error": 0.9347637672748149,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1488
+  },
+  {
+    "evaluation_id": 373,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 11,
+    "error": 0.8954873820545759,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1492
+  },
+  {
+    "evaluation_id": 374,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 12,
+    "error": 0.841126613598749,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1496
+  },
+  {
+    "evaluation_id": 375,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 13,
+    "error": 0.7730147081390889,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1500
+  },
+  {
+    "evaluation_id": 376,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 14,
+    "error": 0.6929673319654533,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1504
+  },
+  {
+    "evaluation_id": 377,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 15,
+    "error": 0.6034342539534587,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1508
+  },
+  {
+    "evaluation_id": 378,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 16,
+    "error": 0.5078665455813712,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1512
+  },
+  {
+    "evaluation_id": 379,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 17,
+    "error": 0.4116414103267496,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1516
+  },
+  {
+    "evaluation_id": 380,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 18,
+    "error": 0.3244044810113579,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1520
+  },
+  {
+    "evaluation_id": 381,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 19,
+    "error": 0.2646562859781112,
+    "best_error": 0.259256421711565,
+    "calibration_acquisitions": 1524
+  },
+  {
+    "evaluation_id": 382,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 20,
+    "error": 0.2577932824228696,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1528
+  },
+  {
+    "evaluation_id": 383,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 21,
+    "error": 0.30778693589334477,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1532
+  },
+  {
+    "evaluation_id": 384,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 22,
+    "error": 0.390843194300339,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1536
+  },
+  {
+    "evaluation_id": 385,
+    "stage": "coordinate_scan",
+    "control_index": 15,
+    "grid_index": 23,
+    "error": 0.48602249599930547,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1540
+  },
+  {
+    "evaluation_id": 386,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2577932824228696,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1544
+  },
+  {
+    "evaluation_id": 387,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.5218342449276918,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1548
+  },
+  {
+    "evaluation_id": 388,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.927587399121585,
+    "best_error": 0.2577932824228696,
+    "calibration_acquisitions": 1552
+  },
+  {
+    "evaluation_id": 389,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.23146565233138627,
+    "best_error": 0.23146565233138627,
+    "calibration_acquisitions": 1556
+  },
+  {
+    "evaluation_id": 390,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.3068767724944914,
+    "best_error": 0.23146565233138627,
+    "calibration_acquisitions": 1560
+  },
+  {
+    "evaluation_id": 391,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22418345152712796,
+    "best_error": 0.22418345152712796,
+    "calibration_acquisitions": 1564
+  },
+  {
+    "evaluation_id": 392,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22413658082304483,
+    "best_error": 0.22413658082304483,
+    "calibration_acquisitions": 1568
+  },
+  {
+    "evaluation_id": 393,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22413625547182453,
+    "best_error": 0.22413625547182453,
+    "calibration_acquisitions": 1572
+  },
+  {
+    "evaluation_id": 394,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22413625545523228,
+    "best_error": 0.22413625545523228,
+    "calibration_acquisitions": 1576
+  },
+  {
+    "evaluation_id": 395,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22413625546084648,
+    "best_error": 0.22413625545523228,
+    "calibration_acquisitions": 1580
+  },
+  {
+    "evaluation_id": 396,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.48397478978802577,
+    "best_error": 0.22413625545523228,
+    "calibration_acquisitions": 1584
+  },
+  {
+    "evaluation_id": 397,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9079993170974118,
+    "best_error": 0.22413625545523228,
+    "calibration_acquisitions": 1588
+  },
+  {
+    "evaluation_id": 398,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22101182727767116,
+    "best_error": 0.22101182727767116,
+    "calibration_acquisitions": 1592
+  },
+  {
+    "evaluation_id": 399,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.40963543172154837,
+    "best_error": 0.22101182727767116,
+    "calibration_acquisitions": 1596
+  },
+  {
+    "evaluation_id": 400,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22051159962569947,
+    "best_error": 0.22051159962569947,
+    "calibration_acquisitions": 1600
+  },
+  {
+    "evaluation_id": 401,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22049487492954523,
+    "best_error": 0.22049487492954523,
+    "calibration_acquisitions": 1604
+  },
+  {
+    "evaluation_id": 402,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22049447416908272,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1608
+  },
+  {
+    "evaluation_id": 403,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2204944741740202,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1612
+  },
+  {
+    "evaluation_id": 404,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2204944741753716,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1616
+  },
+  {
+    "evaluation_id": 405,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.5235377948161098,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1620
+  },
+  {
+    "evaluation_id": 406,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9229404509376331,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1624
+  },
+  {
+    "evaluation_id": 407,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22969455730793611,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1628
+  },
+  {
+    "evaluation_id": 408,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.29812506165038233,
+    "best_error": 0.22049447416908272,
+    "calibration_acquisitions": 1632
+  },
+  {
+    "evaluation_id": 409,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22032684226766877,
+    "best_error": 0.22032684226766877,
+    "calibration_acquisitions": 1636
+  },
+  {
+    "evaluation_id": 410,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22028110049755728,
+    "best_error": 0.22028110049755728,
+    "calibration_acquisitions": 1640
+  },
+  {
+    "evaluation_id": 411,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22028079312368548,
+    "best_error": 0.22028079312368548,
+    "calibration_acquisitions": 1644
+  },
+  {
+    "evaluation_id": 412,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22028079309609677,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1648
+  },
+  {
+    "evaluation_id": 413,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22028079310171922,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1652
+  },
+  {
+    "evaluation_id": 414,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22028079310173077,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1656
+  },
+  {
+    "evaluation_id": 415,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.916397807653226,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1660
+  },
+  {
+    "evaluation_id": 416,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.8682205608042323,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1664
+  },
+  {
+    "evaluation_id": 417,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6103387348322198,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1668
+  },
+  {
+    "evaluation_id": 418,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.4039253473943523,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1672
+  },
+  {
+    "evaluation_id": 419,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2879572151067862,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1676
+  },
+  {
+    "evaluation_id": 420,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.24147698153765895,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1680
+  },
+  {
+    "evaluation_id": 421,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.23126998706408478,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1684
+  },
+  {
+    "evaluation_id": 422,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2310259817157064,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1688
+  },
+  {
+    "evaluation_id": 423,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.23102550927853005,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1692
+  },
+  {
+    "evaluation_id": 424,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.23102550907717692,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1696
+  },
+  {
+    "evaluation_id": 425,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.23102550908283517,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1700
+  },
+  {
+    "evaluation_id": 426,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2310255090829148,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1704
+  },
+  {
+    "evaluation_id": 427,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6742457006376517,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1708
+  },
+  {
+    "evaluation_id": 428,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9466916143428605,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1712
+  },
+  {
+    "evaluation_id": 429,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.3454787088373563,
+    "best_error": 0.22028079309609677,
+    "calibration_acquisitions": 1716
+  },
+  {
+    "evaluation_id": 430,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.21105759956269704,
+    "best_error": 0.21105759956269704,
+    "calibration_acquisitions": 1720
+  },
+  {
+    "evaluation_id": 431,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.21681288548781702,
+    "best_error": 0.21105759956269704,
+    "calibration_acquisitions": 1724
+  },
+  {
+    "evaluation_id": 432,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2106905198162622,
+    "best_error": 0.2106905198162622,
+    "calibration_acquisitions": 1728
+  },
+  {
+    "evaluation_id": 433,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2106899224174336,
+    "best_error": 0.2106899224174336,
+    "calibration_acquisitions": 1732
+  },
+  {
+    "evaluation_id": 434,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2106899223533822,
+    "best_error": 0.2106899223533822,
+    "calibration_acquisitions": 1736
+  },
+  {
+    "evaluation_id": 435,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.21068992235908246,
+    "best_error": 0.2106899223533822,
+    "calibration_acquisitions": 1740
+  },
+  {
+    "evaluation_id": 436,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.21068992235928377,
+    "best_error": 0.2106899223533822,
+    "calibration_acquisitions": 1744
+  },
+  {
+    "evaluation_id": 437,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6430550746080587,
+    "best_error": 0.2106899223533822,
+    "calibration_acquisitions": 1748
+  },
+  {
+    "evaluation_id": 438,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2072969233258916,
+    "best_error": 0.2072969233258916,
+    "calibration_acquisitions": 1752
+  },
+  {
+    "evaluation_id": 439,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.48040378950419704,
+    "best_error": 0.2072969233258916,
+    "calibration_acquisitions": 1756
+  },
+  {
+    "evaluation_id": 440,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20629104898381428,
+    "best_error": 0.20629104898381428,
+    "calibration_acquisitions": 1760
+  },
+  {
+    "evaluation_id": 441,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20583219066189995,
+    "best_error": 0.20583219066189995,
+    "calibration_acquisitions": 1764
+  },
+  {
+    "evaluation_id": 442,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20583167251393095,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1768
+  },
+  {
+    "evaluation_id": 443,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20583167251781376,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1772
+  },
+  {
+    "evaluation_id": 444,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2058316725217775,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1776
+  },
+  {
+    "evaluation_id": 445,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6196945207713347,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1780
+  },
+  {
+    "evaluation_id": 446,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9501549896077786,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1784
+  },
+  {
+    "evaluation_id": 447,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2828543384109449,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1788
+  },
+  {
+    "evaluation_id": 448,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.21816994712979473,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1792
+  },
+  {
+    "evaluation_id": 449,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20588044033720337,
+    "best_error": 0.20583167251393095,
+    "calibration_acquisitions": 1796
+  },
+  {
+    "evaluation_id": 450,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20552017931731345,
+    "best_error": 0.20552017931731345,
+    "calibration_acquisitions": 1800
+  },
+  {
+    "evaluation_id": 451,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2055198740533053,
+    "best_error": 0.2055198740533053,
+    "calibration_acquisitions": 1804
+  },
+  {
+    "evaluation_id": 452,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20551987352897297,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1808
+  },
+  {
+    "evaluation_id": 453,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20551987353496542,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1812
+  },
+  {
+    "evaluation_id": 454,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20551987353517295,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1816
+  },
+  {
+    "evaluation_id": 455,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.5059627189044107,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1820
+  },
+  {
+    "evaluation_id": 456,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9244425279427115,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1824
+  },
+  {
+    "evaluation_id": 457,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20997019997918473,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1828
+  },
+  {
+    "evaluation_id": 458,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.5240982549466981,
+    "best_error": 0.20551987352897297,
+    "calibration_acquisitions": 1832
+  },
+  {
+    "evaluation_id": 459,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20519512792876413,
+    "best_error": 0.20519512792876413,
+    "calibration_acquisitions": 1836
+  },
+  {
+    "evaluation_id": 460,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20520406137969083,
+    "best_error": 0.20519512792876413,
+    "calibration_acquisitions": 1840
+  },
+  {
+    "evaluation_id": 461,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2051923842001337,
+    "best_error": 0.2051923842001337,
+    "calibration_acquisitions": 1844
+  },
+  {
+    "evaluation_id": 462,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20519238419769467,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1848
+  },
+  {
+    "evaluation_id": 463,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2051923842076567,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1852
+  },
+  {
+    "evaluation_id": 464,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9393617740182698,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1856
+  },
+  {
+    "evaluation_id": 465,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6031532082660286,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1860
+  },
+  {
+    "evaluation_id": 466,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2717302915190142,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1864
+  },
+  {
+    "evaluation_id": 467,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22277273615289794,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1868
+  },
+  {
+    "evaluation_id": 468,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20531540610627916,
+    "best_error": 0.20519238419769467,
+    "calibration_acquisitions": 1872
+  },
+  {
+    "evaluation_id": 469,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2051488149624287,
+    "best_error": 0.2051488149624287,
+    "calibration_acquisitions": 1876
+  },
+  {
+    "evaluation_id": 470,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20514860286997355,
+    "best_error": 0.20514860286997355,
+    "calibration_acquisitions": 1880
+  },
+  {
+    "evaluation_id": 471,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2051486024872878,
+    "best_error": 0.2051486024872878,
+    "calibration_acquisitions": 1884
+  },
+  {
+    "evaluation_id": 472,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20514860249324562,
+    "best_error": 0.2051486024872878,
+    "calibration_acquisitions": 1888
+  },
+  {
+    "evaluation_id": 473,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.20514860249329475,
+    "best_error": 0.2051486024872878,
+    "calibration_acquisitions": 1892
+  },
+  {
+    "evaluation_id": 474,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19911761617338533,
+    "best_error": 0.19911761617338533,
+    "calibration_acquisitions": 1896
+  },
+  {
+    "evaluation_id": 475,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.678153732583153,
+    "best_error": 0.19911761617338533,
+    "calibration_acquisitions": 1900
+  },
+  {
+    "evaluation_id": 476,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.4304521691702559,
+    "best_error": 0.19911761617338533,
+    "calibration_acquisitions": 1904
+  },
+  {
+    "evaluation_id": 477,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19753594446543604,
+    "best_error": 0.19753594446543604,
+    "calibration_acquisitions": 1908
+  },
+  {
+    "evaluation_id": 478,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19667514573657066,
+    "best_error": 0.19667514573657066,
+    "calibration_acquisitions": 1912
+  },
+  {
+    "evaluation_id": 479,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19667021378013166,
+    "best_error": 0.19667021378013166,
+    "calibration_acquisitions": 1916
+  },
+  {
+    "evaluation_id": 480,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19667021372175672,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1920
+  },
+  {
+    "evaluation_id": 481,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19667021372725907,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1924
+  },
+  {
+    "evaluation_id": 482,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19667021372847782,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1928
+  },
+  {
+    "evaluation_id": 483,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.35648312228248663,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1932
+  },
+  {
+    "evaluation_id": 484,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.8388223278931399,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1936
+  },
+  {
+    "evaluation_id": 485,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.22605855002733563,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1940
+  },
+  {
+    "evaluation_id": 486,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19958954579819377,
+    "best_error": 0.19667021372175672,
+    "calibration_acquisitions": 1944
+  },
+  {
+    "evaluation_id": 487,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1904130256322391,
+    "best_error": 0.1904130256322391,
+    "calibration_acquisitions": 1948
+  },
+  {
+    "evaluation_id": 488,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19040643540822466,
+    "best_error": 0.19040643540822466,
+    "calibration_acquisitions": 1952
+  },
+  {
+    "evaluation_id": 489,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19040626268953878,
+    "best_error": 0.19040626268953878,
+    "calibration_acquisitions": 1956
+  },
+  {
+    "evaluation_id": 490,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19040626268498748,
+    "best_error": 0.19040626268498748,
+    "calibration_acquisitions": 1960
+  },
+  {
+    "evaluation_id": 491,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19040626269323724,
+    "best_error": 0.19040626268498748,
+    "calibration_acquisitions": 1964
+  },
+  {
+    "evaluation_id": 492,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.7988324505851172,
+    "best_error": 0.19040626268498748,
+    "calibration_acquisitions": 1968
+  },
+  {
+    "evaluation_id": 493,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.29081264587662214,
+    "best_error": 0.19040626268498748,
+    "calibration_acquisitions": 1972
+  },
+  {
+    "evaluation_id": 494,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2809651167353924,
+    "best_error": 0.19040626268498748,
+    "calibration_acquisitions": 1976
+  },
+  {
+    "evaluation_id": 495,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19029613592115424,
+    "best_error": 0.19029613592115424,
+    "calibration_acquisitions": 1980
+  },
+  {
+    "evaluation_id": 496,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19027775135505412,
+    "best_error": 0.19027775135505412,
+    "calibration_acquisitions": 1984
+  },
+  {
+    "evaluation_id": 497,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19027771235103097,
+    "best_error": 0.19027771235103097,
+    "calibration_acquisitions": 1988
+  },
+  {
+    "evaluation_id": 498,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1902777111160742,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 1992
+  },
+  {
+    "evaluation_id": 499,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19027771112251302,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 1996
+  },
+  {
+    "evaluation_id": 500,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19027771112251585,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2000
+  },
+  {
+    "evaluation_id": 501,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9401806409038705,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2004
+  },
+  {
+    "evaluation_id": 502,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.8444409106324885,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2008
+  },
+  {
+    "evaluation_id": 503,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.5651141704444672,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2012
+  },
+  {
+    "evaluation_id": 504,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.34899020796166563,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2016
+  },
+  {
+    "evaluation_id": 505,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.23124820314806419,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2020
+  },
+  {
+    "evaluation_id": 506,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19953718602886733,
+    "best_error": 0.1902777111160742,
+    "calibration_acquisitions": 2024
+  },
+  {
+    "evaluation_id": 507,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19016565143580316,
+    "best_error": 0.19016565143580316,
+    "calibration_acquisitions": 2028
+  },
+  {
+    "evaluation_id": 508,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19016047499817795,
+    "best_error": 0.19016047499817795,
+    "calibration_acquisitions": 2032
+  },
+  {
+    "evaluation_id": 509,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19016044106685165,
+    "best_error": 0.19016044106685165,
+    "calibration_acquisitions": 2036
+  },
+  {
+    "evaluation_id": 510,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19016044106637486,
+    "best_error": 0.19016044106637486,
+    "calibration_acquisitions": 2040
+  },
+  {
+    "evaluation_id": 511,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19016044107896105,
+    "best_error": 0.19016044106637486,
+    "calibration_acquisitions": 2044
+  },
+  {
+    "evaluation_id": 512,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.7695026251347075,
+    "best_error": 0.19016044106637486,
+    "calibration_acquisitions": 2048
+  },
+  {
+    "evaluation_id": 513,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.25568674035458855,
+    "best_error": 0.19016044106637486,
+    "calibration_acquisitions": 2052
+  },
+  {
+    "evaluation_id": 514,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.30569485066451063,
+    "best_error": 0.19016044106637486,
+    "calibration_acquisitions": 2056
+  },
+  {
+    "evaluation_id": 515,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.184317868261181,
+    "best_error": 0.184317868261181,
+    "calibration_acquisitions": 2060
+  },
+  {
+    "evaluation_id": 516,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.18404780968735684,
+    "best_error": 0.18404780968735684,
+    "calibration_acquisitions": 2064
+  },
+  {
+    "evaluation_id": 517,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.18404674815005814,
+    "best_error": 0.18404674815005814,
+    "calibration_acquisitions": 2068
+  },
+  {
+    "evaluation_id": 518,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.18404673840330155,
+    "best_error": 0.18404673840330155,
+    "calibration_acquisitions": 2072
+  },
+  {
+    "evaluation_id": 519,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.18404673840975347,
+    "best_error": 0.18404673840330155,
+    "calibration_acquisitions": 2076
+  },
+  {
+    "evaluation_id": 520,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.184046738409874,
+    "best_error": 0.18404673840330155,
+    "calibration_acquisitions": 2080
+  },
+  {
+    "evaluation_id": 521,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.46952004868916764,
+    "best_error": 0.18404673840330155,
+    "calibration_acquisitions": 2084
+  },
+  {
+    "evaluation_id": 522,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2902345662556542,
+    "best_error": 0.18404673840330155,
+    "calibration_acquisitions": 2088
+  },
+  {
+    "evaluation_id": 523,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6269923676864604,
+    "best_error": 0.18404673840330155,
+    "calibration_acquisitions": 2092
+  },
+  {
+    "evaluation_id": 524,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17804716858146857,
+    "best_error": 0.17804716858146857,
+    "calibration_acquisitions": 2096
+  },
+  {
+    "evaluation_id": 525,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17792072455160696,
+    "best_error": 0.17792072455160696,
+    "calibration_acquisitions": 2100
+  },
+  {
+    "evaluation_id": 526,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1778581775822852,
+    "best_error": 0.1778581775822852,
+    "calibration_acquisitions": 2104
+  },
+  {
+    "evaluation_id": 527,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1778581736428449,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2108
+  },
+  {
+    "evaluation_id": 528,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17785817364934903,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2112
+  },
+  {
+    "evaluation_id": 529,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17785817364964773,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2116
+  },
+  {
+    "evaluation_id": 530,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9486287639093349,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2120
+  },
+  {
+    "evaluation_id": 531,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6773020001943404,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2124
+  },
+  {
+    "evaluation_id": 532,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.3413217734463021,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2128
+  },
+  {
+    "evaluation_id": 533,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1802952065551624,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2132
+  },
+  {
+    "evaluation_id": 534,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.18836490373775056,
+    "best_error": 0.1778581736428449,
+    "calibration_acquisitions": 2136
+  },
+  {
+    "evaluation_id": 535,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1773810793275416,
+    "best_error": 0.1773810793275416,
+    "calibration_acquisitions": 2140
+  },
+  {
+    "evaluation_id": 536,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17738047083712993,
+    "best_error": 0.17738047083712993,
+    "calibration_acquisitions": 2144
+  },
+  {
+    "evaluation_id": 537,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17738047040954713,
+    "best_error": 0.17738047040954713,
+    "calibration_acquisitions": 2148
+  },
+  {
+    "evaluation_id": 538,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17738047041556193,
+    "best_error": 0.17738047040954713,
+    "calibration_acquisitions": 2152
+  },
+  {
+    "evaluation_id": 539,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17738047041716612,
+    "best_error": 0.17738047040954713,
+    "calibration_acquisitions": 2156
+  },
+  {
+    "evaluation_id": 540,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1807486440946035,
+    "best_error": 0.17738047040954713,
+    "calibration_acquisitions": 2160
+  },
+  {
+    "evaluation_id": 541,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.4770715547599288,
+    "best_error": 0.17738047040954713,
+    "calibration_acquisitions": 2164
+  },
+  {
+    "evaluation_id": 542,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.910707836051422,
+    "best_error": 0.17738047040954713,
+    "calibration_acquisitions": 2168
+  },
+  {
+    "evaluation_id": 543,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17579236914348373,
+    "best_error": 0.17579236914348373,
+    "calibration_acquisitions": 2172
+  },
+  {
+    "evaluation_id": 544,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.4257102003837851,
+    "best_error": 0.17579236914348373,
+    "calibration_acquisitions": 2176
+  },
+  {
+    "evaluation_id": 545,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1741250351763676,
+    "best_error": 0.1741250351763676,
+    "calibration_acquisitions": 2180
+  },
+  {
+    "evaluation_id": 546,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17411413385207802,
+    "best_error": 0.17411413385207802,
+    "calibration_acquisitions": 2184
+  },
+  {
+    "evaluation_id": 547,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17411245857980237,
+    "best_error": 0.17411245857980237,
+    "calibration_acquisitions": 2188
+  },
+  {
+    "evaluation_id": 548,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17411245858577568,
+    "best_error": 0.17411245857980237,
+    "calibration_acquisitions": 2192
+  },
+  {
+    "evaluation_id": 549,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17411245858841162,
+    "best_error": 0.17411245857980237,
+    "calibration_acquisitions": 2196
+  },
+  {
+    "evaluation_id": 550,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.4512153240112059,
+    "best_error": 0.17411245857980237,
+    "calibration_acquisitions": 2200
+  },
+  {
+    "evaluation_id": 551,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.8946500021854823,
+    "best_error": 0.17411245857980237,
+    "calibration_acquisitions": 2204
+  },
+  {
+    "evaluation_id": 552,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1731914816512338,
+    "best_error": 0.1731914816512338,
+    "calibration_acquisitions": 2208
+  },
+  {
+    "evaluation_id": 553,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.3350423712763606,
+    "best_error": 0.1731914816512338,
+    "calibration_acquisitions": 2212
+  },
+  {
+    "evaluation_id": 554,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17319960089889966,
+    "best_error": 0.1731914816512338,
+    "calibration_acquisitions": 2216
+  },
+  {
+    "evaluation_id": 555,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17316658824450443,
+    "best_error": 0.17316658824450443,
+    "calibration_acquisitions": 2220
+  },
+  {
+    "evaluation_id": 556,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17316658808979193,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2224
+  },
+  {
+    "evaluation_id": 557,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17316658809700047,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2228
+  },
+  {
+    "evaluation_id": 558,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1731665880970138,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2232
+  },
+  {
+    "evaluation_id": 559,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.49974845722721023,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2236
+  },
+  {
+    "evaluation_id": 560,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9131933667213923,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2240
+  },
+  {
+    "evaluation_id": 561,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.18193895967787116,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2244
+  },
+  {
+    "evaluation_id": 562,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.27213110531691304,
+    "best_error": 0.17316658808979193,
+    "calibration_acquisitions": 2248
+  },
+  {
+    "evaluation_id": 563,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1730041965619399,
+    "best_error": 0.1730041965619399,
+    "calibration_acquisitions": 2252
+  },
+  {
+    "evaluation_id": 564,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17294301128556475,
+    "best_error": 0.17294301128556475,
+    "calibration_acquisitions": 2256
+  },
+  {
+    "evaluation_id": 565,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17294259302287382,
+    "best_error": 0.17294259302287382,
+    "calibration_acquisitions": 2260
+  },
+  {
+    "evaluation_id": 566,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1729425930021854,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2264
+  },
+  {
+    "evaluation_id": 567,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17294259300940656,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2268
+  },
+  {
+    "evaluation_id": 568,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9001208405761814,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2272
+  },
+  {
+    "evaluation_id": 569,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.8722307691717773,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2276
+  },
+  {
+    "evaluation_id": 570,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6180238261243269,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2280
+  },
+  {
+    "evaluation_id": 571,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.40217156784235064,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2284
+  },
+  {
+    "evaluation_id": 572,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.2671019737533654,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2288
+  },
+  {
+    "evaluation_id": 573,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.19936859912208307,
+    "best_error": 0.1729425930021854,
+    "calibration_acquisitions": 2292
+  },
+  {
+    "evaluation_id": 574,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.17043113736720522,
+    "best_error": 0.17043113736720522,
+    "calibration_acquisitions": 2296
+  },
+  {
+    "evaluation_id": 575,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.16942075182625183,
+    "best_error": 0.16942075182625183,
+    "calibration_acquisitions": 2300
+  },
+  {
+    "evaluation_id": 576,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.16941776183560392,
+    "best_error": 0.16941776183560392,
+    "calibration_acquisitions": 2304
+  },
+  {
+    "evaluation_id": 577,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1694177582929302,
+    "best_error": 0.1694177582929302,
+    "calibration_acquisitions": 2308
+  },
+  {
+    "evaluation_id": 578,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.16941775829979766,
+    "best_error": 0.1694177582929302,
+    "calibration_acquisitions": 2312
+  },
+  {
+    "evaluation_id": 579,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1694177583009021,
+    "best_error": 0.1694177582929302,
+    "calibration_acquisitions": 2316
+  },
+  {
+    "evaluation_id": 580,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.6506387082470839,
+    "best_error": 0.1694177582929302,
+    "calibration_acquisitions": 2320
+  },
+  {
+    "evaluation_id": 581,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.9398603415048699,
+    "best_error": 0.1694177582929302,
+    "calibration_acquisitions": 2324
+  },
+  {
+    "evaluation_id": 582,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.3065075746836283,
+    "best_error": 0.1694177582929302,
+    "calibration_acquisitions": 2328
+  },
+  {
+    "evaluation_id": 583,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.16845198099838493,
+    "best_error": 0.16845198099838493,
+    "calibration_acquisitions": 2332
+  },
+  {
+    "evaluation_id": 584,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1728391898156084,
+    "best_error": 0.16845198099838493,
+    "calibration_acquisitions": 2336
+  },
+  {
+    "evaluation_id": 585,
+    "stage": "powell_refinement",
+    "control_index": null,
+    "grid_index": null,
+    "error": 0.1683146810698245,
+    "best_error": 0.1683146810698245,
+    "calibration_acquisitions": 2340
+  }
+]

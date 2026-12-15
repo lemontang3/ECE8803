@@ -1,0 +1,82 @@
+{
+  "measurement_case_id": "v2_layout_thermal_sensitivity_seed42_c100.00",
+  "before": {
+    "raw_relative_field_matrix_error": 0.6470666569429234,
+    "common_phase_aligned_matrix_error_diagnostic": 0.43595166769769494,
+    "mean_basis_power_transmission": 0.7692506587816191,
+    "mean_insertion_loss_db": 1.1393212315317283,
+    "unitarity_residual_fro": 0.47618575113898914
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.28005419738438747,
+    "common_phase_aligned_matrix_error_diagnostic": 0.2798877043759096,
+    "mean_basis_power_transmission": 0.7690347485138533,
+    "mean_insertion_loss_db": 1.1405403634047604,
+    "unitarity_residual_fro": 0.4752219542204187
+  },
+  "after": {
+    "raw_relative_field_matrix_error": 0.2229236149109517,
+    "common_phase_aligned_matrix_error_diagnostic": 0.21657306649176142,
+    "mean_basis_power_transmission": 0.7691257394159581,
+    "mean_insertion_loss_db": 1.1400265438515516,
+    "unitarity_residual_fro": 0.4756645496831333
+  },
+  "held_out_error_before": 0.6181954981459771,
+  "held_out_error_after": 0.21974840583352495,
+  "inference_before_correct": 29,
+  "inference_after_correct": 28,
+  "inference_before_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      1,
+      9
+    ]
+  ],
+  "inference_after_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      1,
+      9
+    ]
+  ],
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "inference_before": 30,
+    "verification_after": 64,
+    "inference_after": 30
+  },
+  "objective_evaluation_counts": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "total_acquisitions": 2528,
+  "bound_rounding_clips": [],
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+}

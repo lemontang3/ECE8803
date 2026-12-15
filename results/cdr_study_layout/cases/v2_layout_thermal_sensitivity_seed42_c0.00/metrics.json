@@ -1,0 +1,82 @@
+{
+  "measurement_case_id": "v2_layout_thermal_sensitivity_seed42_c0.00",
+  "before": {
+    "raw_relative_field_matrix_error": 0.25850441935027696,
+    "common_phase_aligned_matrix_error_diagnostic": 0.2524624030932285,
+    "mean_basis_power_transmission": 0.7689170923268561,
+    "mean_insertion_loss_db": 1.14120485017889,
+    "unitarity_residual_fro": 0.4748159063350428
+  },
+  "after_scan": {
+    "raw_relative_field_matrix_error": 0.21300556859292621,
+    "common_phase_aligned_matrix_error_diagnostic": 0.2112026804773898,
+    "mean_basis_power_transmission": 0.7689876367479738,
+    "mean_insertion_loss_db": 1.1408064242912166,
+    "unitarity_residual_fro": 0.47513931951579935
+  },
+  "after": {
+    "raw_relative_field_matrix_error": 0.15131049767260868,
+    "common_phase_aligned_matrix_error_diagnostic": 0.15085899281383808,
+    "mean_basis_power_transmission": 0.7690673012083149,
+    "mean_insertion_loss_db": 1.1403565335271473,
+    "unitarity_residual_fro": 0.47549823821434106
+  },
+  "held_out_error_before": 0.2484336346802722,
+  "held_out_error_after": 0.15273841042408523,
+  "inference_before_correct": 28,
+  "inference_after_correct": 28,
+  "inference_before_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      2,
+      8
+    ]
+  ],
+  "inference_after_confusion": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      2,
+      8
+    ]
+  ],
+  "stage_acquisition_counts": {
+    "baseline": 4,
+    "coordinate_scan": 1536,
+    "powell_refinement": 800,
+    "verification_before": 64,
+    "inference_before": 30,
+    "verification_after": 64,
+    "inference_after": 30
+  },
+  "objective_evaluation_counts": {
+    "baseline": 1,
+    "coordinate_scan": 384,
+    "powell_refinement": 200
+  },
+  "calibration_acquisitions": 2340,
+  "total_acquisitions": 2528,
+  "bound_rounding_clips": [],
+  "optimizer_success": false,
+  "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+  "checks": "bounds, exact counts, unchanged classifier, fresh field agreement, passivity (+unitarity if lossless), monotone best error"
+}
