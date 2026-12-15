@@ -1,60 +1,45 @@
-# Calibration-Aware 4×4 Photonic Linear Processor
+# A Calibration-Aware 4×4 Silicon Photonic Linear Processor
 
-ECE 8803 — Photonics for AI | Aparnaa Iyer · Sharanya Dattacharya · Tanmay Gupta
+**Aparnaa Iyer · Sharanya Dattatreya · Tanmay Gupta**
 
-**PDR: Tuesday, November 3, 2026.** Eight-minute presentation plus two minutes for questions. Status updated November 1.
+[Explore the layout](layout/) · [Run the experiments](experiments/README.md) · [Inspect the coupler simulations](results/coupler_fdtd/)
 
-## Start here
+How accurately can a photonic processor implement a matrix when only its inputs and outputs are accessible? We designed and simulated a four-mode silicon photonic mesh at 1550 nm. Six Mach–Zehnder interferometers and sixteen thermo-optic phase shifters control how four optical fields interfere at the outputs.
 
-**Next hands-on action: [FastX MODE setup and inspection](docs/simulation/fastx-runbook.md#first-checkpoint-build-and-inspect-one-waveguide).** Open a new empty MODE project, build the prepared waveguide once, and inspect the geometry before solving. The licensed scripts are prepared; no licensed result has been produced by this preparation.
+![Routed four-mode interferometer mesh](results/mesh_validation/mesh_core_layout.png)
 
-**Current results: [Declared calibration and inference study](results/pdr_study/README.md)** and **[PDR evidence register](docs/pdr/evidence.md)**. Lower optical error did not consistently improve inference; those outcomes are retained.
+## Calibration results
 
-- [Your actions: what to do next and why](docs/your-actions.md)
-- [PDR priorities, timing and remaining gates](docs/pdr/working-plan.md)
-- [PDR scope and defensible claims](docs/pdr/triage-and-scope.md)
-- [Instructor feedback → implemented evidence and remaining work](docs/pdr/feedback.md)
-- [Complete execution plan: PDR through final submission](docs/project-execution-plan.md)
-- [Course requirements and grading sources](docs/requirements-and-sources.md)
-- [Presentation workspace](presentation/README.md)
-- [Course package and environment notes](docs/design/course-package.md)
-- [Open tasks](https://github.com/lemontang3/ECE8803/issues) · [Contribution rules](CONTRIBUTING.md)
+We simulated five devices with phase offsets, splitter imbalance and thermal crosstalk. Increasing the number of calibration measurements reduced the median field error on held-out inputs. Optical attenuation still limited the accuracy of the raw outputs.
 
-**PDR review draft:** [PowerPoint](presentation/output/ECE8803_PDR_Review_Draft.pptx) · [PDF](presentation/output/ECE8803_PDR_Review_Draft.pdf). Seven main plus seven backup slides; The 14-slide package and rendered PDF have been inspected; team review/rehearsal and physical-simulation checkpoints remain open. This is a review aid, not a submission-ready claim.
+| Calibration acquisitions | Median error after gain normalization | Median raw error |
+|---|---:|---:|
+| 2,340 | 11.2% | 13.47% |
+| Up to 9,540 | 2.0% | 8.31% |
 
-## Current evidence
+With the larger budget, four of five devices fell below 5% error after gain normalization. All five exceeded 5% raw error. At a 30 dB output signal-to-noise ratio, median normalized error rose to 10.8%.
 
-| Artifact | What it establishes |
+## From coupler to circuit
+
+- **Directional coupler.** A 3D FDTD simulation of the 22 µm coupler gave 51.3% cross-port transmission as a fraction of transmitted power. A grid correction derived at 20 µm brought the estimate to 49.94%.
+- **Fourier transform.** Fitting the phase settings to the coupler model yielded 1.3% gain-normalized matrix error.
+- **Layout.** The estimated on-chip loss was 2.0–2.8 dB against a 1.5 dB target. These results describe simulations and layout estimates. Fabricated-device performance remains unverified.
+
+## Reproducing the baseline
+
+Run the behavioral calibration and inference study from the repository root with Python 3.12.
+
+```sh
+python3.12 -m venv .venv-study
+.venv-study/bin/python -m pip install -r requirements-study.txt
+.venv-study/bin/python experiments/pdr_study.py
+```
+
+This earlier [behavioral study](results/pdr_study/README.md) isolates phase, splitter and thermal effects. It omits physical loss and receiver noise and uses a smaller calibration budget than the extended study above.
+
+| Component | Implementation and data |
 |---|---|
-| [Routed bare core and SAX checks](results/mesh_validation/README.md) | Actual 4.1159 × 0.311 mm core; 24 drawn links, 36 optical netlist connections; 44 matched behavioral checks with phase-neutral, lossless routes |
-| [Revised full-die placement](results/mesh_validation/PLACEMENT_CONCEPT.md) | 5.4 × 1.8 mm = 9.72 mm² reservation, 36 pads and 14 optical interfaces; full fanout/electrical routing and DRC pending |
-| [Calibration and frozen inference](results/pdr_study/README.md) | 20 unique behavioral cases, 50,444 logged acquisitions; 19 exhausted the refinement budget; no physical loss/noise model |
-| [Four-port MZI validation](results/pdk_validation/README.md) | Geometry and layout-derived behavioral SAX consistency in 50 cases |
-| [System and hierarchical diagrams](results/pdr_schematic/README.md) | Four optical channels, six MZIs and 16 commands; its older 4.4 × 1.6 mm placement is superseded |
-
-The provisional lossless phase-only benchmark reaches **5.15% median raw output error**, above the <5% objective. Geometry/SAX agreement does not establish physical coupling, propagation phase, heater efficiency, thermal behavior, or manufacturing readiness. Licensed component extraction, full pad/fiber routing and DRC, and team review remain open.
-
-## Technical contracts
-
-- [Physical circuit, controls, models, layout and verification](docs/design/physical-model-contract.md)
-- [Calibration, measurements, variation and inference](docs/design/calibration-and-inference-protocol.md)
-- [Parameter assumptions and open inputs](docs/design/parameter-ledger.md)
-
-## Project boundary
-
-A four-mode coherent unitary processor using six programmable MZIs and four output phase controls. Input encoding, reference-assisted coherent readout, and control electronics are external behavioral blocks. Arbitrary matrix multiplication is outside the committed core scope. Generated plans, reference code and draft presentation material are learning/review aids; the team must meet the course's own-work and disclosure requirements for submitted work.
-
-## Repository map
-
-| Folder | Contents |
-|---|---|
-| `docs/` | Design decisions, assumptions, review plans, evidence and FastX runbook |
-| `vendor/pai_pdk/` | Unmodified course PDK/examples; instructor outputs are reference only |
-| `models/` | Analytical and circuit models |
-| `layout/` | Project cells and routed bare core |
-| `experiments/` | Reproducible behavioral/layout experiments |
-| `simulation/` | Prepared physical-simulation setups and geometry export |
-| `results/` | Documented data/figures with provenance, including labeled historical runs |
-| `presentation/` | PDR outline, build source and review exports |
-
-Keep `main` readable and reproducible. Use focused branches and reviews; retain documented useful outputs. Do not commit environments, caches, credentials, or unexplained simulator dumps.
+| Circuit models | [Analytical models](models/) and [four-port MZI validation](results/pdk_validation/) |
+| Device simulation | [Lumerical scripts](simulation/lumerical/) and [coupler results](results/coupler_fdtd/) |
+| Physical design | [Mesh layout](layout/mesh_cell.py), [pad routing](build_chip_pads_v5.py) and [layout validation](results/mesh_validation/) |
+| Calibration | [Experiment scripts](experiments/) and [archived results](results/) |
